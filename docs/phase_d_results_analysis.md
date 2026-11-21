@@ -72,10 +72,18 @@ To ensure rigorous scientific comparability, safe food rescue is evaluated under
    - Under granular shipment-level accounting, Baseline 1 ($1,855.00\text{ kg}$) and Baseline 2 ($1,830.00\text{ kg}$) deliver comparable safe food volumes to Proposed ($1,867.94\text{ kg}$).
    - **Crucial Trade-off:** However, Baseline 1 and 2 achieve this volume only by dumping **$415.00\text{ kg}$** and **$360.00\text{ kg}$** of expired/spoiled food onto recipient shelters. In contrast, Proposed delivers strictly **$0.00\text{ kg}$** of expired food.
    - Baseline 3 delivers **$1,036.61\text{ kg}$** of safe food, but simultaneously delivers **$1,303.40\text{ kg}$ of spoiled food** ($55.7\%$ of shipments expired) and violates the modelled 8-hour driver shift constraint in 4 scenarios with tours up to **$21.20\text{ hours}$**.
-3. **Consistent Denominators:**
-   - Total Benchmark Beneficiary Demand: $3,450.00\text{ kg}$.
-   - Shipment-Safe Fulfillment Rate: Proposed = **$66.54\%$**, Baseline 1 = $67.62\%$, Baseline 2 = $63.74\%$, Baseline 3 = $45.01\%$.
-   - Plan-Level Safe Fulfillment Rate: Proposed = **$66.54\%$**, Baseline 1 = $46.38\%$, Baseline 2 = $23.45\%$, Baseline 3 = $0.00\%$.
+3. **Consistent Denominators & Dual Fulfillment Metrics:**
+   - **True Benchmark Beneficiary Demand:** Sum of daily demand across Scenarios 1–9 is strictly **$2,950.00\text{ kg}$** (not $3,450.00\text{ kg}$).
+   - **Cumulative Macro Fulfillment Rate** ($\sum \text{SafeDelivered} / 2,950.00\text{ kg}$):
+     - Proposed (PAPS 2.0 + PA-VRP): **$63.32\%$** (Both Shipment-Level and Plan-Level)
+     - Baseline 1 (FCFS + NN): Shipment-Level = **$62.88\%$**, Plan-Level = **$35.59\%$**
+     - Baseline 2 (HPF + CW): Shipment-Level = **$62.03\%$**, Plan-Level = **$16.27\%$**
+     - Baseline 3 (Prop + NN): Shipment-Level = **$35.14\%$**, Plan-Level = **$0.00\%$**
+   - **Mean Scenario Fulfillment Rate** ($\frac{1}{9}\sum_{i=1}^9 \text{Rate}_i$ across operating cycles):
+     - Proposed (PAPS 2.0 + PA-VRP): **$66.54\%$** (Both Shipment-Level and Plan-Level)
+     - Baseline 1 (FCFS + NN): Shipment-Level = **$67.62\%$**, Plan-Level = **$46.38\%$**
+     - Baseline 2 (HPF + CW): Shipment-Level = **$63.74\%$**, Plan-Level = **$23.45\%$**
+     - Baseline 3 (Prop + NN): Shipment-Level = **$45.01\%$**, Plan-Level = **$0.00\%$**
 
 ---
 

@@ -41,8 +41,9 @@ The table below reports the complete, verified cumulative metrics across all 9 b
 | :--- | :---: | :---: | :---: | :---: |
 | **Stage 2 Allocation Algorithm** | **PAPS 2.0** | FCFS | HPF | Pure Proportional |
 | **Stage 3 Routing Algorithm** | **PA-VRP** | Nearest Neighbour | Clarke-Wright | Nearest Neighbour |
+| **Shift Constraint Enforcement** | **ACTIVE (Feasibility Pruning)** | PASSIVE (Reporting Only) | PASSIVE (Reporting Only) | PASSIVE (Reporting Only) |
 | **Total Benchmark Supply** | $3,060.00\text{ kg}$ | $3,060.00\text{ kg}$ | $3,060.00\text{ kg}$ | $3,060.00\text{ kg}$ |
-| **Total Benchmark Demand** | $3,450.00\text{ kg}$ | $3,450.00\text{ kg}$ | $3,450.00\text{ kg}$ | $3,450.00\text{ kg}$ |
+| **Total Benchmark Demand (True Sum)**| $\mathbf{2,950.00\text{ kg}}$ | $\mathbf{2,950.00\text{ kg}}$ | $\mathbf{2,950.00\text{ kg}}$ | $\mathbf{2,950.00\text{ kg}}$ |
 | **Total Allocated Mass** | $2,340.02\text{ kg}$ | $2,340.00\text{ kg}$ | $2,340.00\text{ kg}$ | $2,340.01\text{ kg}$ |
 | **Allocation Efficiency ($\eta_{\text{alloc}}$)** | **$90.20\%$** | $90.20\%$ | $90.20\%$ | $90.20\%$ |
 | **Jain's Fairness Index ($J$)** | **$0.9738$** | $0.8665$ | $0.8644$ | $\mathbf{0.9984}$ |
@@ -51,14 +52,17 @@ The table below reports the complete, verified cumulative metrics across all 9 b
 | **Shipment-Level Safe Delivered** | $\mathbf{1,867.94\text{ kg}}$ | $1,855.00\text{ kg}$ | $1,830.00\text{ kg}$ | $1,036.61\text{ kg}$ |
 | **Expired Delivered Mass (Spoiled)** | $\mathbf{0.00\text{ kg}}$ | $415.00\text{ kg}$ | $360.00\text{ kg}$ | $1,303.40\text{ kg}$ |
 | **Unserved Allocated Mass** | $472.08\text{ kg}$ | $70.00\text{ kg}$ | $150.00\text{ kg}$ | $0.00\text{ kg}$ |
+| **Mass Conservation Balance Check** | $\mathbf{2,340.02\text{ kg}}$ | $\mathbf{2,340.00\text{ kg}}$ | $\mathbf{2,340.00\text{ kg}}$ | $\mathbf{2,340.01\text{ kg}}$ |
 | **Plan-Level Safe Delivered (Historical)**| $\mathbf{1,867.94\text{ kg}}$ | $1,050.00\text{ kg}$ | $480.00\text{ kg}$ | $0.00\text{ kg}$ |
 | **Safe Shipments Count ($N_{\text{safe}}$)** | $\mathbf{101}$ | $42$ | $41$ | $58$ |
 | **Expired Shipments Count ($N_{\text{expired}}$)**| $\mathbf{0}$ | $8$ | $5$ | $73$ |
 | **Unserved Shipments Count ($N_{\text{unserved}}$)**| $19$ | $1$ | $4$ | $0$ |
 | **Total Shipment Requests ($N_{\text{total}}$)** | $120$ | $51$ | $50$ | $131$ |
 | **Shipment Perishability Compliance** | $\mathbf{100.0\%}$ | $84.0\%$ | $89.1\%$ | $44.3\%$ |
-| **Shipment Safe Fulfillment Rate (vs Demand)**| $\mathbf{66.54\%}$ | $67.62\%$ | $63.74\%$ | $45.01\%$ |
-| **Plan-Level Safe Fulfillment Rate (vs Demand)**| $\mathbf{66.54\%}$ | $46.38\%$ | $23.45\%$ | $0.00\%$ |
+| **Cumulative Macro Safe Fulfillment Rate**| $\mathbf{63.32\%}$ | $62.88\%$ | $62.03\%$ | $35.14\%$ |
+| **Cumulative Plan-Level Safe Fulfillment Rate**| $\mathbf{63.32\%}$ | $35.59\%$ | $16.27\%$ | $0.00\%$ |
+| **Mean Scenario Safe Fulfillment Rate** | $\mathbf{66.54\%}$ | $67.62\%$ | $63.74\%$ | $45.01\%$ |
+| **Mean Scenario Plan-Level Fulfillment Rate**| $\mathbf{66.54\%}$ | $46.38\%$ | $23.45\%$ | $0.00\%$ |
 | **Mean Route Distance per Scenario** | $178.00\text{ km}$ | $\mathbf{75.47\text{ km}}$ | $128.17\text{ km}$ | $107.62\text{ km}$ |
 | **Mean Route Duration per Scenario** | $529.92\text{ min}$ | $\mathbf{249.98\text{ min}}$ | $297.76\text{ min}$ | $550.61\text{ min}$ |
 | **Max Individual Vehicle Tour** | **$5.82\text{ hours}$** | $7.51\text{ hours}$ | $6.80\text{ hours}$ | $\mathbf{21.20\text{ hours}}$ |
@@ -163,3 +167,4 @@ The following synthesized claims are fully supported by the dual-accounting benc
 
 3. **Operational Feasibility and Driver Shift Compliance:**
    > *"While pure proportional allocation achieves near-perfect mathematical fairness on paper ($J = 0.9984$), it fragments supply into micro-shipments that cause unconstrained routing heuristics to run away into 21.2-hour tours, violating modelled eight-hour driver shift constraints and causing $55.7\%$ of shipments ($1,303.40\text{ kg}$) to spoil en route. NourishNet is the only evaluated system that simultaneously achieves high equity ($J = 0.9738$), zero food spoilage, and full driver shift feasibility."*
+

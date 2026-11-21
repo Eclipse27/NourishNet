@@ -1,0 +1,5 @@
+pipeline,total_allocated_kg,shipment_safe_delivered_kg,expired_delivered_kg,unserved_allocated_kg,plan_level_safe_delivered_kg,safe_shipments_count,expired_shipments_count,unserved_shipments_count,total_shipments_count,shipment_perishability_compliance_pct,macro_shipment_safe_fulfillment_pct,macro_plan_safe_fulfillment_pct,mean_scenario_shipment_fulfillment_pct,mean_scenario_plan_fulfillment_pct,macro_safe_supply_ratio_pct,jains_fairness_mean,gini_coefficient_mean,allocation_efficiency_mean,max_vehicle_tour_hours,shift_violations_count
+Baseline 1 (FCFS + NN),2340.0,1855.0,415.0,70.0,1050.0,42,8,1,51,84.0,62.88,35.59,67.62,46.38,60.62,0.8665,0.1464,90.2,7.51,0
+Baseline 2 (HPF + CW),2340.0,1830.0,360.0,150.0,480.0,41,5,4,50,89.13,62.03,16.27,63.74,23.45,59.8,0.8644,0.1484,90.2,6.8,0
+Baseline 3 (Prop + NN),2340.01,1058.88,1281.13,0.0,0.0,59,72,0,131,45.04,35.89,0.0,46.13,0.0,34.6,0.9984,0.0067,90.2,21.26,4
+Proposed (PAPS 2.0 + PA-VRP),2340.02,1867.94,0.0,472.08,1867.94,101,0,19,120,100.0,63.32,63.32,66.54,66.54,61.04,0.9738,0.051,90.2,5.82,0
