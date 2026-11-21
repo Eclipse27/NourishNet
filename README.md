@@ -2,9 +2,7 @@
 
 **Institution:** SRM Institute of Science and Technology  
 **Project Type:** BTech CSE Major Project  
-**Target Publication:** IEEE (Strictly < 5 pages)  
 **Research Horizon:** November 2026  
-**Budget:** ₹0 (Zero-Cost / Open Source & Open Data)  
 
 ---
 
