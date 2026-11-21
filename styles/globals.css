@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #111317;
+  --surface-void: #090a0c;
+  --surface-lowest: #0c0e12;
+  --surface-low: #1a1c20;
+  --surface-module: #1e2024;
+  --surface-high: #282a2e;
+  --surface-highest: #333539;
+  --crimson-primary: #e32636;
+  --crimson-hover: #ff4b55;
+  --signal-green: #58b887;
+  --signal-amber: #e8a943;
+  --text-high: #f2f2f4;
+  --text-muted: #a5a8af;
+  --text-outline: #68736c;
+  --border-hairline: #30343c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: #111317;
+  color: #e2e2e8;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Monospace Tabular Figures for Jitter-Free Numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Material Symbols Icon Helper */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0e12;
+}
+::-webkit-scrollbar-thumb {
+  background: #282a2e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333539;
+}
+
+/* Subtle Tactical Grid Background */
+.tactical-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Tactical Pulse Ring Animation */
+@keyframes tactical-pulse {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+.pulse-tactical {
+  animation: tactical-pulse 2s infinite ease-in-out;
+}
+

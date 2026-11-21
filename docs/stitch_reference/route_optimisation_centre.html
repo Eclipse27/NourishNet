@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"on-surface-variant":"#e6bdba","surface":"#111317","on-primary-fixed":"#410005","tertiary":"#ffb3b4","surface-tint":"#ffb3af","on-primary-fixed-variant":"#930018","surface-bright":"#37393e","on-tertiary":"#630b1a","surface-container-highest":"#333539","surface-container":"#1e2024","inverse-primary":"#bf0023","inverse-on-surface":"#2f3035","outline":"#ac8886","error-container":"#93000a","surface-container-high":"#282a2e","outline-variant":"#5c3f3e","on-primary-container":"#fffeff","primary-fixed-dim":"#ffb3af","primary-container":"#e32636","tertiary-container":"#c0525a","on-secondary":"#680011","surface-variant":"#333539","inverse-surface":"#e2e2e8","secondary-fixed":"#ffdad8","secondary-fixed-dim":"#ffb3b1","on-error-container":"#ffdad6","on-tertiary-container":"#fffeff","secondary-container":"#ad0123","on-surface":"#e2e2e8","on-secondary-container":"#ffb8b5","on-background":"#e2e2e8","tertiary-fixed-dim":"#ffb3b4","surface-container-low":"#1a1c20","on-tertiary-fixed":"#40000b","surface-dim":"#111317","on-secondary-fixed-variant":"#92001c","primary-fixed":"#ffdad7","on-primary":"#68000e","secondary":"#ffb3b1","on-error":"#690005","on-tertiary-fixed-variant":"#82242f","tertiary-fixed":"#ffdada","primary":"#ffb3af","on-secondary-fixed":"#410007","error":"#ffb4ab","background":"#111317","surface-container-lowest":"#0c0e12"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"0.75rem","space-sm":"0.5rem","space-lg":"1rem","gutter":"0.75rem","space-xs":"0.25rem","space-md":"0.75rem","margin":"1rem","space-xl":"1.5rem","gutter-mobile":"0.5rem"},"fontFamily":{"label-md":["Space Grotesk"],"data-mono-md":["Space Grotesk"],"body-md":["Inter"],"display-lg-mobile":["Space Grotesk"],"label-sm":["Space Grotesk"],"label-lg":["Space Grotesk"],"body-lg":["Inter"],"display-lg":["Space Grotesk"],"data-mono-lg":["Space Grotesk"],"headline-md":["Space Grotesk"],"data-mono-sm":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-sm":["Inter"]},"fontSize":{"label-md":["11px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"600"}],"data-mono-md":["14px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"500"}],"body-md":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg-mobile":["24px",{"lineHeight":"30px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.08em","fontWeight":"700"}],"label-lg":["13px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"600"}],"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"data-mono-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"data-mono-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-sm":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-12 px-space-lg flex items-center gap-space-sm bg-surface-container-lowest"><div class="w-5 h-5 rounded-DEFAULT bg-[#58B887] flex items-center justify-center"><span class="material-symbols-outlined text-[#090A0C] text-[15px]">local_florist</span></div><div class="flex flex-col leading-tight"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">NourishNet</span><span class="font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase">Intelligence In Motion</span></div></div><div class="px-space-md py-space-xs bg-surface-container-low flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-data-mono-sm text-data-mono-sm uppercase text-on-surface-variant">LINK ACTIVE: 18ms</span></div><nav class="flex flex-col py-space-sm overflow-y-auto max-h-[calc(100vh-160px)]" data-active-classes="bg-secondary-container text-on-primary-container border-l-2 border-primary-container"><div class="px-space-md py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-outline">Core Logistics Engine</div><div class="flex flex-col gap-0.5 mb-space-sm"><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="operations-command-centre" href="#"><span class="material-symbols-outlined text-[16px]">terminal</span>Operations Command</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="fleet-and-cargo-management" href="#"><span class="material-symbols-outlined text-[16px]">local_shipping</span>Fleet &amp; Cargo</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="route-optimisation-centre" href="#"><span class="material-symbols-outlined text-[16px]">alt_route</span>Route Optimisation</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="paps-allocation-centre" href="#"><span class="material-symbols-outlined text-[16px]">schema</span>PAPS 2.0 Allocation</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="intelligence-and-analytics" href="#"><span class="material-symbols-outlined text-[16px]">query_stats</span>Intelligence &amp; Data</a></div><div class="px-space-md py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-outline">Network &amp; Custody</div><div class="flex flex-col gap-0.5 mb-space-sm"><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="donation-management" href="#"><span class="material-symbols-outlined text-[16px]">inventory_2</span>Donation Intake</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="ngo-directory" href="#"><span class="material-symbols-outlined text-[16px]">hub</span>NGO Directory</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="traceability-and-qr" href="#"><span class="material-symbols-outlined text-[16px]">qr_code_2</span>QR Traceability</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="alert-and-incident-centre" href="#"><span class="material-symbols-outlined text-[16px]">warning</span>Alert &amp; Incidents</a></div><div class="px-space-md py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-outline">Portals &amp; Access</div><div class="flex flex-col gap-0.5"><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="food-donor-portal" href="#"><span class="material-symbols-outlined text-[16px]">corporate_fare</span>Donor Portal</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="ngo-partner-portal" href="#"><span class="material-symbols-outlined text-[16px]">groups</span>NGO Partner Portal</a><a class="flex items-center gap-space-sm px-space-md py-space-xs font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="volunteer-dispatch" href="#"><span class="material-symbols-outlined text-[16px]">hail</span>Volunteer Dispatch</a></div></nav></div><div class="p-space-md bg-surface-container-lowest flex flex-col gap-space-xs"><div class="flex items-center justify-between font-data-mono-sm text-data-mono-sm text-on-surface-variant"><span>42.8 ms</span><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="uppercase text-on-surface">SYNCED</span></div></div><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase pt-space-xs" data-path="system-settings" href="#"><span class="material-symbols-outlined text-[14px]">settings</span><span>System Settings</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-12 bg-surface/90 backdrop-blur-md z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-sm flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-on-surface-variant text-[16px]">search</span><input class="w-full h-8 pl-8 pr-space-sm bg-surface-container-lowest text-on-surface placeholder:text-outline-variant font-body-sm text-body-sm rounded-DEFAULT focus:outline-none focus:ring-1 focus:ring-primary-container transition-all" placeholder="VIN, Consignment ID, Donor Batch, Hub..." type="text"/></div><span class="inline-flex items-center px-space-sm py-0.5 rounded-DEFAULT bg-surface-container-high text-[#58B887] font-label-sm text-label-sm uppercase tracking-wide">ALL FEEDS OPERATIONAL</span></div><div class="flex items-center gap-space-lg"><div class="hidden xl:flex items-center gap-space-md"><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm uppercase text-outline">UTC CLOCK</span><span class="font-data-mono-sm text-data-mono-sm text-on-surface">14:26:09Z</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm uppercase text-outline">LOCAL</span><span class="font-data-mono-sm text-data-mono-sm text-on-surface">10:26:09 EST</span></div></div><div class="relative flex items-center"><button class="relative p-1 text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="absolute top-0 right-0 w-3.5 h-3.5 bg-primary-container rounded-full text-on-primary-container font-label-sm text-[9px] flex items-center justify-center font-bold">4</span></button></div><div class="flex items-center bg-surface-container-lowest px-space-sm py-1 rounded-DEFAULT"><span class="material-symbols-outlined text-outline text-[14px] mr-1">badge</span><select class="bg-transparent text-on-surface font-label-sm text-label-sm uppercase focus:outline-none cursor-pointer"><option class="bg-surface-container" value="admin">Administrator</option><option class="bg-surface-container" value="donor">Food Donor</option><option class="bg-surface-container" value="ngo">NGO Partner</option><option class="bg-surface-container" value="dispatch">Volunteer Dispatch</option></select></div><div class="flex items-center gap-space-sm pl-space-sm"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-md text-label-md text-on-surface leading-tight">Alex Mercer</span><span class="font-label-sm text-label-sm text-outline leading-tight">HQ Dispatch Director</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-12 min-h-screen bg-surface-container-lowest px-space-lg"><div class="flex flex-col w-full text-on-surface">
+<!-- Top Operational Context Header Bar -->
+<section class="flex flex-col gap-space-sm pb-space-md">
+<!-- Sub-rail: Title & Solver Status & Action Triggers -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-lg text-headline-lg uppercase tracking-tight text-on-surface">Route Optimisation Centre</span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-DEFAULT bg-surface-container-high text-[#58B887] font-label-sm text-label-sm tracking-wider uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-[#58B887] animate-pulse"></span>
+              OR-TOOLS VRP ENGINE: ONLINE (6 SOLVERS ACTIVE)
+            </span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-outline uppercase tracking-wider">Logistics Telemetry Cluster // MAD-NODE-4 // Multi-Depot Perishability Constrained VRP</span>
+</div>
+</div>
+<!-- Optimization Control Bar -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center bg-surface-container-lowest px-space-sm py-1 rounded-DEFAULT gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase text-outline">Perishability Penalty:</span>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">0.85 λ</span>
+<div class="w-16 h-1.5 bg-surface-container-high rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full w-[85%]"></div>
+</div>
+</div>
+<div class="flex items-center bg-surface-container-lowest px-space-sm py-1 rounded-DEFAULT gap-space-xs">
+<span class="material-symbols-outlined text-[15px] text-outline">timelapse</span>
+<span class="font-label-sm text-label-sm uppercase text-outline">Window:</span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface bg-surface-container px-1 py-0.5 rounded-DEFAULT">Strict (±10m)</span>
+</div>
+<button class="flex items-center gap-space-xs bg-surface-container hover:bg-surface-container-high px-space-md py-1.5 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">balance</span>
+<span>Compare Algorithms</span>
+</button>
+<button class="flex items-center gap-space-xs bg-primary-container hover:bg-secondary-container active:bg-on-primary-fixed text-on-primary-container px-space-lg py-1.5 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider transition-all shadow-md" id="vrp-reoptimise-btn" type="button">
+<span class="material-symbols-outlined text-[16px] animate-spin-reverse">hub</span>
+<span>Re-optimise All Routes</span>
+</button>
+</div>
+</div>
+<!-- Quick Metrics Bar -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-space-sm">
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline">Distance Routed Today</span>
+<span class="material-symbols-outlined text-[16px] text-outline">straighten</span>
+</div>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold tracking-tight">1,842</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">km</span>
+<span class="font-label-sm text-label-sm text-[#58B887] ml-auto font-bold">-12.4% vs base</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline">Fleet CO2 Mitigated</span>
+<span class="material-symbols-outlined text-[16px] text-[#58B887]">co2</span>
+</div>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-data-mono-lg text-data-mono-lg text-[#58B887] font-bold tracking-tight">412</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">kg</span>
+<span class="font-label-sm text-label-sm text-[#58B887] ml-auto">SAVED</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline">Efficiency Index</span>
+<span class="material-symbols-outlined text-[16px] text-primary">speed</span>
+</div>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold tracking-tight">96.2</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">%</span>
+<span class="font-label-sm text-label-sm text-[#58B887] ml-auto">+3.1% σ</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline">Perishability SLA</span>
+<span class="material-symbols-outlined text-[16px] text-outline">hourglass_empty</span>
+</div>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold tracking-tight">99.1</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">%</span>
+<span class="font-label-sm text-label-sm text-[#58B887] ml-auto">0 VIOLATIONS</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-DEFAULT col-span-2 md:col-span-1 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline">Active Fleet Units</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">local_shipping</span>
+</div>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-data-mono-lg text-data-mono-lg text-primary font-bold tracking-tight">8</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">Units</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant ml-auto">42 Stops Queue</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Geospatial-Dominant Command Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md pb-space-lg">
+<!-- Geospatial Routing Canvas (~72% screen width / 9 Cols desktop) -->
+<section class="lg:col-span-8 xl:col-span-9 flex flex-col relative rounded-DEFAULT overflow-hidden bg-surface-container-lowest min-h-[680px] shadow-2xl">
+<!-- Floating Top Layer: Map Mode Tactical Selector -->
+<div class="absolute top-space-md left-space-md z-30 flex items-center gap-space-xs bg-surface-container/90 backdrop-blur-md p-1 rounded-DEFAULT shadow-lg">
+<button class="px-space-md py-1 rounded-DEFAULT bg-surface-container-high text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[13px] text-primary">route</span>
+          Road Vector
+        </button>
+<button class="px-space-md py-1 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[13px]">heat_pump</span>
+          PAPS Equity Heatmap
+        </button>
+<button class="px-space-md py-1 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[13px]">traffic</span>
+          Traffic Congestion
+        </button>
+<button class="px-space-md py-1 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[13px] text-primary-container">thermostat</span>
+          Perishability Corridor
+        </button>
+</div>
+<!-- Floating Map Legend Indicator -->
+<div class="absolute top-space-md right-space-md z-30 hidden md:flex flex-col gap-1 bg-surface-container/90 backdrop-blur-md px-space-md py-space-xs rounded-DEFAULT shadow-lg">
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm uppercase text-outline">
+<span class="w-3 h-0.5 bg-primary-container inline-block"></span>
+<span>TRK-02 // Reefer Heavy (Active)</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm uppercase text-outline">
+<span class="w-3 h-0.5 bg-[#E7A94B] inline-block"></span>
+<span>TRK-04 // Secondary Cargo</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm uppercase text-outline">
+<span class="w-3 h-0.5 border-t border-dashed border-primary inline-block"></span>
+<span>VAN-01 // Critical Perishable Rescue</span>
+</div>
+</div>
+<!-- High-Contrast Night-Mode Geospatial SVG Map Canvas -->
+<div class="w-full h-full relative flex-1 bg-[#090A0C] overflow-hidden select-none min-h-[640px]">
+<!-- Vector Map Infrastructure -->
+<svg class="w-full h-full absolute inset-0 text-slate-800" preserveaspectratio="none" viewbox="0 0 1000 680" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<!-- High-tech Grid Pattern -->
+<pattern height="40" id="tactical-grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="#181B20" stroke-width="0.8"></path>
+<circle cx="0" cy="0" fill="#30343C" r="1"></circle>
+</pattern>
+<!-- Glow Filters for Crimson Telemetry Vectors -->
+<filter height="140%" id="crimson-glow" width="140%" x="-20%" y="-20%">
+<fegaussianblur result="blur" stddeviation="3.5"></fegaussianblur>
+<femerge>
+<femergenode in="blur"></femergenode>
+<femergenode in="SourceGraphic"></femergenode>
+</femerge>
+</filter>
+<!-- Marker Defs -->
+<marker id="arrow-crimson" markerheight="4" markerwidth="4" orient="auto-start-reverse" refx="5" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#E32636"></path>
+</marker>
+<marker id="arrow-amber" markerheight="4" markerwidth="4" orient="auto-start-reverse" refx="5" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#E7A94B"></path>
+</marker>
+</defs>
+<!-- Canvas Base Grid -->
+<rect fill="url(#tactical-grid)" height="100%" width="100%"></rect>
+<!-- Waterway: Manzanares River Vector -->
+<path d="M 320 0 C 340 180, 270 320, 310 500 C 330 580, 390 640, 440 680" fill="none" stroke="#12161E" stroke-linecap="round" stroke-width="14"></path>
+<path d="M 320 0 C 340 180, 270 320, 310 500 C 330 580, 390 640, 440 680" fill="none" stroke="#1B2230" stroke-width="4"></path>
+<!-- Madrid Beltways & Major Arterials (M-30, M-40, A-42, M-50) -->
+<!-- Outer M-50 / M-40 Peripheral Arterial Rings -->
+<ellipse cx="480" cy="340" fill="none" rx="420" ry="290" stroke="#171A20" stroke-width="4"></ellipse>
+<ellipse cx="480" cy="340" fill="none" rx="270" ry="190" stroke="#22262D" stroke-dasharray="8 4" stroke-width="2.5"></ellipse>
+<ellipse cx="480" cy="340" fill="none" rx="150" ry="110" stroke="#1F232B" stroke-width="1.5"></ellipse>
+<!-- Secondary Arterial Radial Spiders -->
+<path d="M 480 340 L 920 180 M 480 340 L 80 580 M 480 340 L 120 120 M 480 340 L 820 620 M 480 340 L 490 30 M 480 340 L 470 670" stroke="#191D24" stroke-width="1.8"></path>
+<!-- Road Street Meshes (Local Madrid District Grids) -->
+<g stroke="#14171E" stroke-width="1">
+<path d="M 420 220 L 580 220 M 420 250 L 600 250 M 410 280 L 620 280 M 400 310 L 630 310"></path>
+<path d="M 440 190 L 440 330 M 480 190 L 480 340 M 520 200 L 520 330 M 560 210 L 560 340"></path>
+<!-- South-west logistics cluster grid (Getafe / Leganes / Mostoles) -->
+<path d="M 120 460 L 320 460 M 110 500 L 340 500 M 130 540 L 300 540"></path>
+<path d="M 160 440 L 160 560 M 210 440 L 210 570 M 260 450 L 260 560"></path>
+<!-- East San Fernando industrial cluster -->
+<path d="M 720 280 L 880 280 M 710 320 L 900 320 M 740 360 L 890 360"></path>
+</g>
+<!-- ROUTE 02: TRK-04 (San Fernando -> Chamartín -> Cruz Roja) [Amber] -->
+<path d="M 830 260 L 760 270 L 660 230 L 560 200 L 510 240 L 420 310 L 360 360" fill="none" marker-end="url(#arrow-amber)" opacity="0.75" stroke="#E7A94B" stroke-dasharray="6 3" stroke-width="2.5"></path>
+<!-- ROUTE 03: VAN-01 (Elena Gomez, Urgent Dairy/Bakery Rescue) [Pulsing Crimson] -->
+<path d="M 480 120 L 430 160 L 380 180 L 360 260 L 290 320 L 230 380" fill="none" opacity="0.85" stroke="#FF4B55" stroke-dasharray="4 4" stroke-width="2">
+<animate attributename="stroke-dashoffset" dur="1s" from="20" repeatcount="indefinite" to="0"></animate>
+</path>
+<!-- ROUTE 01 [PRIMARY]: TRK-02 (Carlos Rivera) Multistage Vector Polyline -->
+<!-- Follows Actual Road Arteries: Central Hub (480, 340) -> Mercamadrid S4 (580, 560) -> Caritas Mostoles (180, 520) -> Cruz Roja Aluche (320, 390) -->
+<!-- Glow underlay -->
+<path d="M 480 340 L 510 400 L 540 470 L 580 560 L 500 570 L 390 550 L 290 540 L 180 520 L 210 470 L 260 430 L 320 390" fill="none" filter="url(#crimson-glow)" opacity="0.25" stroke="#E32636" stroke-width="7"></path>
+<!-- Completed Section (Hub -> Mercamadrid S4) [Muted Crimson] -->
+<path d="M 480 340 L 510 400 L 540 470 L 580 560" fill="none" stroke="#7D202B" stroke-linecap="round" stroke-width="3.5"></path>
+<!-- Active Segment (Mercamadrid -> Caritas Móstoles) [Glowing Solid Crimson with Flow Indicator] -->
+<path d="M 580 560 L 500 570 L 390 550 L 290 540 L 180 520" fill="none" marker-end="url(#arrow-crimson)" marker-mid="url(#arrow-crimson)" stroke="#E32636" stroke-linecap="round" stroke-width="3.5"></path>
+<!-- En Route / Next Legs (Caritas -> Cruz Roja Aluche) -->
+<path d="M 180 520 L 210 470 L 260 430 L 320 390" fill="none" stroke="#E32636" stroke-dasharray="8 4" stroke-opacity="0.85" stroke-width="2.5"></path>
+<!-- Route 01 Waypoint Nodes SVG Glyphs -->
+<!-- Depot Node: Central Madrid Logistics -->
+<circle cx="480" cy="340" fill="#181B20" r="7" stroke="#7D202B" stroke-width="2"></circle>
+<circle cx="480" cy="340" fill="#E32636" r="3"></circle>
+<!-- Stop 1 (Completed): Mercamadrid S4 -->
+<circle cx="580" cy="560" fill="#181B20" r="9" stroke="#58B887" stroke-width="2"></circle>
+<polyline fill="none" points="576,560 579,563 585,557" stroke="#58B887" stroke-width="2"></polyline>
+<!-- Stop 2 (Active Target): Caritas Móstoles -->
+<circle cx="180" cy="520" fill="rgba(227, 38, 54, 0.15)" r="16">
+<animate attributename="r" dur="2s" repeatcount="indefinite" values="10;22;10"></animate>
+<animate attributename="opacity" dur="2s" repeatcount="indefinite" values="0.8;0;0.8"></animate>
+</circle>
+<circle cx="180" cy="520" fill="#E32636" r="8" stroke="#ffffff" stroke-width="1.5"></circle>
+<!-- Stop 3: Aluche Hub -->
+<circle cx="320" cy="390" fill="#181B20" r="7" stroke="#E32636" stroke-width="2"></circle>
+<circle cx="320" cy="390" fill="#E32636" r="2.5"></circle>
+<!-- Active Truck Live Vector Marker (Carlos Rivera - Currently between Km 34 and Km 48) -->
+<g transform="translate(370, 552) rotate(-170)">
+<ellipse cx="0" cy="0" fill="#E32636" opacity="0.9" rx="14" ry="7"></ellipse>
+<polygon fill="#E32636" points="12,-4 20,0 12,4"></polygon>
+<circle cx="0" cy="0" fill="#FFFFFF" r="3"></circle>
+</g>
+</svg>
+<!-- Dynamic HTML Tactical Overlay Cards (Pinned Geographically via Coordinates) -->
+<!-- Pickup Marker 1: Mercamadrid Sector 4 -->
+<div class="absolute left-[56%] top-[74%] transform -translate-x-1/2 -translate-y-full pointer-events-auto group z-20">
+<div class="bg-surface-container/95 backdrop-blur-md px-space-sm py-1 rounded-DEFAULT shadow-lg flex items-center gap-space-xs cursor-pointer hover:bg-surface-container-high transition-transform hover:-translate-y-0.5">
+<span class="w-4 h-4 rounded-DEFAULT bg-surface-container-highest flex items-center justify-center text-[#58B887]">
+<span class="material-symbols-outlined text-[12px]">inventory_2</span>
+</span>
+<div class="flex flex-col leading-none">
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface uppercase font-bold">Mercamadrid S4</span>
+<span class="font-data-mono-sm text-[9px] text-[#58B887]">COMPLETED</span>
+</div>
+<span class="font-data-mono-sm text-[10px] text-outline">1,200 kg Produce // Expiry: 72h</span>
+</div>
+</div>
+</div>
+<!-- Stop 2 Marker: Caritas Móstoles (ACTIVE ETA) -->
+<div class="absolute left-[18%] top-[70%] transform -translate-x-1/2 -translate-y-full pointer-events-auto z-20">
+<div class="bg-surface-container-high px-space-sm py-1.5 rounded-DEFAULT shadow-2xl flex flex-col gap-0.5 cursor-pointer animate-pulse-subtle">
+<div class="flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-primary">shield</span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">Caritas Móstoles</span>
+</div>
+<span class="px-1 py-0.2 rounded-DEFAULT bg-secondary-container text-on-primary-container font-label-sm text-[9px] uppercase font-bold">Active Next</span>
+</div>
+<div class="flex items-center justify-between text-outline font-data-mono-sm text-[10px] gap-space-md">
+<span>Recv: 15:30 - 16:30</span>
+<span class="text-primary font-bold">ETA: 15:48 (1h 22m)</span>
+</div>
+<div class="flex items-center justify-between text-outline font-data-mono-sm text-[10px]">
+<span>Cap: 92% (Cold Available)</span>
+<span class="text-on-surface font-semibold">-529 kg Offload</span>
+</div>
+</div>
+</div>
+<!-- Stop 3 Marker: Cruz Roja Aluche Hub -->
+<div class="absolute left-[32%] top-[51%] transform -translate-x-1/2 -translate-y-full pointer-events-auto z-20 hidden md:block">
+<div class="bg-surface-container/90 backdrop-blur-md px-space-sm py-1 rounded-DEFAULT shadow-md flex items-center gap-space-xs cursor-pointer hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-[13px] text-outline">local_hospital</span>
+<div class="flex flex-col leading-none">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">Cruz Roja Aluche</span>
+<span class="font-data-mono-sm text-[10px] text-outline">Drop: 880 kg Dairy // Expiry Buf: 4h 10m</span>
+</div>
+</div>
+</div>
+<!-- Truck TRK-02 Dynamic Live Speed Bubble -->
+<div class="absolute left-[38%] top-[77%] transform -translate-x-1/2 pointer-events-auto z-20">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md px-2 py-0.5 rounded-DEFAULT shadow-xl flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface font-bold">TRK-02</span>
+<span class="font-data-mono-sm text-[10px] text-outline">78 km/h</span>
+<span class="font-data-mono-sm text-[10px] text-primary">Heading 265°</span>
+</div>
+</div>
+<!-- Secondary Vehicle Puck: TRK-04 In East Corridor -->
+<div class="absolute left-[64%] top-[30%] transform -translate-x-1/2 pointer-events-auto z-20 hidden sm:flex items-center gap-1 bg-surface-container/80 backdrop-blur-sm px-1.5 py-0.5 rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-[#E7A94B]"></span>
+<span class="font-data-mono-sm text-[10px] text-on-surface">TRK-04: 64 km/h (M-30 N)</span>
+</div>
+<!-- Emergency Urgent Run Puck: VAN-01 -->
+<div class="absolute left-[35%] top-[25%] pointer-events-auto z-20 hidden sm:flex items-center gap-1 bg-surface-container/80 backdrop-blur-sm px-1.5 py-0.5 rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-data-mono-sm text-[10px] text-primary">VAN-01 (Urgent Dairy Run)</span>
+</div>
+<!-- Floating Map Widget: Bottom-Center Route Comparison HUD -->
+<div class="absolute bottom-space-md left-space-md right-space-md md:left-1/2 md:transform md:-translate-x-1/2 md:w-[580px] z-30">
+<div class="bg-surface-container-high/95 backdrop-blur-md p-space-sm rounded-DEFAULT shadow-2xl">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Real-Time Routing Solver Benchmark (RT-MAD-2025-09)</span>
+<span class="font-data-mono-sm text-[10px] text-[#58B887] uppercase font-bold">Converged in 142ms</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<!-- Baseline Model -->
+<div class="bg-surface-container-low p-space-xs rounded-DEFAULT flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] uppercase text-outline">Standard Dijkstra Baseline</span>
+<span class="font-label-sm text-[9px] text-outline">STATIC VRP</span>
+</div>
+<div class="flex items-baseline justify-between mt-1">
+<div class="flex items-baseline gap-1">
+<span class="font-data-mono-md text-data-mono-md text-on-surface">84.2</span>
+<span class="font-data-mono-sm text-[10px] text-outline">km</span>
+</div>
+<span class="font-data-mono-sm text-[11px] text-on-surface">2h 15m</span>
+<span class="font-label-sm text-[9px] text-primary font-bold">3 High Expiry Risks</span>
+</div>
+</div>
+<!-- PAPS 2.0 Engine -->
+<div class="bg-surface-container-lowest p-space-xs rounded-DEFAULT flex flex-col justify-between shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] uppercase text-primary font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                    PAPS 2.0 Perishability VRP
+                  </span>
+<span class="font-label-sm text-[9px] text-[#58B887] font-bold">OPTIMAL</span>
+</div>
+<div class="flex items-baseline justify-between mt-1">
+<div class="flex items-baseline gap-1">
+<span class="font-data-mono-md text-data-mono-md text-primary font-bold">71.8</span>
+<span class="font-data-mono-sm text-[10px] text-[#58B887] font-bold">(-14.7%)</span>
+</div>
+<span class="font-data-mono-sm text-[11px] text-on-surface font-semibold">1h 48m</span>
+<span class="font-label-sm text-[9px] text-[#58B887] font-bold">0 Expiry Breaches (99.8%)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Map Nav Tool Docks (Bottom-Right) -->
+<div class="absolute bottom-space-md right-space-md z-30 flex flex-col gap-1">
+<button class="w-8 h-8 rounded-DEFAULT bg-surface-container/90 hover:bg-surface-container-high text-on-surface flex items-center justify-center shadow-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+<button class="w-8 h-8 rounded-DEFAULT bg-surface-container/90 hover:bg-surface-container-high text-on-surface flex items-center justify-center shadow-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<button class="w-8 h-8 rounded-DEFAULT bg-surface-container/90 hover:bg-surface-container-high text-on-surface flex items-center justify-center shadow-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">my_location</span>
+</button>
+<button class="w-8 h-8 rounded-DEFAULT bg-surface-container/90 hover:bg-surface-container-high text-on-surface flex items-center justify-center shadow-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">3d_rotation</span>
+</button>
+<button class="w-8 h-8 rounded-DEFAULT bg-surface-container/90 hover:bg-surface-container-high text-on-surface flex items-center justify-center shadow-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">fullscreen</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Right Route Detail & Delivery Stop Sequence Panel (~28% screen width / 3-4 Cols) -->
+<aside class="lg:col-span-4 xl:col-span-3 flex flex-col gap-space-sm">
+<!-- Vehicle Selector Segmented Tabs -->
+<div class="flex items-center gap-1 p-1 bg-surface-container-lowest rounded-DEFAULT overflow-x-auto">
+<button class="flex-1 py-1 px-2 rounded-DEFAULT bg-surface-container-high text-on-surface font-label-sm text-label-sm uppercase font-bold truncate text-center shadow-sm" type="button">
+          TRK-02
+        </button>
+<button class="flex-1 py-1 px-2 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase truncate text-center transition-colors" type="button">
+          TRK-04
+        </button>
+<button class="flex-1 py-1 px-2 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase truncate text-center transition-colors" type="button">
+          VAN-01
+        </button>
+<button class="flex-1 py-1 px-2 rounded-DEFAULT text-outline hover:text-on-surface font-label-sm text-label-sm uppercase truncate text-center transition-colors" type="button">
+          TRK-01
+        </button>
+</div>
+<!-- Selected Route Summary Card -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col gap-space-sm shadow-md">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Consignment Sequence</span>
+<div class="flex items-center gap-space-xs mt-0.5">
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold">RT-MAD-2025-09</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-primary-container text-on-primary-container font-label-sm text-[9px] uppercase font-bold">Active</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-DEFAULT bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-primary">kitchen</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-xs rounded-DEFAULT">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] uppercase text-outline">Driver &amp; Unit</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">Carlos Rivera</span>
+<span class="font-data-mono-sm text-[10px] text-outline">Reefer 12T (Cold +4°C)</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-[10px] uppercase text-outline">ETA Complete</span>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">17:35 CET</span>
+<span class="font-data-mono-sm text-[10px] text-[#58B887]">71.8 km Remaining</span>
+</div>
+</div>
+<!-- Cargo Capacity Progress Ring / Bar -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm uppercase">
+<span class="text-outline">Capacity Utilisation</span>
+<span class="text-on-surface font-mono font-bold">2,785 / 3,400 kg <span class="text-primary">(82%)</span></span>
+</div>
+<div class="w-full h-2 bg-surface-container-lowest rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full w-[82%]"></div>
+</div>
+<div class="flex items-center justify-between font-data-mono-sm text-[10px] text-outline">
+<span>6 Stops Assigned</span>
+<span>2 Pickups • 4 Drop-offs</span>
+</div>
+</div>
+</div>
+<!-- Sequential Stop Timeline Header -->
+<div class="flex items-center justify-between px-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Sequential Stop Manifest</span>
+<span class="font-data-mono-sm text-[11px] text-primary">Stop 2 of 4 In Progress</span>
+</div>
+<!-- Stop Sequence Timeline List -->
+<div class="flex flex-col gap-space-xs max-h-[420px] overflow-y-auto pr-1">
+<!-- Stop 1: Completed -->
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex gap-space-sm opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center text-[#58B887]">
+<span class="material-symbols-outlined text-[14px]">done</span>
+</div>
+<div class="w-0.5 flex-1 bg-surface-container-highest my-1"></div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface truncate">Stop 1: Mercamadrid Sector 4</span>
+<span class="font-data-mono-sm text-[10px] text-[#58B887]">14:10 DEP</span>
+</div>
+<span class="font-body-sm text-[11px] text-outline">Donor: Fresh Produce Logistics S.L.</span>
+<div class="flex items-center justify-between mt-1 text-[10px] font-data-mono-sm text-outline">
+<span class="text-[#58B887] font-semibold">+1,200 kg Loaded</span>
+<span>Quality Grade: A</span>
+</div>
+</div>
+</div>
+<!-- Stop 2: Active Next -->
+<div class="bg-surface-container-high p-space-sm rounded-DEFAULT flex gap-space-sm shadow-md">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container animate-pulse">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+</div>
+<div class="w-0.5 flex-1 bg-primary my-1"></div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 truncate">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface">Stop 2: Caritas Móstoles</span>
+</div>
+<span class="font-data-mono-sm text-[10px] text-primary font-bold">ETA 15:48</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant font-medium">Recipient NGO: Community Kitchen Central</span>
+<div class="flex items-center justify-between mt-1 text-[10px] font-data-mono-sm">
+<span class="text-primary font-semibold">-529 kg Prepared Meals</span>
+<span class="text-outline">Window: 15:30 - 16:30</span>
+</div>
+<div class="mt-1 flex items-center gap-1 text-[10px] font-data-mono-sm text-[#58B887] bg-surface-container-lowest px-1.5 py-0.5 rounded-DEFAULT">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+<span>Dock #3 Reserved • Cold Storage OK</span>
+</div>
+</div>
+</div>
+<!-- Stop 3: En Route -->
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex gap-space-sm">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-container-low flex items-center justify-center text-outline">
+<span class="font-data-mono-sm text-[11px]">3</span>
+</div>
+<div class="w-0.5 flex-1 bg-surface-container-highest my-1"></div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface truncate">Stop 3: Cruz Roja Aluche Hub</span>
+<span class="font-data-mono-sm text-[10px] text-outline">ETA 16:25</span>
+</div>
+<span class="font-body-sm text-[11px] text-outline">Recipient NGO: Emergency Distribution Depot</span>
+<div class="flex items-center justify-between mt-1 text-[10px] font-data-mono-sm text-outline">
+<span class="text-on-surface font-semibold">-880 kg Dairy / Fresh Milk</span>
+<span class="text-primary font-bold">Expiry Buffer: 4h 10m</span>
+</div>
+</div>
+</div>
+<!-- Stop 4: Scheduled Final -->
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex gap-space-sm">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-container-low flex items-center justify-center text-outline">
+<span class="font-data-mono-sm text-[11px]">4</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface truncate">Stop 4: Chamartín Volunteer Point</span>
+<span class="font-data-mono-sm text-[10px] text-outline">ETA 17:05</span>
+</div>
+<span class="font-body-sm text-[11px] text-outline">Recipient: Neighborhood Pantry Guild</span>
+<div class="flex items-center justify-between mt-1 text-[10px] font-data-mono-sm text-outline">
+<span class="text-on-surface font-semibold">-1,376 kg Dry Ambient Goods</span>
+<span class="text-[#58B887]">Non-Critical Window</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Panel Buttons -->
+<div class="flex flex-col gap-space-xs mt-auto pt-space-xs">
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="flex items-center justify-center gap-1 bg-surface-container hover:bg-surface-container-high py-2 rounded-DEFAULT font-label-sm text-label-sm uppercase tracking-wider text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px] text-outline">swap_vert</span>
+<span>Reorder Stops</span>
+</button>
+<button class="flex items-center justify-center gap-1 bg-surface-container hover:bg-surface-container-high py-2 rounded-DEFAULT font-label-sm text-label-sm uppercase tracking-wider text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">add_location_alt</span>
+<span>Inject Pickup</span>
+</button>
+</div>
+<button class="w-full flex items-center justify-center gap-space-xs bg-primary-container hover:bg-secondary-container text-on-primary-container py-2.5 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider transition-colors shadow-md" type="button">
+<span class="material-symbols-outlined text-[16px]">send_to_mobile</span>
+<span>Send Reroute to In-Cab Display</span>
+</button>
+<button class="w-full flex items-center justify-center gap-space-xs bg-surface-container-lowest hover:bg-surface-container text-outline hover:text-on-surface py-1.5 rounded-DEFAULT font-label-sm text-label-sm uppercase tracking-wider transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">receipt_long</span>
+<span>Export Turn-by-Turn Manifest (.JSON / .PDF)</span>
+</button>
+</div>
+</aside>
+</div>
+</div>
+<script>
+  (function initRouteOptimisationControls() {
+    const reoptimiseBtn = document.getElementById('vrp-reoptimise-btn');
+    if (reoptimiseBtn) {
+      reoptimiseBtn.addEventListener('click', function() {
+        const icon = this.querySelector('.material-symbols-outlined');
+        const originalText = this.querySelector('span:last-child').textContent;
+        this.querySelector('span:last-child').textContent = 'SOLVING MULTI-DEPOT VRP...';
+        this.classList.add('opacity-80', 'pointer-events-none');
+        if (icon) icon.classList.add('animate-spin');
+
+        setTimeout(() => {
+          this.querySelector('span:last-child').textContent = 'ROUTES SYNCHRONISED';
+          this.classList.remove('opacity-80');
+          if (icon) icon.classList.remove('animate-spin');
+          setTimeout(() => {
+            this.querySelector('span:last-child').textContent = originalText;
+            this.classList.remove('pointer-events-none');
+          }, 1800);
+        }, 1100);
+      });
+    }
+  })();
+</script></main></div></body></html>

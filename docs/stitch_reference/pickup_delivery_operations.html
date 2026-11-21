@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-primary":"#bf0023","primary-fixed":"#ffdad7","tertiary-container":"#c0525a","on-error":"#690005","tertiary-fixed":"#ffdada","primary":"#ffb3af","surface-container-lowest":"#0c0e12","secondary":"#ffb3b1","on-background":"#e2e2e8","outline":"#ac8886","secondary-container":"#ad0123","surface-container-high":"#282a2e","inverse-on-surface":"#2f3035","on-secondary":"#680011","on-primary":"#68000e","secondary-fixed":"#ffdad8","on-secondary-fixed-variant":"#92001c","on-primary-container":"#fffeff","secondary-fixed-dim":"#ffb3b1","surface-dim":"#111317","surface-container":"#1e2024","on-tertiary-fixed":"#40000b","on-surface-variant":"#e6bdba","primary-fixed-dim":"#ffb3af","on-tertiary-container":"#fffeff","surface-variant":"#333539","surface-container-highest":"#333539","on-secondary-fixed":"#410007","on-secondary-container":"#ffb8b5","error-container":"#93000a","on-primary-fixed":"#410005","background":"#111317","tertiary":"#ffb3b4","surface":"#111317","error":"#ffb4ab","primary-container":"#e32636","inverse-surface":"#e2e2e8","on-tertiary-fixed-variant":"#82242f","on-primary-fixed-variant":"#930018","on-tertiary":"#630b1a","on-surface":"#e2e2e8","outline-variant":"#5c3f3e","surface-container-low":"#1a1c20","surface-bright":"#37393e","on-error-container":"#ffdad6","tertiary-fixed-dim":"#ffb3b4","surface-tint":"#ffb3af"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"1.5rem","space-sm":"0.5rem","margin-mobile":"0.75rem","space-md":"0.75rem","space-lg":"1rem","gutter":"0.75rem","space-xs":"0.25rem","margin":"1rem","gutter-mobile":"0.5rem"},"fontFamily":{"label-sm":["Space Grotesk"],"data-mono-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"body-md":["Inter"],"display-lg-mobile":["Space Grotesk"],"body-lg":["Inter"],"headline-lg":["Space Grotesk"],"data-mono-md":["Space Grotesk"],"headline-sm":["Space Grotesk"],"display-lg":["Space Grotesk"],"label-md":["Space Grotesk"],"data-mono-lg":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"]},"fontSize":{"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.08em","fontWeight":"700"}],"data-mono-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"body-md":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg-mobile":["24px",{"lineHeight":"30px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-mono-md":["14px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"500"}],"headline-sm":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"600"}],"data-mono-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest border-r border-surface-variant flex flex-col z-50"><div class="h-14 px-space-lg flex items-center justify-between border-b border-surface-variant bg-surface-container-low"><div class="flex items-center gap-space-sm"><div class="w-2.5 h-2.5 rounded-full bg-primary-container shadow-[0_0_8px_rgba(227,38,54,0.6)]"></div><span class="font-label-lg text-label-lg tracking-widest text-on-surface uppercase">NOURISH<span class="text-primary-container">NET</span></span></div><span class="font-data-mono-sm text-data-mono-sm px-space-xs py-0.5 rounded bg-surface-container text-outline border border-surface-variant">v2.0-CORE</span></div><nav class="flex-1 px-space-md py-space-md space-y-space-md overflow-y-auto" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_12px_rgba(227,38,54,0.35)]"><div class="space-y-1"><p class="px-space-sm py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline">CORE OPERATIONS</p><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="operations-command-centre" href="#"><span class="material-symbols-outlined text-lg">dashboard</span><span class="font-body-md text-body-md">Operations Command</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="donation-management" href="#"><span class="material-symbols-outlined text-lg">inventory_2</span><span class="font-body-md text-body-md">Donation Management</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="ngo-directory-and-requirements" href="#"><span class="material-symbols-outlined text-lg">corporate_fare</span><span class="font-body-md text-body-md">NGO Directory</span></a></div><div class="space-y-1"><p class="px-space-sm py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline">INTELLIGENCE ENGINE</p><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="intelligence-and-analytics" href="#"><span class="material-symbols-outlined text-lg">monitoring</span><span class="font-body-md text-body-md">Intelligence &amp; Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="paps-2-0-allocation" href="#"><span class="material-symbols-outlined text-lg">account_tree</span><span class="font-body-md text-body-md">PAPS 2.0 Allocation</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="route-optimisation" href="#"><span class="material-symbols-outlined text-lg">alt_route</span><span class="font-body-md text-body-md">Route Optimisation</span></a></div><div class="space-y-1"><p class="px-space-sm py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline">DISTRIBUTION &amp; TRACEABILITY</p><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-1.5 rounded transition-all bg-primary-container text-on-primary-container font-semibold shadow-[0_0_12px_rgba(227,38,54,0.35)]" data-path="pickup-and-delivery-operations" href="#"><span class="material-symbols-outlined text-lg">local_shipping</span><span class="font-body-md text-body-md">Pickup &amp; Delivery</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="traceability-and-qr" href="#"><span class="material-symbols-outlined text-lg">qr_code_2</span><span class="font-body-md text-body-md">Traceability &amp; QR</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="alerts-and-incidents" href="#"><span class="material-symbols-outlined text-lg">warning</span><span class="font-body-md text-body-md">Alerts &amp; Incidents</span></a></div><div class="space-y-1"><p class="px-space-sm py-1 font-label-sm text-label-sm uppercase tracking-wider text-outline">PORTALS &amp; ACCESS</p><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="donor-portal" href="#"><span class="material-symbols-outlined text-lg">badge</span><span class="font-body-md text-body-md">Donor Portal</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="ngo-partner-portal" href="#"><span class="material-symbols-outlined text-lg">handshake</span><span class="font-body-md text-body-md">NGO Partner Portal</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="volunteer-dispatch" href="#"><span class="material-symbols-outlined text-lg">directions_run</span><span class="font-body-md text-body-md">Volunteer Dispatch</span></a></div></nav><div class="p-space-md border-t border-surface-variant bg-surface-container-low/50 space-y-space-xs"><div class="flex items-center justify-between px-space-xs py-1 text-outline"><div class="flex items-center gap-1.5"><span class="inline-block w-1.5 h-1.5 rounded-full bg-[#58B887]"></span><span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant">SYNCED</span></div><span class="font-data-mono-sm text-data-mono-sm text-on-surface">42.8 MS</span></div><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="system-settings" href="#"><span class="material-symbols-outlined text-lg">settings</span><span class="font-body-md text-body-md">System Settings</span></a></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-14 bg-surface-container-lowest/95 backdrop-blur-md border-b border-surface-variant z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg flex-1"><div class="flex items-center gap-space-sm pr-space-lg border-r border-surface-variant"><img alt="NourishNet Brand Mark" class="w-7 h-7 rounded object-cover border border-surface-variant" src="https://lh3.googleusercontent.com/aida/ALJJyrDOnYFqVvXhPFKplpwbGkBU8F6JCrhL_GHQquaJser4kqO0la75nnCW8BnPnmD8fAs6ya7wEbozrpZo6L74kpeBKT-tkBCYaNUI8levsqxmt_7YwAMFl7PQiGJyIcZCPekwal22j_bScP8zDxCdwxRxJPYcTAPne4cn4-UBpqWDRSiRHh5NEpJsfXT9h2IgXiPYxYJMEDfUPbtEWtzv2wvxPnwvghxGE10VLweg6_bRzmO2iirz06NCJVc"/><div class="flex flex-col"><span class="font-label-sm text-label-sm tracking-wider text-primary font-bold">INTELLIGENCE IN MOTION</span><span class="font-data-mono-sm text-data-mono-sm text-outline">TELEMETRY RUNTIME</span></div></div><div class="relative flex-1 max-w-xl"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-base">search</span><input class="w-full h-8 pl-9 pr-3 bg-surface-container-low border border-surface-variant rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all" placeholder="Search consignment ID, Donor batch, NGO hub, Volunteer..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container border border-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-data-mono-sm text-data-mono-sm tracking-wide text-on-surface">LINK ACTIVE: 16MS | PAPS ENGINE ACTIVE</span></div><div class="hidden lg:flex items-center gap-space-sm px-space-sm py-1 border-x border-surface-variant font-data-mono-sm text-data-mono-sm"><div class="flex flex-col items-end"><span class="text-outline text-[10px] uppercase">UTC TIME</span><span class="text-on-surface font-semibold">14:26:08Z</span></div><div class="flex flex-col items-end pl-space-xs"><span class="text-outline text-[10px] uppercase">LOCAL HQ</span><span class="text-on-surface font-semibold">09:26:08</span></div></div><button class="relative p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded transition-colors"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute -top-0.5 -right-0.5 w-4 h-4 bg-primary-container text-on-primary-container font-label-sm text-[10px] font-bold rounded-full flex items-center justify-center border border-surface-container-lowest">4</span></button><div class="flex items-center gap-1 px-space-sm py-1 bg-surface-container rounded border border-surface-variant cursor-pointer hover:border-outline transition-colors"><span class="font-label-sm text-label-sm text-on-surface tracking-wider uppercase font-bold">ADMINISTRATOR</span><span class="material-symbols-outlined text-outline text-sm">expand_more</span></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-primary-container" src="https://lh3.googleusercontent.com/aida/ALJJyrDOnYFqVvXhPFKplpwbGkBU8F6JCrhL_GHQquaJser4kqO0la75nnCW8BnPnmD8fAs6ya7wEbozrpZo6L74kpeBKT-tkBCYaNUI8levsqxmt_7YwAMFl7PQiGJyIcZCPekwal22j_bScP8zDxCdwxRxJPYcTAPne4cn4-UBpqWDRSiRHh5NEpJsfXT9h2IgXiPYxYJMEDfUPbtEWtzv2wvxPnwvghxGE10VLweg6_bRzmO2iirz06NCJVc"/><div class="hidden md:flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-tight">Alex Mercer</span><span class="font-body-sm text-[11px] text-outline leading-tight">HQ Dispatch Director</span></div></div></div></header><main class="w-full pt-14 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- TOP COMMAND & DISPATCH HEADER -->
+<section class="p-space-lg bg-surface-container-lowest border-b border-surface-variant">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<h1 class="font-headline-lg text-headline-lg tracking-tight text-on-surface uppercase">
+            Pickup &amp; Delivery Operations
+          </h1>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 shadow-[0_0_8px_rgba(227,38,54,0.35)]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+            Coordination Hub // Active Dispatch
+          </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline px-1.5 py-0.5 bg-surface-container rounded border border-surface-variant">
+            LOC: MADRID METRO CORRIDOR
+          </span>
+</div>
+<p class="font-body-md text-body-md text-outline max-w-3xl">
+          Real-time multi-depot food rescue transit, volunteer capacity allocation, and chain-of-custody verification.
+        </p>
+</div>
+<!-- Action Cluster -->
+<div class="flex items-center gap-space-xs sm:gap-space-sm flex-wrap">
+<button class="h-8 px-space-sm bg-primary-container hover:bg-inverse-primary text-on-primary font-label-sm text-label-sm uppercase rounded flex items-center gap-1.5 transition-all shadow-[0_0_12px_rgba(227,38,54,0.4)]" type="button">
+<span class="material-symbols-outlined text-base">add_circle</span>
+<span>+ Schedule Rescue Run</span>
+</button>
+<button class="h-8 px-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface border border-surface-variant font-label-sm text-label-sm uppercase rounded flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-base text-outline">group_add</span>
+<span>Assign Volunteer</span>
+</button>
+<button class="h-8 px-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface border border-surface-variant font-label-sm text-label-sm uppercase rounded flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-base text-outline">qr_code_scanner</span>
+<span>Batch QR Manifest</span>
+</button>
+<button class="h-8 px-space-sm bg-surface-container-low hover:bg-surface-container text-outline hover:text-on-surface border border-surface-variant font-label-sm text-label-sm uppercase rounded flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">file_download</span>
+<span>Export Log</span>
+</button>
+</div>
+</div>
+</section>
+<!-- TELEMETRY KPI HORIZONTAL METRIC RIBBON (6 TILES) -->
+<section class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 border-b border-surface-variant bg-surface-container-lowest">
+<!-- Metric 1: Active Pickups -->
+<div class="p-space-md border-r border-b xl:border-b-0 border-surface-variant bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Active Pickups</span>
+<span class="material-symbols-outlined text-sm text-outline">forklift</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">18</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">runs</span>
+</div>
+<div class="mt-1 flex items-center gap-2 font-data-mono-sm text-data-mono-sm text-outline">
+<span class="text-on-surface-variant">8 in-transit</span>
+<span>•</span>
+<span class="text-outline">10 at dock</span>
+</div>
+</div>
+<!-- Metric 2: Active Deliveries -->
+<div class="p-space-md border-r border-b xl:border-b-0 border-surface-variant bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Active Deliveries</span>
+<span class="material-symbols-outlined text-sm text-primary">local_shipping</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">14</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">consignments</span>
+</div>
+<div class="mt-1 flex items-center gap-1 font-data-mono-sm text-data-mono-sm text-outline">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>En route to verified NGOs</span>
+</div>
+</div>
+<!-- Metric 3: Volunteers -->
+<div class="p-space-md border-r border-b xl:border-b-0 border-surface-variant bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Available Volunteers</span>
+<span class="material-symbols-outlined text-sm text-outline">badge</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">24</span>
+<span class="font-data-mono-md text-data-mono-md text-outline">/ 38</span>
+</div>
+<div class="mt-1 font-data-mono-sm text-data-mono-sm text-outline truncate">
+        6 Motorized | 18 Van/Reefer
+      </div>
+</div>
+<!-- Metric 4: Assigned Capacity -->
+<div class="p-space-md border-r border-b md:border-b-0 border-surface-variant bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Vehicle Capacity</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">75.2%</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">18,420</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">/ 24.5t</span>
+</div>
+<div class="mt-1.5 w-full bg-surface-container h-1 rounded overflow-hidden">
+<div class="bg-primary-container h-full" style="width: 75.2%"></div>
+</div>
+</div>
+<!-- Metric 5: Awaiting Collection -->
+<div class="p-space-md border-r border-surface-variant bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Awaiting Intake</span>
+<span class="material-symbols-outlined text-sm text-[#E7A94B]">schedule</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">3,450</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">kg</span>
+</div>
+<div class="mt-1 font-data-mono-sm text-data-mono-sm text-[#E7A94B] flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#E7A94B]"></span>
+<span>4 urgent donors (&lt;2h prep)</span>
+</div>
+</div>
+<!-- Metric 6: Approaching Expiry (<4H) -->
+<div class="p-space-md bg-surface-container-low/70 hover:bg-surface-container-low transition-colors border-l-2 border-l-primary-container">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Critical Expiry &lt;4h</span>
+<span class="material-symbols-outlined text-sm text-primary-container animate-pulse">crisis_alert</span>
+</div>
+<div class="mt-2 flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-primary tracking-tight font-headline-lg">1,420</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">kg</span>
+</div>
+<div class="mt-1 font-data-mono-sm text-data-mono-sm text-primary flex items-center gap-1">
+<span>3 high-risk batches auto-routed</span>
+</div>
+</div>
+</section>
+<!-- MAIN OPERATIONAL WORKSPACE (SPLIT 65% / 35%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 min-h-screen bg-surface">
+<!-- LEFT WORKSPACE: DISPATCH QUEUE & CONSIGNMENTS (65% -> 8 COLS) -->
+<section class="lg:col-span-8 border-b lg:border-b-0 lg:border-r border-surface-variant flex flex-col bg-surface-container-lowest">
+<!-- Operational Sub-bar: Filter Tabs & Query Interface -->
+<div class="p-space-md border-b border-surface-variant bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 overflow-x-auto pb-1 sm:pb-0" id="filterTabGroup">
+<button class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap" type="button">
+<span>All Active</span>
+<span class="px-1 py-0.2 bg-surface-container-lowest rounded text-primary font-data-mono-sm text-[10px]">32</span>
+</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap transition-colors" type="button">
+<span>Awaiting Pickup</span>
+<span class="px-1 py-0.2 bg-surface-container-lowest rounded text-outline font-data-mono-sm text-[10px]">10</span>
+</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap transition-colors" type="button">
+<span>En Route</span>
+<span class="px-1 py-0.2 bg-surface-container-lowest rounded text-outline font-data-mono-sm text-[10px]">14</span>
+</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-outline hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap transition-colors" type="button">
+<span>Pending Unload</span>
+<span class="px-1 py-0.2 bg-surface-container-lowest rounded text-outline font-data-mono-sm text-[10px]">5</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-primary-container/15 border border-primary-container/40 text-primary font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1.5 whitespace-nowrap" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>Expiring Critical</span>
+<span class="px-1 py-0.2 bg-primary-container text-on-primary-container rounded font-data-mono-sm text-[10px] font-bold">3</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<div class="relative w-full sm:w-64">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-sm">filter_alt</span>
+<input class="w-full h-7 pl-8 pr-2.5 bg-surface-container-lowest border border-surface-variant rounded font-data-mono-sm text-data-mono-sm text-on-surface placeholder:text-outline focus:border-primary focus:outline-none transition-all" placeholder="Filter consignment, NGO, corridor..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Live Dispatch Grid Header -->
+<div class="grid grid-cols-12 px-space-md py-2 border-b border-surface-variant bg-surface-container text-outline font-label-sm text-label-sm uppercase tracking-wider">
+<div class="col-span-4 sm:col-span-3">Consignment &amp; Routing</div>
+<div class="col-span-3 sm:col-span-3">Food &amp; Temperature</div>
+<div class="col-span-3 sm:col-span-2 text-right sm:text-left">Weight / Headroom</div>
+<div class="hidden sm:block sm:col-span-2">Expiry Clock</div>
+<div class="col-span-2 sm:col-span-2 text-right">Status / Actions</div>
+</div>
+<!-- Live Consignments Listing (High-density telemetry cards) -->
+<div class="flex-1 divide-y divide-surface-variant overflow-y-auto">
+<!-- ROW 1: CRITICAL EXPIRING (DON-9482) - ACTIVE INSPECTION TARGET -->
+<article class="p-space-md bg-surface-container-low/90 hover:bg-surface-container border-l-4 border-l-primary-container transition-colors group cursor-pointer">
+<div class="grid grid-cols-12 gap-space-sm items-center">
+<!-- Consignment & Corridor -->
+<div class="col-span-12 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold tracking-tight">DON-9482</span>
+<span class="px-1 py-0.2 bg-primary-container/20 border border-primary-container text-primary font-label-sm text-[10px] rounded uppercase">P1 FLASH</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                Eurostars Hotel Madrid
+              </div>
+<div class="flex items-center gap-1 font-data-mono-sm text-[11px] text-outline truncate">
+<span class="material-symbols-outlined text-xs text-outline">arrow_forward</span>
+<span>Cáritas Móstoles Com. Kitchen</span>
+</div>
+</div>
+<!-- Food Category & Cold-chain -->
+<div class="col-span-6 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">restaurant</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Cooked Prepared Meals</span>
+</div>
+<div class="flex items-center gap-2 font-data-mono-sm text-[11px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest border border-surface-variant text-on-surface flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#58B887]"></span>
+                  +3.2°C Chilled
+                </span>
+<span class="text-outline">180 GN Trays</span>
+</div>
+</div>
+<!-- Weight & Vehicle Payload Match -->
+<div class="col-span-6 sm:col-span-2 space-y-1 sm:text-left">
+<div class="font-data-mono-md text-data-mono-md text-on-surface font-bold">
+                420 <span class="text-outline font-normal text-xs">kg</span>
+</div>
+<div class="font-data-mono-sm text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">local_shipping</span>
+<span>TRK-02 Reefer</span>
+</div>
+<div class="text-[10px] font-body-sm text-outline truncate">
+                Lead: Carlos R. + Sofia M.
+              </div>
+</div>
+<!-- Expiry Countdown Gauge -->
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="flex items-center gap-1 text-primary font-data-mono-md text-data-mono-md font-bold">
+<span class="material-symbols-outlined text-base animate-pulse">timer</span>
+<span>02h 45m</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded overflow-hidden">
+<div class="bg-primary-container h-full" style="width: 82%"></div>
+</div>
+<div class="font-data-mono-sm text-[10px] text-primary uppercase">
+                Drop ETA: 15:48 CET (18m)
+              </div>
+</div>
+<!-- Operational Status & Quick Trigger -->
+<div class="col-span-6 sm:col-span-2 flex flex-col sm:items-end justify-center gap-1">
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase rounded tracking-wider shadow-[0_0_8px_rgba(227,38,54,0.3)]">
+                EN ROUTE // P1
+              </span>
+<div class="flex items-center gap-1 mt-1">
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  Manifest
+                </button>
+<button class="px-2 py-1 bg-primary-container/20 hover:bg-primary-container text-primary hover:text-on-primary rounded font-label-sm text-[10px] uppercase border border-primary-container/50 transition-colors" type="button">
+                  Reroute
+                </button>
+</div>
+</div>
+</div>
+<!-- Live Inline Telemetry Bar for DON-9482 -->
+<div class="mt-space-sm pt-space-xs border-t border-surface-variant/60 flex flex-wrap items-center justify-between text-outline font-data-mono-sm text-[11px] gap-2">
+<div class="flex items-center gap-3">
+<span class="text-on-surface flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#58B887]"></span> Pickup: 14:15 CET (QR Verified)
+              </span>
+<span>•</span>
+<span>Target Corridor: M-30 Outer Arc → Móstoles</span>
+<span>•</span>
+<span class="text-on-surface-variant">Sensor ID: BLE-TH-4890</span>
+</div>
+<div class="text-primary font-bold">
+              Bio-Preservation Index: 98.4% nominal
+            </div>
+</div>
+</article>
+<!-- ROW 2: PICKUP IN PROGRESS (DON-9490) -->
+<article class="p-space-md bg-surface-container-lowest hover:bg-surface-container-low transition-colors group cursor-pointer border-l-4 border-l-[#E7A94B]">
+<div class="grid grid-cols-12 gap-space-sm items-center">
+<div class="col-span-12 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold tracking-tight">DON-9490</span>
+<span class="px-1 py-0.2 bg-[#E7A94B]/20 border border-[#E7A94B] text-[#E7A94B] font-label-sm text-[10px] rounded uppercase">DAIRY URGENT</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                Mercamadrid Sector 4 Central
+              </div>
+<div class="flex items-center gap-1 font-data-mono-sm text-[11px] text-outline truncate">
+<span class="material-symbols-outlined text-xs text-outline">arrow_forward</span>
+<span>Cruz Roja Aluche Pantry</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-[#E7A94B]">egg_alt</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Dairy &amp; Yogurt Reserves</span>
+</div>
+<div class="flex items-center gap-2 font-data-mono-sm text-[11px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container border border-surface-variant text-on-surface">
+                  +4.0°C Required
+                </span>
+<span class="text-outline">240 Crates</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="font-data-mono-md text-data-mono-md text-on-surface font-bold">
+                880 <span class="text-outline font-normal text-xs">kg</span>
+</div>
+<div class="font-data-mono-sm text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-outline">electric_meter</span>
+<span>VAN-01 Electric</span>
+</div>
+<div class="text-[10px] font-body-sm text-outline truncate">
+                Volunteer: Elena Gomez
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="flex items-center gap-1 text-[#E7A94B] font-data-mono-md text-data-mono-md font-bold">
+<span class="material-symbols-outlined text-base">schedule</span>
+<span>04h 10m</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded overflow-hidden">
+<div class="bg-[#E7A94B] h-full" style="width: 58%"></div>
+</div>
+<div class="font-data-mono-sm text-[10px] text-outline uppercase">
+                Dock 4 Loading • Expected 16:15
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 flex flex-col sm:items-end justify-center gap-1">
+<span class="px-2 py-0.5 bg-[#E7A94B]/20 text-[#E7A94B] border border-[#E7A94B] font-label-sm text-label-sm uppercase rounded tracking-wider">
+                PICKUP IN PROGRESS
+              </span>
+<div class="flex items-center gap-1 mt-1">
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  Inspect
+                </button>
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  QR Dock Scan
+                </button>
+</div>
+</div>
+</div>
+</article>
+<!-- ROW 3: ASSIGNED & STAGED (DON-9502) -->
+<article class="p-space-md bg-surface-container-lowest hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="grid grid-cols-12 gap-space-sm items-center">
+<div class="col-span-12 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold tracking-tight">DON-9502</span>
+<span class="px-1 py-0.2 bg-surface-container border border-surface-variant text-outline font-label-sm text-[10px] rounded uppercase">BAKERY/DRY</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                El Corte Inglés Logistics
+              </div>
+<div class="flex items-center gap-1 font-data-mono-sm text-[11px] text-outline truncate">
+<span class="material-symbols-outlined text-xs text-outline">arrow_forward</span>
+<span>Mensajeros de la Paz</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-outline">bakery_dining</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Fresh Baked Goods &amp; Produce</span>
+</div>
+<div class="flex items-center gap-2 font-data-mono-sm text-[11px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container border border-surface-variant text-outline">
+                  Ambient / Ventilated
+                </span>
+<span class="text-outline">65 Bins</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="font-data-mono-md text-data-mono-md text-on-surface font-bold">
+                650 <span class="text-outline font-normal text-xs">kg</span>
+</div>
+<div class="font-data-mono-sm text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-outline">rv_hookup</span>
+<span>TRK-04 Multi-temp</span>
+</div>
+<div class="text-[10px] font-body-sm text-outline truncate">
+                Luis F. + Marco P.
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="flex items-center gap-1 text-on-surface font-data-mono-md text-data-mono-md font-medium">
+<span class="material-symbols-outlined text-base text-outline">schedule</span>
+<span>14h 30m</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded overflow-hidden">
+<div class="bg-surface-bright h-full" style="width: 25%"></div>
+</div>
+<div class="font-data-mono-sm text-[10px] text-outline uppercase">
+                Intake: 15:30 CET • Staged
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 flex flex-col sm:items-end justify-center gap-1">
+<span class="px-2 py-0.5 bg-surface-container text-outline border border-surface-variant font-label-sm text-label-sm uppercase rounded tracking-wider">
+                ASSIGNED // STAGED
+              </span>
+<div class="flex items-center gap-1 mt-1">
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  Assign
+                </button>
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  Manifest
+                </button>
+</div>
+</div>
+</div>
+</article>
+<!-- ROW 4: COMPLETED & QR VERIFIED (DON-9515) -->
+<article class="p-space-md bg-surface-container-lowest/70 hover:bg-surface-container-low transition-colors group cursor-pointer border-l-4 border-l-[#58B887]">
+<div class="grid grid-cols-12 gap-space-sm items-center">
+<div class="col-span-12 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold tracking-tight">DON-9515</span>
+<span class="px-1 py-0.2 bg-[#58B887]/20 border border-[#58B887] text-[#58B887] font-label-sm text-[10px] rounded uppercase">COMPLETED</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                Alcampo Vaguada Supercentre
+              </div>
+<div class="flex items-center gap-1 font-data-mono-sm text-[11px] text-outline truncate">
+<span class="material-symbols-outlined text-xs text-[#58B887]">check_circle</span>
+<span>Comedor San Juan Soup Kitchen</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-3 space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-[#58B887]">inventory_2</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Vacuum Protein &amp; Dry Staples</span>
+</div>
+<div class="flex items-center gap-2 font-data-mono-sm text-[11px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container border border-surface-variant text-[#58B887]">
+                  Verified Handoff
+                </span>
+<span class="text-outline">Bulk Pallet</span>
+</div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="font-data-mono-md text-data-mono-md text-on-surface font-bold">
+                1,120 <span class="text-outline font-normal text-xs">kg</span>
+</div>
+<div class="font-data-mono-sm text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-outline">local_shipping</span>
+<span>TRK-11 Heavy Transit</span>
+</div>
+<div class="text-[10px] font-body-sm text-outline truncate">
+                Volunteer: Mateo Ruiz
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 space-y-1">
+<div class="flex items-center gap-1 text-outline font-data-mono-md text-data-mono-md font-medium">
+<span class="material-symbols-outlined text-base text-[#58B887]">done_all</span>
+<span>72h Shelf Life</span>
+</div>
+<div class="font-data-mono-sm text-[11px] text-[#58B887] truncate">
+                Drop Hash: #sha256-4c7b89...
+              </div>
+<div class="font-data-mono-sm text-[10px] text-outline uppercase">
+                Delivered 13:42 CET
+              </div>
+</div>
+<div class="col-span-6 sm:col-span-2 flex flex-col sm:items-end justify-center gap-1">
+<span class="px-2 py-0.5 bg-[#58B887]/15 text-[#58B887] border border-[#58B887] font-label-sm text-label-sm uppercase rounded tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span>
+                DELIVERED
+              </span>
+<div class="flex items-center gap-1 mt-1">
+<button class="px-2 py-1 bg-surface-container-high hover:bg-surface-bright text-on-surface rounded font-label-sm text-[10px] uppercase border border-surface-variant transition-colors" type="button">
+                  Audit QR
+                </button>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Bottom Dispatch Command Footer & Live Run Route Map Preview -->
+<div class="p-space-md border-t border-surface-variant bg-surface-container-lowest">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary">map</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Live Transit Vector Corridor: Móstoles Express</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">PAPS DYNAMIC REROUTE: ON (AVOIDING A-5 TOLL CONGESTION)</span>
+</div>
+<!-- Tactical Stylized Route Visualization Box -->
+<div class="relative w-full h-40 bg-surface-container-low rounded border border-surface-variant overflow-hidden p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between z-10">
+<div class="flex items-center gap-2 bg-surface-container-lowest/90 px-2 py-1 rounded border border-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">TRK-02 LIVE TELEMETRY</span>
+<span class="text-outline text-xs">• 62 km/h</span>
+</div>
+<div class="font-data-mono-sm text-data-mono-sm bg-surface-container-lowest/90 px-2 py-1 rounded border border-surface-variant text-primary">
+              DISTANCE TO CARITAS: 6.8 KM (18 MIN ETA)
+            </div>
+</div>
+<!-- Stylized SVG Corridor Trajectory -->
+<svg class="absolute inset-0 w-full h-full opacity-60 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+<line stroke="#333539" stroke-dasharray="4 4" stroke-width="2" x1="40" x2="320" y1="90" y2="70"></line>
+<line stroke="#333539" stroke-dasharray="4 4" stroke-width="2" x1="320" x2="650" y1="70" y2="110"></line>
+<path d="M 40 90 Q 220 50, 480 85 T 820 60" fill="none" stroke="#e32636" stroke-linecap="round" stroke-width="3"></path>
+<!-- Hotspots -->
+<circle cx="40" cy="90" fill="#e2e2e8" r="5"></circle>
+<circle class="animate-pulse" cx="480" cy="85" fill="#e32636" r="7"></circle>
+<circle cx="820" cy="60" fill="#58B887" r="5"></circle>
+</svg>
+<div class="flex items-center justify-between z-10 font-data-mono-sm text-[11px] text-outline">
+<span class="bg-surface-container-lowest/90 px-1.5 py-0.5 rounded">ORIGIN: Eurostars Madrid (14:15 Dep)</span>
+<span class="bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-primary font-bold">CURRENT POINT: Leganés Bypass</span>
+<span class="bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-[#58B887]">DEST: Cáritas Móstoles (15:48 Est)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT WORKSPACE: VEHICLE CAPACITY ALLOCATION & CONSIGNMENT INSPECTION DOSSIER (35% -> 4 COLS) -->
+<aside class="lg:col-span-4 flex flex-col bg-surface-container-low">
+<!-- SUB-PANEL 1: REDISTRIBUTION VEHICLE CAPACITY ALLOCATION -->
+<div class="p-space-lg border-b border-surface-variant bg-surface-container-lowest">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary">scale</span>
+<h2 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface">Redistribution Fleet Payload</h2>
+</div>
+<button class="font-label-sm text-[10px] text-primary hover:underline uppercase tracking-wider flex items-center gap-1" type="button">
+<span>Rebalance Cargo</span>
+<span class="material-symbols-outlined text-xs">sync_alt</span>
+</button>
+</div>
+<!-- Vehicle Capacity List (Operational Focus) -->
+<div class="mt-space-md space-y-space-md">
+<!-- TRK-02 Reefer -->
+<div class="p-space-sm rounded bg-surface-container border border-surface-variant space-y-2">
+<div class="flex items-center justify-between font-data-mono-sm text-data-mono-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-bold text-on-surface">TRK-02</span>
+<span class="text-outline">(Heavy Reefer 3.4t Max)</span>
+</div>
+<span class="text-primary font-bold">82% Utilisation</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 82%"></div>
+</div>
+<div class="flex items-center justify-between text-outline font-data-mono-sm text-[11px]">
+<span>Assigned: <strong class="text-on-surface font-mono">2,785 kg</strong></span>
+<span class="text-[#58B887]">Headroom: <strong class="font-mono">615 kg</strong></span>
+<span>4 Assigned Stops</span>
+</div>
+</div>
+<!-- VAN-01 Urban Electric -->
+<div class="p-space-sm rounded bg-surface-container border border-[#E7A94B]/50 space-y-2">
+<div class="flex items-center justify-between font-data-mono-sm text-data-mono-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#E7A94B] animate-pulse"></span>
+<span class="font-bold text-on-surface">VAN-01</span>
+<span class="text-outline">(Electric Van 950kg Max)</span>
+</div>
+<span class="text-[#E7A94B] font-bold">92% Near Capacity</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+<div class="bg-[#E7A94B] h-full rounded-full" style="width: 92%"></div>
+</div>
+<div class="flex items-center justify-between text-outline font-data-mono-sm text-[11px]">
+<span>Assigned: <strong class="text-on-surface font-mono">880 kg</strong></span>
+<span class="text-[#E7A94B]">Headroom: <strong class="font-mono">70 kg</strong></span>
+<span class="text-primary">Urgent Dairy Sweep</span>
+</div>
+</div>
+<!-- TRK-04 Multi-temp Heavy -->
+<div class="p-space-sm rounded bg-surface-container border border-surface-variant space-y-2">
+<div class="flex items-center justify-between font-data-mono-sm text-data-mono-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="font-bold text-on-surface">TRK-04</span>
+<span class="text-outline">(Multi-temp 14T - 4.2t Max)</span>
+</div>
+<span class="text-on-surface-variant font-bold">27% Utilisation</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+<div class="bg-surface-bright h-full rounded-full" style="width: 27%"></div>
+</div>
+<div class="flex items-center justify-between text-outline font-data-mono-sm text-[11px]">
+<span>Assigned: <strong class="text-on-surface font-mono">1,150 kg</strong></span>
+<span class="text-[#58B887]">Headroom: <strong class="font-mono text-[#58B887]">3,050 kg</strong></span>
+<span>Available for Sweeps</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SUB-PANEL 2: ACTIVE CONSIGNMENT INSPECTION DOSSIER (DON-9482) -->
+<div class="p-space-lg flex-1 overflow-y-auto space-y-space-md">
+<!-- Dossier Header -->
+<div class="flex items-center justify-between pb-space-xs border-b border-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary">assignment</span>
+<h2 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface">
+              Consignment Dossier: DON-9482
+            </h2>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">
+            EXPIRY CRITICAL
+          </span>
+</div>
+<!-- Donor vs Recipient Context Cards -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm bg-surface-container rounded border border-surface-variant space-y-1">
+<div class="font-label-sm text-[10px] text-outline uppercase tracking-wider">Donor Facility</div>
+<div class="font-headline-sm text-body-md text-on-surface font-semibold truncate">Eurostars Madrid</div>
+<div class="font-data-mono-sm text-[11px] text-outline">Supervisor: Chef Raul G.</div>
+<div class="text-[10px] text-outline font-body-sm">Dock 1A • M-30 North</div>
+</div>
+<div class="p-space-sm bg-surface-container rounded border border-surface-variant space-y-1">
+<div class="font-label-sm text-[10px] text-outline uppercase tracking-wider">Recipient NGO</div>
+<div class="font-headline-sm text-body-md text-on-surface font-semibold truncate">Cáritas Móstoles</div>
+<div class="font-data-mono-sm text-[11px] text-outline">Intake: Sister Teresa</div>
+<div class="text-[10px] text-outline font-body-sm">180 Families Staged</div>
+</div>
+</div>
+<!-- Perishability Bio-degradation Telemetry Card -->
+<div class="p-space-md bg-surface-container-lowest rounded border border-primary-container/40 space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">thermostat</span>
+              Cold-Chain Bio-Preservation Curve
+            </span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">Current: +3.2°C</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline leading-snug">
+            Bio-spoilage rate at <span class="text-on-surface font-medium">+3.2°C</span> is <strong class="text-[#58B887]">0.12%/hr</strong>. If ambient increases to 8.0°C, spoilage escalates <span class="text-primary font-bold">4.2x</span>. Automatic divert triggered if reefer hits &gt;5.5°C for &gt;12m.
+          </p>
+<!-- Micro Temperature Sparkline Indicator -->
+<div class="w-full h-10 bg-surface-container rounded flex items-end px-2 py-1 gap-1">
+<div class="w-1/12 bg-[#58B887] h-5 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-5 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-6 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-5 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-6 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-7 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-6 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-6 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-6 rounded-t-xs"></div>
+<div class="w-1/12 bg-[#58B887] h-7 rounded-t-xs"></div>
+<div class="w-1/12 bg-primary-container h-8 rounded-t-xs"></div>
+<div class="w-1/12 bg-primary-container h-7 rounded-t-xs"></div>
+</div>
+<div class="flex items-center justify-between font-data-mono-sm text-[10px] text-outline">
+<span>Intake (13:10)</span>
+<span class="text-on-surface">Peak: +3.8°C</span>
+<span>Current (15:30)</span>
+</div>
+</div>
+<!-- Chain of Custody & QR Verification Trail -->
+<div class="space-y-space-xs">
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-2">
+            Chain of Custody &amp; Handshake Verification
+          </div>
+<div class="relative pl-6 space-y-3 before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-variant">
+<!-- Step 1 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-4 h-4 rounded-full bg-[#58B887] flex items-center justify-center text-on-surface-lowest text-[10px]">
+<span class="material-symbols-outlined text-[10px] text-surface-container-lowest font-bold">check</span>
+</span>
+<div class="font-data-mono-sm text-data-mono-sm text-on-surface font-semibold">1. Donor Manifest Verified</div>
+<div class="font-body-sm text-[11px] text-outline">13:10 CET • Chef Raul G. validated 180 trays at dock.</div>
+</div>
+<!-- Step 2 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-4 h-4 rounded-full bg-[#58B887] flex items-center justify-center text-on-surface-lowest text-[10px]">
+<span class="material-symbols-outlined text-[10px] text-surface-container-lowest font-bold">check</span>
+</span>
+<div class="font-data-mono-sm text-data-mono-sm text-on-surface font-semibold">2. Volunteer Pickup &amp; Thermal Scan</div>
+<div class="font-body-sm text-[11px] text-outline">14:15 CET • Scanned at +3.1°C with QR Hash:</div>
+<div class="font-data-mono-sm text-[10px] text-on-surface-variant truncate">#sha256-8f4bc920e4b889a711...</div>
+</div>
+<!-- Step 3 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[10px] animate-pulse">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span>
+</span>
+<div class="font-data-mono-sm text-data-mono-sm text-primary font-bold">3. Reefer Transit Guard Active</div>
+<div class="font-body-sm text-[11px] text-on-surface-variant">TRK-02 telemetry active. Sealed bay locked.</div>
+</div>
+<!-- Step 4 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center text-outline text-[10px]">
+                4
+              </span>
+<div class="font-data-mono-sm text-data-mono-sm text-outline">4. NGO Intake &amp; Beneficiary Confirmation</div>
+<div class="font-body-sm text-[11px] text-outline">Expected: 15:48 CET • Sister Teresa QR handover pending.</div>
+</div>
+</div>
+</div>
+<!-- Terminal Interactive Trigger Actions -->
+<div class="pt-space-sm border-t border-surface-variant space-y-2">
+<button class="w-full h-9 bg-primary-container hover:bg-inverse-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider rounded flex items-center justify-center gap-2 transition-all shadow-[0_0_12px_rgba(227,38,54,0.35)]" type="button">
+<span class="material-symbols-outlined text-base">qr_code_scanner</span>
+<span>Scan QR Code At Dock</span>
+</button>
+<div class="grid grid-cols-2 gap-2">
+<button class="h-8 bg-surface-container hover:bg-surface-container-high border border-surface-variant text-on-surface font-label-sm text-[11px] uppercase tracking-wider rounded flex items-center justify-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-xs text-outline">verified_user</span>
+<span>Sensory Log</span>
+</button>
+<button class="h-8 bg-transparent hover:bg-primary-container/10 border border-primary-container text-primary font-label-sm text-[11px] uppercase tracking-wider rounded flex items-center justify-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-xs">alt_route</span>
+<span>Emergency Reallocate</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div></main></div></body></html>
