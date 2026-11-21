@@ -1,0 +1,13 @@
+{
+  "model_checkpoint": "models/surplus/best_surplus_model.joblib",
+  "algorithm": "GradientBoostingRegressor",
+  "target_variable": "unsold",
+  "dataset": "GreenAI Commercial Food Surplus Dataset",
+  "features_count": 37,
+  "verified_test_r2": 0.0966,
+  "verified_test_rmse": 0.6959,
+  "verified_test_mae": 0.5366,
+  "phase_d_reported_r2": 0.6942,
+  "discrepancy_root_cause": "Transcription error during Phase D documentation: The RMSE value magnitude (~0.6959) was erroneously transcribed into prediction_service.py as an R\u00b2 value (reported_r2_metric=0.6942). The true test R\u00b2 is 0.0966, which is an empirical operational baseline for food surplus.",
+  "correct_claim_for_paper": "Operational food waste surplus model achieves R\u00b2 = 0.0966 (RMSE = 0.6959) on commercial retail data, demonstrating that food waste exhibits high residual variance even when ordered quantities are known."
+}

@@ -1,0 +1,27 @@
+request_id,violation_reason
+SHIP_014_D_DON_01_REC_02,Perishability violation for request 'SHIP_014_D_DON_01_REC_02': Perishability violation: Handover (350.0m) + buffer (60.0m) = 410.0m exceeds RSL (289.2m) by 120.8 minutes.
+SHIP_008_D_DON_02_REC_02,Perishability violation for request 'SHIP_008_D_DON_02_REC_02': Perishability violation: Handover (380.0m) + buffer (60.0m) = 440.0m exceeds RSL (263.4m) by 176.6 minutes.
+SHIP_024_D_DON_03_REC_07,Perishability violation for request 'SHIP_024_D_DON_03_REC_07': Perishability violation: Handover (557.1m) + buffer (60.0m) = 617.1m exceeds RSL (289.2m) by 327.9 minutes.
+SHIP_020_D_DON_03_REC_02,Perishability violation for request 'SHIP_020_D_DON_03_REC_02': Perishability violation: Handover (627.8m) + buffer (60.0m) = 687.8m exceeds RSL (289.2m) by 398.5 minutes.
+SHIP_016_D_DON_01_REC_04,Perishability violation for request 'SHIP_016_D_DON_01_REC_04': Perishability violation: Handover (675.3m) + buffer (60.0m) = 735.3m exceeds RSL (289.2m) by 446.1 minutes.
+SHIP_028_D_DON_06_REC_04,Perishability violation for request 'SHIP_028_D_DON_06_REC_04': Perishability violation: Handover (690.3m) + buffer (60.0m) = 750.3m exceeds RSL (433.2m) by 317.1 minutes.
+SHIP_010_D_DON_02_REC_04,Perishability violation for request 'SHIP_010_D_DON_02_REC_04': Perishability violation: Handover (720.3m) + buffer (60.0m) = 780.3m exceeds RSL (263.4m) by 516.9 minutes.
+SHIP_022_D_DON_03_REC_04,Perishability violation for request 'SHIP_022_D_DON_03_REC_04': Perishability violation: Handover (735.3m) + buffer (60.0m) = 795.3m exceeds RSL (289.2m) by 506.1 minutes.
+SHIP_009_D_DON_02_REC_03,Perishability violation for request 'SHIP_009_D_DON_02_REC_03': Perishability violation: Handover (786.6m) + buffer (60.0m) = 846.6m exceeds RSL (263.4m) by 583.2 minutes.
+SHIP_003_D_DON_05_REC_03,Perishability violation for request 'SHIP_003_D_DON_05_REC_03': Perishability violation: Handover (801.6m) + buffer (60.0m) = 861.6m exceeds RSL (211.8m) by 649.8 minutes.
+SHIP_015_D_DON_01_REC_03,Perishability violation for request 'SHIP_015_D_DON_01_REC_03': Perishability violation: Handover (816.6m) + buffer (60.0m) = 876.6m exceeds RSL (289.2m) by 587.4 minutes.
+SHIP_027_D_DON_06_REC_03,Perishability violation for request 'SHIP_027_D_DON_06_REC_03': Perishability violation: Handover (831.6m) + buffer (60.0m) = 891.6m exceeds RSL (433.2m) by 458.4 minutes.
+SHIP_021_D_DON_03_REC_03,Perishability violation for request 'SHIP_021_D_DON_03_REC_03': Perishability violation: Handover (846.6m) + buffer (60.0m) = 906.6m exceeds RSL (289.2m) by 617.4 minutes.
+SHIP_004_D_DON_05_REC_04,Perishability violation for request 'SHIP_004_D_DON_05_REC_04': Perishability violation: Handover (927.9m) + buffer (60.0m) = 987.9m exceeds RSL (211.8m) by 776.1 minutes.
+SHIP_029_D_DON_06_REC_05,Perishability violation for request 'SHIP_029_D_DON_06_REC_05': Perishability violation: Handover (952.8m) + buffer (60.0m) = 1012.8m exceeds RSL (433.2m) by 579.6 minutes.
+SHIP_005_D_DON_05_REC_05,Perishability violation for request 'SHIP_005_D_DON_05_REC_05': Perishability violation: Handover (967.8m) + buffer (60.0m) = 1027.8m exceeds RSL (211.8m) by 816.0 minutes.
+SHIP_017_D_DON_01_REC_05,Perishability violation for request 'SHIP_017_D_DON_01_REC_05': Perishability violation: Handover (982.8m) + buffer (60.0m) = 1042.8m exceeds RSL (289.2m) by 753.6 minutes.
+SHIP_023_D_DON_03_REC_05,Perishability violation for request 'SHIP_023_D_DON_03_REC_05': Perishability violation: Handover (997.8m) + buffer (60.0m) = 1057.8m exceeds RSL (289.2m) by 768.6 minutes.
+SHIP_011_D_DON_02_REC_05,Perishability violation for request 'SHIP_011_D_DON_02_REC_05': Perishability violation: Handover (1027.8m) + buffer (60.0m) = 1087.8m exceeds RSL (263.4m) by 824.4 minutes.
+SHIP_002_D_DON_05_REC_02,Perishability violation for request 'SHIP_002_D_DON_05_REC_02': Perishability violation: Handover (1062.8m) + buffer (60.0m) = 1122.8m exceeds RSL (211.8m) by 911.0 minutes.
+SHIP_006_D_DON_05_REC_07,Perishability violation for request 'SHIP_006_D_DON_05_REC_07': Perishability violation: Handover (1100.6m) + buffer (60.0m) = 1160.6m exceeds RSL (211.8m) by 948.8 minutes.
+SHIP_025_D_DON_06_REC_01,Perishability violation for request 'SHIP_025_D_DON_06_REC_01': Perishability violation: Handover (1128.5m) + buffer (60.0m) = 1188.5m exceeds RSL (433.2m) by 755.3 minutes.
+SHIP_001_D_DON_05_REC_01,Perishability violation for request 'SHIP_001_D_DON_05_REC_01': Perishability violation: Handover (1143.5m) + buffer (60.0m) = 1203.5m exceeds RSL (211.8m) by 991.7 minutes.
+SHIP_019_D_DON_03_REC_01,Perishability violation for request 'SHIP_019_D_DON_03_REC_01': Perishability violation: Handover (1158.5m) + buffer (60.0m) = 1218.5m exceeds RSL (289.2m) by 929.3 minutes.
+SHIP_007_D_DON_02_REC_01,Perishability violation for request 'SHIP_007_D_DON_02_REC_01': Perishability violation: Handover (1173.5m) + buffer (60.0m) = 1233.5m exceeds RSL (263.4m) by 970.1 minutes.
+SHIP_013_D_DON_01_REC_01,Perishability violation for request 'SHIP_013_D_DON_01_REC_01': Perishability violation: Handover (1203.5m) + buffer (60.0m) = 1263.5m exceeds RSL (289.2m) by 974.3 minutes.

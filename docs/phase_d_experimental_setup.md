@@ -98,3 +98,4 @@ To isolate and evaluate the true contribution of the proposed architecture, four
 - **End-to-End Fulfillment Rate (%):**
   $$\text{Fulfillment Rate} = \frac{\text{Safe Delivery (kg)}}{\text{Total Demand (kg)}} \times 100\%$$
 - **Modelled Perishability Violations:** Number of shipments delivered with negative safety margin ($t_{\text{delivery}} > RSL_k - 60\text{m}$).
+

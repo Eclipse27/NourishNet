@@ -91,7 +91,7 @@ classDiagram
 | `vehicle_id` | `str` | Yes | Non-empty, unique | Transport fleet identifier (e.g., `VEH_01`) |
 | `name` | `str` | Yes | Non-empty | Vehicle model description (e.g., `"Tata Ace 250kg"`) |
 | `capacity_kg` | `float` | Yes | $> 0.0$ and finite | Maximum legal cargo payload limit |
-| `max_shift_hours` | `float` | No (default `8.0`) | $> 0.0 \le 12.0$ | Legal driver work shift ceiling |
+| `max_shift_hours` | `float` | No (default `8.0`) | $> 0.0 \le 12.0$ | Modelled eight-hour driver shift constraint |
 | `speed_kmh` | `float` | No (default `25.0`) | $> 0.0$ | Urban traffic average speed |
 | `depot_node_id` | `str` | No (default `"DEPOT_01"`) | Matches valid depot node | Starting and terminal base depot |
 
@@ -123,3 +123,4 @@ Every ML prediction generated during Stage 1 must include scientific disclosure 
 1. **Duplicate Key Rejection:** Submitting duplicate donor, NGO, or vehicle IDs raises an immediate `SchemaValidationError`.
 2. **Physical Boundary Enforcement:** Coordinates outside $[-90, 90]$ or $[-180, 180]$, negative quantities, or storage overflows ($\text{inventory} > \text{capacity}$) abort execution before model inference.
 3. **Graceful Degraded Fallbacks:** In the absence of specific ML lag features or missing model checkpoints, the pipeline falls back to verified deterministic physical decay formulas and canonical empirical averages without raising fatal crashes.
+

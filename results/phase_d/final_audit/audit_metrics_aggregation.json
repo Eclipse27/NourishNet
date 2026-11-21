@@ -1,0 +1,10 @@
+{
+  "cumulative_safe_delivered_kg": 1867.94,
+  "claimed_cumulative_safe_kg": 1867.94,
+  "is_sum_exact": true,
+  "mean_jains_fairness": 0.9738,
+  "mean_gini_coefficient": 0.051,
+  "mean_route_distance_km": 178.0,
+  "total_perishability_violations": 0,
+  "verdict": "PASS (Exact mathematical aggregation verified across Scenarios 1\u20139)"
+}

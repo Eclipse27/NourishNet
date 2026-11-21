@@ -331,3 +331,4 @@ def generate_publication_figures(df_results: pd.DataFrame, agg_df: pd.DataFrame)
 
 if __name__ == "__main__":
     run_benchmark()
+

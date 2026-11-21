@@ -218,6 +218,7 @@ class PredictionProvenance:
     is_synthetic_benchmark: bool
     scientific_disclosure: str
     reported_r2_metric: float
+    reported_rmse_metric: Optional[float] = None
 
 
 @dataclass
@@ -243,3 +244,4 @@ class NGOPredictionResult:
     predicted_demand_kg: Optional[float]
     effective_storage_capacity_kg: float
     provenance: Dict[str, Any] = field(default_factory=dict)
+

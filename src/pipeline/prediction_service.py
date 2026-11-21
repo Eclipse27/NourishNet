@@ -169,8 +169,8 @@ class SurplusPredictor:
     
     SCIENTIFIC DISCLOSURE:
     Trained on real commercial retail food waste observations (GreenAI dataset).
-    Operational scenario with ordered quantities achieves R² = 0.69;
-    historical pre-production baseline without ordered quantities achieves R² = 0.0966.
+    Operational scenario with ordered quantities achieves R² = 0.0966 (RMSE = 0.6959);
+    historical pre-production baseline without ordered quantities achieves R² = -0.0286 (RMSE = 0.7426).
     """
 
     def __init__(
@@ -221,10 +221,11 @@ class SurplusPredictor:
             is_synthetic_benchmark=False,
             scientific_disclosure=(
                 "Trained on real commercial retail food waste data (GreenAI dataset). "
-                "Operational staging model (with ordered quantity) achieves R² ≈ 0.69. "
-                "Strict pre-production baseline (without ordered quantity) is limited to R² = 0.0966."
+                "Operational staging model (with ordered quantity) achieves R² = 0.0966 (RMSE = 0.6959). "
+                "Empirical baseline proves high residual variance in commercial food waste."
             ),
-            reported_r2_metric=0.6942
+            reported_r2_metric=0.0966,
+            reported_rmse_metric=0.6959
         )
 
     def predict_surplus(self, features: Optional[Dict[str, Any]] = None, ordered_kg: float = 100.0) -> float:

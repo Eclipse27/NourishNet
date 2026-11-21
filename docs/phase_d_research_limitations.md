@@ -47,10 +47,10 @@ flowchart TD
   > *"Physics-based kinetic deterioration simulation benchmark based on Arrhenius temperature sensitivity; does not claim physical laboratory microbial validation."*
 
 #### 2.2 Commercial Surplus Model (Stage 1)
-- **Scientific Basis:** Trained on the GreenAI retail food waste dataset.
-- **Boundaries:** When ordered quantities are known at dispatch staging time, the model achieves operational $R^2 \approx 0.6942$. When predicting long-range pre-production surplus without ordered quantities, performance drops to a baseline $R^2 = 0.0966$.
-- **Mandatory Paper Phrasing:** The $R^2 = 0.0966$ metric must be explicitly cited as a:
-  > *"Limited historical operational baseline for pre-production surplus forecasting."*
+- **Scientific Basis:** Trained on real commercial retail food waste observations (GreenAI dataset).
+- **Boundaries:** In Phase A, the operational model with ordered quantities achieved $R^2 = 0.0966$ ($\text{RMSE} = 0.6959$, $\text{MAE} = 0.5366$, $\text{WAPE} = 85.58\%$). Note that an earlier Phase D draft erroneously transcribed the RMSE magnitude ($0.6959$) as an $R^2$ value ($0.6942$). When predicting long-range pre-production surplus without ordered quantities, performance exhibits negative out-of-sample $R^2 = -0.0286$ ($\text{RMSE} = 0.7426$).
+- **Mandatory Paper Phrasing:** The $R^2 = 0.0966$ metric must be explicitly cited as an:
+  > *"Empirical commercial food surplus baseline demonstrating high residual variance in retail food waste even when morning ordered quantities are known."*
 
 #### 2.3 Retail Demand Model (Stage 1)
 - **Scientific Basis:** Trained on supermarket sales data ($R^2 = 0.8267$).
@@ -68,3 +68,4 @@ flowchart TD
 1. **Static Road Metric Snapping:** Road distances and durations are sourced from OpenStreetMap / OSRM routing matrices across Chennai. While accurate for standard urban traffic conditions ($25\text{ km/h}$ average urban speed), real-time traffic spikes (such as unannounced peak-hour gridlock or flash flooding) are modeled via static link deactivations rather than live dynamic telemetry.
 2. **Fixed Fleet Homogeneity:** While the PA-VRP formulation supports multi-capacity heterogeneous fleets, the current experimental benchmark utilizes standardized light commercial delivery vans ($180\text{--}250\text{ kg}$ payload, e.g. Tata Ace).
 3. **Turnaround and Service Durations:** A constant $15\text{-minute}$ service duration is assumed per pickup and delivery stop for loading, physical handoff, and quality verification.
+

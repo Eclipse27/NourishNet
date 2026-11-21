@@ -1,0 +1,10 @@
+{
+  "jains_fairness": 1.0,
+  "gini_coefficient": 0.0001,
+  "total_requests": 36,
+  "total_delivered_kg": 434.99,
+  "tour_duration_hours": 20.33083333333333,
+  "perishability_violations_count": 26,
+  "plan_level_safe_delivered_kg": 0.0,
+  "verdict": "PASS WITH LIMITATIONS (Zero safe delivery is a mathematical consequence of 20.9h tour + plan-level zeroing metric)."
+}

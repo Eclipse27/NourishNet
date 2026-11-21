@@ -1,0 +1,19 @@
+{
+  "scenario_1": {
+    "safe_delivered_with_ml_kg": 291.09,
+    "safe_delivered_without_ml_kg": 131.89,
+    "delta_kg": 159.2,
+    "percentage_gain": 120.71,
+    "claimed_gain": "+120.7%",
+    "verified": true
+  },
+  "scenario_2": {
+    "safe_delivered_with_ml_kg": 85.01,
+    "safe_delivered_without_ml_kg": 48.12,
+    "delta_kg": 36.89,
+    "percentage_gain": 76.66,
+    "claimed_gain": "+76.7%",
+    "verified": true
+  },
+  "verdict": "PASS (Exact mathematical reproduction verified)"
+}

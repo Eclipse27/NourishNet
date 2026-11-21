@@ -22,7 +22,7 @@ flowchart LR
 
     subgraph Stage1["Stage 1: Predictive Inference"]
         P_RSL["Arrhenius RSL Predictor<br/>R² = 0.9990 (Synthetic)"]
-        P_Surplus["Commercial Surplus Predictor<br/>R² = 0.6942 (Real)"]
+        P_Surplus["Commercial Surplus Predictor<br/>R² = 0.0966, RMSE = 0.6959 (Real)"]
         P_Demand["Retail Demand Predictor<br/>R² = 0.8267 (Real)"]
     end
 
@@ -117,3 +117,4 @@ When road network links are obstructed (e.g. GST road monsoon flooding between G
 2. `DisruptedDistanceManager` calculates dynamic all-pairs shortest paths via Dijkstra's algorithm.
 3. PA-VRP automatically routes vehicles along optimal detour bypass corridors.
 4. If a detour forces transit duration beyond $\widehat{RSL}_k - t_{\text{buffer}}$, the shipment is safely rejected as unserved rather than dispatched into a spoilage violation.
+

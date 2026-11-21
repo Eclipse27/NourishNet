@@ -33,7 +33,7 @@ xychart-beta
 2. **Failure of Classical Baselines:**
    - **Baseline 1 (FCFS + NN):** Incurred **3 violations** because Nearest Neighbour does not evaluate dynamic shelf-life decay when sequencing stops.
    - **Baseline 2 (HPF + CW):** Incurred **6 violations** because Clarke-Wright savings merged distant requests to minimize road kilometers, holding ultra-perishable hot meals onboard until they breached safe transit thresholds.
-   - **Baseline 3 (Prop + NN):** Incurred **9 violations** (at least one in every single scenario). Because pure proportional allocation scatters parcels across all charities without distance-perishability friction penalties ($\kappa = 0$), delivery times consistently exceeded remaining shelf lives. Consequently, its effective safe food rescue was **0.0 kg**.
+   - **Baseline 3 (Prop + NN):** Incurred **9 scenarios with violations** (e.g. 26 individual shipment violations in Scenario 1 alone). Because pure proportional allocation scatters parcels across all charities without distance-perishability friction penalties ($\kappa = 0$), it fragments supply into 36 micro-shipments. The unconstrained Nearest Neighbour heuristic accumulated a 20.3-hour single-vehicle tour (74 stops), causing 26 shipments to spoil en route. Under the plan-level quality criterion (`safe_delivered = total_delivered if violations == 0 else 0.0`), the entire plan was deemed unsafe, resulting in **0.0 kg** safe food rescue. Even under granular per-shipment accounting, over 72% of shipments suffered severe perishability breach.
 
 ---
 
@@ -59,7 +59,7 @@ In terms of actual nutritious food safely delivered to recipient communities:
 - **Proposed Architecture:** Safely delivered **$1,867.94\text{ kg}$** of donated food across the 9 scenarios, achieving an end-to-end fulfillment rate of **$66.54\%$**.
 - **Baseline 1 (FCFS):** Delivered only **$1,050.00\text{ kg}$** ($46.38\%$).
 - **Baseline 2 (HPF):** Delivered only **$480.00\text{ kg}$** ($23.45\%$) due to repeated perishability expirations during Clarke-Wright tours.
-- **Baseline 3 (Prop):** Safely delivered **$0.00\text{ kg}$** under strict quality constraints because every dispatch plan breached modelled shelf life limits.
+- **Baseline 3 (Prop):** Safely delivered **$0.00\text{ kg}$** under strict plan-level quality constraints because unconstrained Nearest Neighbour routing produced 20+ hour tours that repeatedly breached modelled shelf lives (26 perishability violations in Scenario 1 alone).
 
 ---
 
@@ -86,3 +86,4 @@ When ambient temperatures rise to $34^\circ\text{C}$ in Scenario 5, static defau
 ### 5. Runtime and Computational Efficiency
 
 The complete end-to-end integrated pipeline (Stage 1 ML Inference + Stage 2 PAPS Allocation + Stage 3 PA-VRP Optimization + Stage 4 Invariant Verification) executes in an average of **$1.019\text{ seconds}$** per operational cycle on standard CPU hardware. This confirms that NourishNet is fully capable of real-time operational dispatch in production environments without requiring GPU acceleration or paid cloud infrastructure.
+

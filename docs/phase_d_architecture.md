@@ -8,7 +8,7 @@
 Phase D unifies the independently developed and verified research components of NourishNet into an integrated, locally executable, closed-loop operational pipeline:
 1. **Stage 1 — Predictive Intelligence (Phase A):** Retail demand forecasting, commercial food surplus estimation, and physics-based Arrhenius perishability shelf-life inference.
 2. **Stage 2 — Fair Food Allocation Engine (Phase B/B+ PAPS 2.0):** Priority-Aware Proportional Selection balancing beneficiary vulnerability, dynamic perishability-distance friction, historical fairness debt credit, and anti-starvation mechanisms.
-3. **Stage 3 — Geospatial Vehicle Routing Engine (Phase C PA-VRP):** Perishability-Aware Vehicle Routing with dynamic interleaved pickup-and-delivery insertion, vehicle capacity guardrails, legal driver shift constraints, and mandatory safety buffers.
+3. **Stage 3 — Geospatial Vehicle Routing Engine (Phase C PA-VRP):** Perishability-Aware Vehicle Routing with dynamic interleaved pickup-and-delivery insertion, vehicle capacity guardrails, modelled eight-hour driver shift constraints, and mandatory safety buffers.
 4. **Stage 4 — Integrated Verification & Invariant Audit:** Unified mass conservation verification, eligibility enforcement, precedence checks, and zero modelled perishability constraint violations.
 
 ```mermaid
@@ -21,7 +21,7 @@ flowchart TD
 
     subgraph S1["Stage 1: Predictive Intelligence"]
         P1["Arrhenius Perishability Predictor<br/>(Random Forest, R²=0.9990 Synthetic)"]
-        P2["Surplus Predictor<br/>(Gradient Boosting, R²=0.6942 Real)"]
+        P2["Surplus Predictor<br/>(Gradient Boosting, R²=0.0966, RMSE=0.6959 Real)"]
         P3["Demand Predictor<br/>(Random Forest, R²=0.8267 Real)"]
     end
 
@@ -59,7 +59,7 @@ flowchart TD
 
 1. **Local CPU-First Execution:** Entire orchestration operates deterministically under Windows 11 with maximum 2 workers and fixed seed 42. Zero cloud compute or paid APIs utilized.
 2. **Transparent Provenance & Scientific Segregation:**
-   - Real-world trained models (Retail Demand $R^2 = 0.8267$, Food Waste Surplus $R^2 = 0.6942$) are explicitly tagged as empirical commercial predictors.
+   - Real-world trained models (Retail Demand $R^2 = 0.8267$, Food Waste Surplus $R^2 = 0.0966$, $\text{RMSE} = 0.6959$) are explicitly tagged as empirical commercial predictors.
    - Arrhenius perishability model ($R^2 = 0.9990$) is explicitly tagged as a physics-based synthetic chemical deterioration simulation benchmark, never conflated with microbiological laboratory plate counts.
 3. **Hard Constraint Guardrails Over Soft Objectives:**
    - Modelled food safety (remaining shelf life minus 1.0h mandatory buffer) and physical storage/vehicle capacities operate as non-negotiable hard constraints.
@@ -123,3 +123,4 @@ src/pipeline/
 ├── baselines.py               # Comparative baselines (FCFS+NN, HPF+CW, Prop+NN)
 └── scenarios.py               # 10 canonical operational integration scenarios
 ```
+
