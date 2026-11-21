@@ -331,9 +331,33 @@ class NourishNetIntegratedPipeline:
 
         # Calculate integrated metrics
         total_demand_kg = sum(n.daily_demand_kg for n in ngos)
-        safe_delivered_kg = routing_plan.total_delivered_kg if perishability_ok else 0.0
-        unserved_supply_kg = round(total_supply - safe_delivered_kg, 2)
-        end_to_end_fulfillment_pct = round((safe_delivered_kg / total_demand_kg * 100.0) if total_demand_kg > 0 else 0.0, 2)
+
+        # Plan-level all-or-nothing safe delivery (Historical benchmark rule)
+        plan_level_safe_delivered = routing_plan.total_delivered_kg if perishability_ok else 0.0
+        plan_fulfillment_pct = round((plan_level_safe_delivered / total_demand_kg * 100.0) if total_demand_kg > 0 else 0.0, 2)
+
+        # Shipment-level safe delivery accounting (Dual-accounting benchmark rule)
+        served_reqs = routing_plan.served_requests
+        unserved_reqs = routing_plan.unserved_requests
+        all_reqs = served_reqs + unserved_reqs
+
+        safe_reqs = [r for r in served_reqs if r.remaining_margin_min is not None and r.remaining_margin_min >= 0.0]
+        expired_reqs = [r for r in served_reqs if r.remaining_margin_min is not None and r.remaining_margin_min < 0.0]
+
+        shipment_safe_kg = round(sum(r.quantity_kg for r in safe_reqs), 2)
+        expired_delivered_kg = round(sum(r.quantity_kg for r in expired_reqs), 2)
+        unserved_allocated_kg = round(sum(r.quantity_kg for r in unserved_reqs), 2)
+        shipment_fulfillment_pct = round((shipment_safe_kg / total_demand_kg * 100.0) if total_demand_kg > 0 else 0.0, 2)
+
+        # Shift limits check (modelled 8-hour shift constraint = 480 min)
+        shift_violations = sum(1 for r in routing_plan.routes if r.total_duration_min > 480.0)
+        all_shifts_ok = (shift_violations == 0)
+
+        route_feasible = (veh_capacity_ok and precedence_ok and all_shifts_ok)
+        perishability_compliant = (len(expired_reqs) == 0 and perishability_ok)
+        plan_compliant = (route_feasible and perishability_compliant)
+
+        unserved_supply_kg = round(total_supply - shipment_safe_kg, 2)
 
         integrated_metrics = {
             "total_supply_kg": round(total_supply, 2),
@@ -341,15 +365,29 @@ class NourishNetIntegratedPipeline:
             "total_allocated_kg": round(allocation_result.total_allocated_kg, 2),
             "allocation_efficiency_pct": round(allocation_result.allocation_efficiency_pct, 2),
             "total_delivered_kg": round(routing_plan.total_delivered_kg, 2),
-            "safe_delivered_kg": round(safe_delivered_kg, 2),
+            "safe_delivered_kg": round(plan_level_safe_delivered, 2),  # Preserved historical plan-level metric
+            "plan_level_safe_delivered_kg": round(plan_level_safe_delivered, 2),
+            "shipment_safe_delivered_kg": shipment_safe_kg,
+            "expired_delivered_kg": expired_delivered_kg,
+            "unserved_allocated_kg": unserved_allocated_kg,
+            "safe_shipments_count": len(safe_reqs),
+            "expired_shipments_count": len(expired_reqs),
+            "unserved_shipments_count": len(unserved_reqs),
+            "total_shipments_count": len(all_reqs),
             "unserved_supply_kg": unserved_supply_kg,
-            "end_to_end_fulfillment_rate_pct": end_to_end_fulfillment_pct,
+            "end_to_end_fulfillment_rate_pct": plan_fulfillment_pct,  # Preserved historical metric
+            "shipment_safe_fulfillment_pct": shipment_fulfillment_pct,
             "routing_completion_rate_pct": round(routing_plan.completion_rate_pct, 2),
             "jains_fairness_index": round(allocation_result.jains_fairness_index, 4),
             "gini_coefficient": round(allocation_result.gini_coefficient, 4),
             "total_route_distance_km": round(routing_plan.total_distance_km, 2),
             "total_route_duration_min": round(routing_plan.total_duration_min, 2),
             "max_individual_vehicle_duration_min": round(max_v_dur, 2),
+            "all_tours_shift_compliant": all_shifts_ok,
+            "shift_violations_count": shift_violations,
+            "route_feasible": route_feasible,
+            "perishability_compliant": perishability_compliant,
+            "plan_compliant": plan_compliant,
             "average_vehicle_utilization_pct": round(routing_plan.capacity_utilization_pct, 2),
             "total_vehicles_deployed": routing_plan.total_vehicles_used,
             "modelled_perishability_violations": routing_plan.perishability_violations,

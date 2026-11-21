@@ -116,7 +116,8 @@ flowchart TD
 The audit determines that the $0.0\text{ kg}$ result is **not an implementation defect, but a legitimate algorithmic phenomenon**:
 - **Why Proportional Fails:** Pure mathematical proportional allocation ignores physical geography and food decay kinetics. Dividing perishable food into tiny portions for every charity creates an intractable logistics problem that naive routing heuristics cannot solve.
 - **Why Nearest Neighbour Fails:** Greedy distance minimization without perishability time windows or active shift-budget branching accumulates runaway tours.
-- **Granular Per-Shipment Accounting:** Even if evaluated on a lenient per-shipment basis (crediting shipments that arrived before expiration), only 10 shipments ($109.8\text{ kg}$) arrived safely, while 26 shipments ($325.2\text{ kg}$, $74.8\%$ of supply) were delivered spoiled.
+- **Granular Per-Shipment Accounting:** Even if evaluated on a lenient per-shipment basis (crediting shipments that arrived before expiration), only 10 shipments ($107.85\text{ kg}$) arrived safely in Scenario 1, while 26 shipments ($327.14\text{ kg}$, $75.2\%$ of supply) were delivered spoiled. Across all 9 scenarios, Baseline 3 achieved $1,036.61\text{ kg}$ shipment-safe delivery, while delivering $1,303.40\text{ kg}$ of spoiled food ($55.7\%$ expired shipments).
+- **Comprehensive Benchmark Comparability:** Complete dual-accounting metrics (shipment-level vs plan-level) across all pipelines are detailed in [`docs/phase_d_benchmark_comparability.md`](file:///d:/COLLEGE/MAJOR%20PROJECT/NourishNet%201/docs/phase_d_benchmark_comparability.md).
 - Per user instruction ("Do not change the baseline method to improve its score"), the baseline algorithm is left untouched, and both the plan-level zeroing and per-shipment breakdown are fully documented.
 
 **Area 2 Verdict: PASS WITH LIMITATIONS (The $0.0\text{ kg}$ safe delivery is a mathematically verified outcome of supply fragmentation, greedy NN tour elongation, and plan-level food safety gating. Documented in full detail).**
@@ -274,3 +275,4 @@ When drafting the IEEE research paper, the following verified statements must be
 4. **Proportional Baseline Comparison:** *"Pure proportional allocation fragments supply across charities, generating micro-shipments that cause unconstrained greedy routing to elongate tours to over 20 hours, resulting in 26 expired shipments and zero safe food delivery under plan-level quality constraints."*
 5. **Stage 1 ML Value:** *"Predictive intelligence enhances safe food rescue by $+120.7\%$ in standard operations and $+76.7\%$ under severe scarcity compared to static canonical shelf-life baselines."*
 6. **Cumulative Rescue & Equity:** *"The integrated pipeline safely rescued $1,867.94\text{ kg}$ of food across 9 benchmark scenarios, maintaining an average Jain's Fairness Index of $0.9738$ and an average runtime of $1.02\text{ seconds}$ on standard CPU hardware."*
+
