@@ -1,0 +1,5 @@
+model,benchmark_type,train_obs,test_obs,mae_hours,rmse_hours,r2_score,training_time_sec,random_seed
+Ridge_Regression,Synthetic Arrhenius Kinetics,2000,500,0.631,0.8247,0.9888,0.005,42
+Random_Forest,Synthetic Arrhenius Kinetics,2000,500,0.1068,0.1723,0.9995,1.045,42
+Gradient_Boosting,Synthetic Arrhenius Kinetics,2000,500,0.204,0.3013,0.9985,1.079,42
+XGBoost,Synthetic Arrhenius Kinetics,2000,500,0.2058,0.3016,0.9985,0.491,42

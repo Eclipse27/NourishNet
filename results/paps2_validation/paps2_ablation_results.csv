@@ -1,0 +1,6 @@
+configuration,jains_fairness_mean,jains_fairness_std,gini_coefficient_mean,max_consecutive_starvation_mean,hhi_concentration_mean,expiry_risk_pct_mean
+Full_PAPS_2.0,0.9521,0.004,0.1261,0.6,0.1286,60.0
+No_Historical_Debt_Credit,0.7944,0.0085,0.2832,0.0,0.1341,60.0
+No_Anti_Starvation_Boost,0.952,0.004,0.1262,0.6,0.1286,60.0
+No_Perishability_Friction,0.9838,0.0015,0.0724,0.0,0.1328,60.0
+Stateless_Single_Cycle_Only,0.7944,0.0085,0.2832,0.0,0.1341,60.0

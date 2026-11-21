@@ -1,0 +1,18 @@
+node_id,name,node_type,lat,lon,capacity_kg,priority_weight,zone
+DEPOT_01,SRM Kattankulathur Central Logistics Depot,depot,12.823,80.0442,2500,1.0,SRM Campus
+DON_01,SRM Tech Park Food Court & Cafeteria,donor,12.8242,80.0458,250,1.0,SRM Campus
+DON_02,SRM Java Green & Campus Diners,donor,12.8215,80.0429,180,1.0,SRM Campus
+DON_03,Potheri Grand Banquet & Buffet Hall,donor,12.8278,80.049,350,1.0,Potheri
+DON_04,Guduvanchery Highway Diner & Caterers,donor,12.8435,80.0612,220,1.0,Guduvanchery
+DON_05,Tambaram Convention Center & Dining,donor,12.9249,80.128,450,1.0,Tambaram
+DON_06,Maraimalai Nagar Industrial Canteen A,donor,12.7938,80.021,300,1.0,Maraimalai Nagar
+DON_07,Vandalur Restaurant Cluster Hub,donor,12.8912,80.0815,190,1.0,Vandalur
+DON_08,Chromepet Event Banquet Pavilion,donor,12.9516,80.1408,400,1.0,Chromepet
+REC_01,Anbagam Rehabilitation & Care Home,recipient,12.7001,79.9864,150,1.8,Chengalpattu
+REC_02,Guduvanchery Child Welfare Mission Shelter,recipient,12.847,80.065,120,1.9,Guduvanchery
+REC_03,Udavum Karangal Community Service Center,recipient,12.915,80.112,220,2.0,Tambaram
+REC_04,Tambaram Senior Citizens Home & Care,recipient,12.931,80.134,110,1.7,Tambaram
+REC_05,Pallavaram Urban Migrant Support Shelter,recipient,12.9675,80.15,260,1.9,Pallavaram
+REC_06,Singaperumal Koil Rural Slum Welfare Board,recipient,12.7632,80.0035,180,1.6,Singaperumal Koil
+REC_07,Kattankulathur Village Relief Society,recipient,12.818,80.038,140,1.5,SRM Campus
+REC_08,St. Thomas Mount Community Free Kitchen,recipient,13.0038,80.1942,320,2.0,St. Thomas Mount

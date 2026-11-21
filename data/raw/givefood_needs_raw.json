@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "f15debf2-31bb-44b7-bcab-f16a010cb17c",
+    "found": "2026-11-20T15:13:10.378",
+    "foodbank": {
+      "name": "Malvern Hills",
+      "slug": "malvern-hills",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/malvern-hills/",
+        "html": "https://www.givefood.org.uk/needs/at/malvern-hills/"
+      }
+    },
+    "needs": "Cooking Sauce In Jars\nDeodorant\nInstant Coffee\nInstant Mashed Potato\nJam\nLong-Life Milk\nPasta Packets (Microwavable)\nRice\nShampoo\nTinned Carrots\nTinned Corned Beef\nTinned Fruit\nTinned Macaroni Cheese\nTinned Meat\nTinned Potatoes\nTinned Soup\nTomato Sauce",
+    "excess": "Baked Beans\nBottled Water (Still)\nCat Food\nDog Food\nHand Soap\nPasta\nTinned Beans\nTinned Chickpeas\nTinned Fish\nTinned Hot Dogs\nTinned Tomatoes",
+    "self": "https://www.givefood.org.uk/api/2/need/f15debf2-31bb-44b7-bcab-f16a010cb17c/"
+  },
+  {
+    "id": "f34ac835-cf27-474f-8928-06f96bd519aa",
+    "found": "2026-11-20T15:13:04.349",
+    "foodbank": {
+      "name": "Morecambe Bay",
+      "slug": "morecambe-bay",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/morecambe-bay/",
+        "html": "https://www.givefood.org.uk/needs/at/morecambe-bay/"
+      }
+    },
+    "needs": "Advent Calendars\nXmas Cake\nXmas Puddings\nMince Pies - Dated January Onwards\nSnacks - Crisps, Nuts Etc",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/f34ac835-cf27-474f-8928-06f96bd519aa/"
+  },
+  {
+    "id": "6fce97d2-e038-48a5-a302-a670acfff320",
+    "found": "2026-11-20T15:12:48.457",
+    "foodbank": {
+      "name": "Mid Norfolk",
+      "slug": "mid-norfolk",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/mid-norfolk/",
+        "html": "https://www.givefood.org.uk/needs/at/mid-norfolk/"
+      }
+    },
+    "needs": "Long-Life Juice\nSweets\nTinned Rice Pudding\nTinned Vegetables\nWashing Powder",
+    "excess": "Cereal\nPasta",
+    "self": "https://www.givefood.org.uk/api/2/need/6fce97d2-e038-48a5-a302-a670acfff320/"
+  },
+  {
+    "id": "3427a659-4697-4a0e-9bbf-36b9bde59cb3",
+    "found": "2026-11-20T15:12:03.128",
+    "foodbank": {
+      "name": "Ivybridge & District",
+      "slug": "ivybridge-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/ivybridge-district/",
+        "html": "https://www.givefood.org.uk/needs/at/ivybridge-district/"
+      }
+    },
+    "needs": "Paper Carrier Bags (The Type With Handles – Must Be Clean And Sturdy)\nPlastic Carrier Bags (The ‘For Life’ Type – Must Be Clean)\nChocolate\nChristmas Chocolates/Biscuits\nCooking Sauce In Packets\nInstant Mashed Potato\nMayonnaise\nNon-Alcoholic Sparkling Drinks\nPasta Packets (Microwavable)\nPowdered Milk\nSalad Cream\nSalt\nShampoo\nShower Gel\nSponge Puddings\nSquash\nSugar\nTomato Sauce\nTrifle Kits",
+    "excess": "Incontinence Pads\nAdult Toothpaste\nAdvent Calendars\nAngel Delight\nBaked Beans\nBars Of Soap\nBiscuits\nBottled Water (Still)\nBoxes Of Tissues\nBrown Sauce\nCereal\nCoffee\nCooking Oil\nCranberry Sauce\nCup-A-Soup\nGluten-Free Food Items\nGravy Granules\nHand Soap\nJam\nKitchen Roll\nLong-Life Juice\nLong-Life Milk\nMuesli\nMultipack Crisps/ Snacks\nPasta\nPasta Sauce\nPorridge Oats\nRice\nRice Sachets (Microwavable)\nSanitary Towels\nStock Cubes\nTea Bags\nTinned Custard\nTinned Fish\nTinned Fruit\nTinned Potatoes\nTinned Rice Pudding\nTinned Soup\nTinned Spaghetti\nTinned Tomatoes\nTinned Vegetables\nToilet Roll\nTurkey Gravy Granules\nWashing Up Liquid\nWet Wipes",
+    "self": "https://www.givefood.org.uk/api/2/need/3427a659-4697-4a0e-9bbf-36b9bde59cb3/"
+  },
+  {
+    "id": "f0a319a7-7572-421d-b97f-f6b324cca7dd",
+    "found": "2026-11-20T15:11:52.067",
+    "foodbank": {
+      "name": "Jubilee Storehouse",
+      "slug": "jubilee-storehouse",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/jubilee-storehouse/",
+        "html": "https://www.givefood.org.uk/needs/at/jubilee-storehouse/"
+      }
+    },
+    "needs": "Gluten Free Food\nTinned Meat Balls\nCoffee\nShower Gel",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/f0a319a7-7572-421d-b97f-f6b324cca7dd/"
+  },
+  {
+    "id": "ad1e2a42-9242-4c11-8eea-3a4705eb7ac1",
+    "found": "2026-11-20T10:34:42.673",
+    "foodbank": {
+      "name": "Black Country",
+      "slug": "black-country",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/black-country/",
+        "html": "https://www.givefood.org.uk/needs/at/black-country/"
+      }
+    },
+    "needs": "Breakfast Cereal\nTinned Fish\nFray Bentos Pies\nTinned Corned Beef\nTinned Custard\nTinned Rice Pudding\nSmall Jar Of Coffee\nLong Life Milk\n1ltr Cartons Of Long Life Fruit Juice\nRoll On Deodorant\nShower Gel\nToilet Roll\nShampoo",
+    "excess": null,
+    "self": "https://www.givefood.org.uk/api/2/need/ad1e2a42-9242-4c11-8eea-3a4705eb7ac1/"
+  },
+  {
+    "id": "090fcb2a-c156-4068-848c-d56692e70263",
+    "found": "2026-11-19T15:20:40.116",
+    "foodbank": {
+      "name": "York",
+      "slug": "york",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/york/",
+        "html": "https://www.givefood.org.uk/needs/at/york/"
+      }
+    },
+    "needs": "Toilet Rolls\nSweets And Chocolate\nPackets Of Rice\nInstant Mash Potato\nJam (Not Homemade)\nSmall Packets Of Biscuits\nVegetarian Tinned Meals\nSponge Puddings\nInstant Noodles/ Pot Noodles/ Mug Shot\nUHT And Powdered Milk\nTinned Rice Pudding And Custard\nLong Life Cartons Of Fruit Juice\nSugar\nStrong Carrier Bags/ Bags For Life\nHousehold Cleaning Sprays",
+    "excess": "Tinned Pulses\nNappies Size 2, And 4\nOut Of Date (Past Best Before Date) Or Opened Items\nChilled/Frozen Products\nHomemade Items (Notably Jam And Chutney)\nBaby Formula Milk\nMedical Items (Tablets, Medicines, Medical Incontinence Pads, Fortisip Bottles)\nAlcohol",
+    "self": "https://www.givefood.org.uk/api/2/need/090fcb2a-c156-4068-848c-d56692e70263/"
+  },
+  {
+    "id": "cb05dc6e-a7e0-42aa-8984-358e22ea4e1b",
+    "found": "2026-11-19T15:19:39.248",
+    "foodbank": {
+      "name": "Stoke-on-Trent",
+      "slug": "stoke-on-trent",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/stoke-on-trent/",
+        "html": "https://www.givefood.org.uk/needs/at/stoke-on-trent/"
+      }
+    },
+    "needs": "Christmas Items\nCereal\nSweet Extra Eg Chocolate\nFruit Juice\nWe Are Need Of Carrier Bags\nTinned Soup\nTinned Tomato\nJar Pasta Sauce\nTinned Vegetables\nTinned Meat\nTinned Fish\nRice Pudding\nTinned Fruit\nTinned Sponge Pudding\nBiscuits\nTea Bags\nUHT Fruit Juice\nUHT Milk\nSavoury Treats\nSweet Treats / Chocolate Etc\nBaked Beans\nSquash\nCoffee",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/cb05dc6e-a7e0-42aa-8984-358e22ea4e1b/"
+  },
+  {
+    "id": "51d37d60-4f48-466f-984c-4630b3177281",
+    "found": "2026-11-19T15:19:17.092",
+    "foodbank": {
+      "name": "Towcester",
+      "slug": "towcester",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/towcester/",
+        "html": "https://www.givefood.org.uk/needs/at/towcester/"
+      }
+    },
+    "needs": "Carrier Bags / Bags For Life\nPasta Sauce\nSugar\nFruit Squash\nChocolate\nLaundry Detergent\nNappies Size 7 Only",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/51d37d60-4f48-466f-984c-4630b3177281/"
+  },
+  {
+    "id": "5437ecba-4f64-4370-a11c-d460d8e39690",
+    "found": "2026-11-19T15:18:25.080",
+    "foodbank": {
+      "name": "Skipton",
+      "slug": "skipton",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/skipton/",
+        "html": "https://www.givefood.org.uk/needs/at/skipton/"
+      }
+    },
+    "needs": "UHT Milk\nTinned Custard/Rice Pudding\nTinned Meat Eg: Ham\nMince Pies Best Before 25/12/26\nChristmas Cake Bars\nChristmas Crackers\nMale Toiletry Gift Sets\nWashing Up Liquid/Washing Detergent",
+    "excess": "Tea Bags\nPasta\nSoap",
+    "self": "https://www.givefood.org.uk/api/2/need/5437ecba-4f64-4370-a11c-d460d8e39690/"
+  },
+  {
+    "id": "c0f620d7-7ddc-4a3c-a88e-38586d1fdab1",
+    "found": "2026-11-19T15:17:42.001",
+    "foodbank": {
+      "name": "Salisbury",
+      "slug": "salisbury",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/salisbury/",
+        "html": "https://www.givefood.org.uk/needs/at/salisbury/"
+      }
+    },
+    "needs": "Tinned Salmon\nTinned Danish Ham\nMeat/Meals\nFruit Juice (Long Life)\nTinned Potatoes\nTinned Carrots\nTinned Peas\nCustard\nFestive Snacks\nGravy\nStuffing\nCranberry Sauce\nToiletries eg Shampoo, Deodorant, Toothpaste",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/c0f620d7-7ddc-4a3c-a88e-38586d1fdab1/"
+  },
+  {
+    "id": "45370602-08f4-4326-ac05-d1abae99cf63",
+    "found": "2026-11-19T15:16:13.597",
+    "foodbank": {
+      "name": "Peterborough",
+      "slug": "peterborough",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/peterborough/",
+        "html": "https://www.givefood.org.uk/needs/at/peterborough/"
+      }
+    },
+    "needs": "Tinned Rice Pudding\nInstant Mash\nLong Life Fruit Juice\nSquash Bottle\nTinned Spaghetti\nBiscuits\nKettle Food (Cup a Soup,Noodles,Pot Noodles)\nMulti Packs of Crisps\nPuddings -Desserts",
+    "excess": "Baked Beans\nPasta\nPorridge Oats\nVegetables\nTinned Tomatoes",
+    "self": "https://www.givefood.org.uk/api/2/need/45370602-08f4-4326-ac05-d1abae99cf63/"
+  },
+  {
+    "id": "45618485-eaf7-4d14-9af3-23e95fa9533c",
+    "found": "2026-11-19T15:11:11.187",
+    "foodbank": {
+      "name": "Hailsham",
+      "slug": "hailsham",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/hailsham/",
+        "html": "https://www.givefood.org.uk/needs/at/hailsham/"
+      }
+    },
+    "needs": "Long-Life Juice\nTinned Custard/Rice Pudding\nToiletries\nToilet Rolls\nShampoo\nJam/Marmalade\nTinned Vegetables\nTinned Meat\nSavoury Items\nKetchup/Brown Sauce",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/45618485-eaf7-4d14-9af3-23e95fa9533c/"
+  },
+  {
+    "id": "cc677ec1-92d3-49a4-a4d2-3a490af5c05b",
+    "found": "2026-11-19T15:10:06.587",
+    "foodbank": {
+      "name": "Clevedon District",
+      "slug": "clevedon-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/clevedon-district/",
+        "html": "https://www.givefood.org.uk/needs/at/clevedon-district/"
+      }
+    },
+    "needs": "Iced Cake\nPringles\nSelection Boxes\nMince Pies Dated After the 25th of December\nStuffing\nChocolate\nSavoury Crackers\nChristmas Biscuits",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/cc677ec1-92d3-49a4-a4d2-3a490af5c05b/"
+  },
+  {
+    "id": "ac40001d-f788-43c6-83ed-284093208dc3",
+    "found": "2026-11-19T15:06:32.292",
+    "foodbank": {
+      "name": "Basingstoke",
+      "slug": "basingstoke",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/basingstoke/",
+        "html": "https://www.givefood.org.uk/needs/at/basingstoke/"
+      }
+    },
+    "needs": "Instant Coffee\nLong-Life Milk\nTinned Fruit\nTinned Meat\nTinned Spaghetti\nTinned Vegetables",
+    "excess": "Baked Beans\nCereal\nHand Soap\nNappies - Size 0\nNappies - Size 1\nNappies - Size 2\nNappies - Size 3\nNappies - Size 4\nPasta\nRice\nSanitary Towels\nTinned Potatoes\nTinned Pulses",
+    "self": "https://www.givefood.org.uk/api/2/need/ac40001d-f788-43c6-83ed-284093208dc3/"
+  },
+  {
+    "id": "3a800821-6207-47de-a0d6-3354abf3cf68",
+    "found": "2026-11-18T15:20:40.672",
+    "foodbank": {
+      "name": "Taff-Ely",
+      "slug": "taff-ely",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/taff-ely/",
+        "html": "https://www.givefood.org.uk/needs/at/taff-ely/"
+      }
+    },
+    "needs": "Cold Tinned Meat\nSquash (Small)\nTinned Custard\nTinned Fruit\nTinned Vegetables\nToiletries",
+    "excess": "Baked Beans\nPasta\nPorridge Oats\nTinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/3a800821-6207-47de-a0d6-3354abf3cf68/"
+  },
+  {
+    "id": "85421263-431f-4811-a83b-0307da0ccb9d",
+    "found": "2026-11-18T15:18:45.524",
+    "foodbank": {
+      "name": "South Liverpool",
+      "slug": "south-liverpool",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/south-liverpool/",
+        "html": "https://www.givefood.org.uk/needs/at/south-liverpool/"
+      }
+    },
+    "needs": "Biscuits\nInstant Coffee\nLong-Life Juice\nLong-Life Milk\nSponge Puddings\nSquash\nTea Bags\nTinned Carrots\nTinned Custard\nTinned Fruit\nTinned Meat\nTinned Rice Pudding\nTinned Vegetables\nToothpaste",
+    "excess": "Baked Beans\nCat Food\nCereal\nNappies - Size 1\nNappies - Size 2\nPasta\nTinned Potatoes\nTinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/85421263-431f-4811-a83b-0307da0ccb9d/"
+  },
+  {
+    "id": "0ffc7597-0b9f-429a-a225-c3e4004b8857",
+    "found": "2026-11-18T15:18:19.766",
+    "foodbank": {
+      "name": "Saltash",
+      "slug": "saltash",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/saltash/",
+        "html": "https://www.givefood.org.uk/needs/at/saltash/"
+      }
+    },
+    "needs": "UHT Milk\nUHT Fruit Juice\nSquash\nSugar\nCoffee\nInstant Custard\nSweets\nChocolates\nSweet Biscuits\nJam\nSavoury Biscuits\nGravy Mix\nTinned Vegetables\nTinned Fruit\nTinned Tomatoes\nStuffing Mix\nTinned Ham\nChutney / Pickles\nChristmas Cake\nMince Pies\nGifts for Teens\nGifts for Men & Boys 8+",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/0ffc7597-0b9f-429a-a225-c3e4004b8857/"
+  },
+  {
+    "id": "b965a311-5a03-473e-a2b4-f51f52fd1dc6",
+    "found": "2026-11-18T15:17:32.801",
+    "foodbank": {
+      "name": "Rugby",
+      "slug": "rugby",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/rugby/",
+        "html": "https://www.givefood.org.uk/needs/at/rugby/"
+      }
+    },
+    "needs": "Cuppa Soup\nSquash (drink)\nTinned Snack Meals\nTinned Luncheon Meat/Spam\nHot Chocolate\nShampoo\nGood Strong Carrier Bags",
+    "excess": "Baked Beans\nPasta\nSoup",
+    "self": "https://www.givefood.org.uk/api/2/need/b965a311-5a03-473e-a2b4-f51f52fd1dc6/"
+  },
+  {
+    "id": "2b9dd175-e737-4503-a164-448e83937098",
+    "found": "2026-11-18T15:17:23.881",
+    "foodbank": {
+      "name": "Orkney",
+      "slug": "orkney",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/orkney/",
+        "html": "https://www.givefood.org.uk/needs/at/orkney/"
+      }
+    },
+    "needs": "Baked Beans\nDeodorant\nNoodles\nRice\nShower Gel\nTinned Custard\nWashing Powder",
+    "excess": "Pasta",
+    "self": "https://www.givefood.org.uk/api/2/need/2b9dd175-e737-4503-a164-448e83937098/"
+  },
+  {
+    "id": "9a11d46d-b856-4532-9581-c675c1ef3411",
+    "found": "2026-11-18T15:15:50.008",
+    "foodbank": {
+      "name": "Peterborough",
+      "slug": "peterborough",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/peterborough/",
+        "html": "https://www.givefood.org.uk/needs/at/peterborough/"
+      }
+    },
+    "needs": "Tinned Rice Pudding\nInstant Mash\nLong Life Fruit Juice\nSquash Bottle\nTinned Spaghetti\nBiscuits\nKettle Food (Cup a Soup,Noodles,Pot Noodles)\nPuddings -Desserts",
+    "excess": "Baked Beans\nPasta\nPorridge Oats\nVegetables",
+    "self": "https://www.givefood.org.uk/api/2/need/9a11d46d-b856-4532-9581-c675c1ef3411/"
+  },
+  {
+    "id": "f5581f21-3bf0-441e-ab9d-9ece99673d20",
+    "found": "2026-11-18T15:15:33.468",
+    "foodbank": {
+      "name": "Lambeth & Croydon",
+      "slug": "lambeth-croydon",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/lambeth-croydon/",
+        "html": "https://www.givefood.org.uk/needs/at/lambeth-croydon/"
+      }
+    },
+    "needs": "Bags For Life\nChristmas Chocolates/Biscuits\nCooking Oil\nFreezer Bags\nInstant Coffee\nTinned Custard\nTinned Fish\nTinned Soup\nTinned Tomatoes\nTinned Tuna\nToilet Roll\nWashing Up Liquid",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/f5581f21-3bf0-441e-ab9d-9ece99673d20/"
+  },
+  {
+    "id": "796de071-8fc5-47ce-a782-4d5f69b87380",
+    "found": "2026-11-18T15:14:55.864",
+    "foodbank": {
+      "name": "North Cotswold",
+      "slug": "north-cotswold",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/north-cotswold/",
+        "html": "https://www.givefood.org.uk/needs/at/north-cotswold/"
+      }
+    },
+    "needs": "Tinned Pasta\nCooking Sauces\nTinned Potatoes\nCoffee\nSavoury Snacks\nKetchup / Mayonnaise\nLong Life Milk\nLong Life Fruit Juice / Squash\nLaundry Liquid",
+    "excess": "Baby Food\nBaby Toiletries\nCereals\nToothpaste & Toothbrushes",
+    "self": "https://www.givefood.org.uk/api/2/need/796de071-8fc5-47ce-a782-4d5f69b87380/"
+  },
+  {
+    "id": "f14a22cf-4024-434e-9864-ca4cbc9ab70e",
+    "found": "2026-11-18T15:13:51.943",
+    "foodbank": {
+      "name": "Malmesbury & District",
+      "slug": "malmesbury-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/malmesbury-district/",
+        "html": "https://www.givefood.org.uk/needs/at/malmesbury-district/"
+      }
+    },
+    "needs": "Baking Items\nBrown Sauce\nCold Tinned Meat\nMayonnaise\nSanitary Towels\nTomato Sauce\nWashing Powder",
+    "excess": "Baked Beans\nDog Food\nTinned Pulses\nTinned Soup\nVegan Milk",
+    "self": "https://www.givefood.org.uk/api/2/need/f14a22cf-4024-434e-9864-ca4cbc9ab70e/"
+  },
+  {
+    "id": "42325b78-4755-46c8-95d0-3562bfaec8db",
+    "found": "2026-11-18T15:13:05.111",
+    "foodbank": {
+      "name": "Faversham",
+      "slug": "faversham",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/faversham/",
+        "html": "https://www.givefood.org.uk/needs/at/faversham/"
+      }
+    },
+    "needs": "Cooking Oil\nToilet Rolls\nBleach\nSize 6 Nappies",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/42325b78-4755-46c8-95d0-3562bfaec8db/"
+  },
+  {
+    "id": "9cc283d0-9d91-4566-a4a4-1286e3226659",
+    "found": "2026-11-18T15:09:45.048",
+    "foodbank": {
+      "name": "Epsom and Ewell",
+      "slug": "epsom-and-ewell",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/epsom-and-ewell/",
+        "html": "https://www.givefood.org.uk/needs/at/epsom-and-ewell/"
+      }
+    },
+    "needs": "Cooking Sauce\nTinned Meat\nPasta/Beans With Meat\nInstant Coffee\nHot Chocolate\nSquash\nLonglife Juice\nCereal Bars\nSponge Pudding\nSugar\nCrisps\nChocolate Biscuit Bars\nKetchup/Brown Sauce/Mayonnaise\nJam/Honey/Marmalade/Peanut Butter/Chocolate Spread\nPowdered Milk\nCustard\nMale/Female Deodorant\nWashing Up Liquid\nShaving Foam\nWashing Powder\nAdult Toothpaste\nToilet Rolls",
+    "excess": "Pasta\nTinned Soup\nDog Food\nCat Food",
+    "self": "https://www.givefood.org.uk/api/2/need/9cc283d0-9d91-4566-a4a4-1286e3226659/"
+  },
+  {
+    "id": "621ab39e-5f3a-4673-9fa2-3503a98fd8fc",
+    "found": "2026-11-18T15:09:12.111",
+    "foodbank": {
+      "name": "DENS",
+      "slug": "dens",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/dens/",
+        "html": "https://www.givefood.org.uk/needs/at/dens/"
+      }
+    },
+    "needs": "UHT Milk\nTinned Peas\nTinned Carrots\nCup Soups\nPot Noodles\nLong Life Puddings\nChristmas Chocolates\nShower Gel\n2-In-1 Shampoo\nToothpaste\nDeodorant\nLaundry Liquids/Tabs/Powder\nCarrier Bags",
+    "excess": "Furniture\nClothes\nShoes\nAccessories\nBedding Or Crockery",
+    "self": "https://www.givefood.org.uk/api/2/need/621ab39e-5f3a-4673-9fa2-3503a98fd8fc/"
+  },
+  {
+    "id": "2228456f-29d2-46c5-8e7e-6181f320681b",
+    "found": "2026-11-18T15:08:46.433",
+    "foodbank": {
+      "name": "Chichester District",
+      "slug": "chichester-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/chichester-district/",
+        "html": "https://www.givefood.org.uk/needs/at/chichester-district/"
+      }
+    },
+    "needs": "Christmas Cake\nChristmas Chocolates/Biscuits\nChristmas Puddings\nConditioner\nDeodorant\nIncontinence Products\nInstant Mashed Potato\nLong-Life Juice\nLong-Life Milk\nMayonnaise\nNoodles\nShampoo\nSmall Christmas Cakes\nSponge Puddings\nSquash\nSugar\nTinned Custard\nTinned Tomatoes\nWashing Powder",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/2228456f-29d2-46c5-8e7e-6181f320681b/"
+  },
+  {
+    "id": "62806c41-2ffa-438c-bef4-e609215793d1",
+    "found": "2026-11-18T15:07:20.672",
+    "foodbank": {
+      "name": "Bishop's Stortford",
+      "slug": "bishop-s-stortford",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/bishop-s-stortford/",
+        "html": "https://www.givefood.org.uk/needs/at/bishop-s-stortford/"
+      }
+    },
+    "needs": "Juice-Long Life\nSponge Puddings\nTinned Fruit\nTinned Meat\nSoup\nTinned Tomatoes/pasta Sauce\nBaked Beans/tinned Spaghetti\nTinned Vegetables\nTea/coffee\nBiscuits\nUHT Milk\nFruit Juice\nSugar\nCrisps\nCereal\nToiletries – Deodorant, Toilet Paper, Shower Gel, Shaving Gel, Razors, Shampoo, Conditioner, Soap, Toothbrushes, Toothpaste And Hand Wipes.\nFeminine Products – Sanitary Towels And Tampons.\nBaby Supplies – Nappies, Larger Sizes Only Please- Baby Wipes And Baby Food.\nHousehold Items – Laundry Liquid Detergent, Washing Powder, Bleach, Antibacterial Spray And Washing Up Liquid.",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/62806c41-2ffa-438c-bef4-e609215793d1/"
+  },
+  {
+    "id": "05de82ee-511f-4644-ab21-792adcf48d1f",
+    "found": "2026-11-18T15:06:49.685",
+    "foodbank": {
+      "name": "Brent",
+      "slug": "brent",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/brent/",
+        "html": "https://www.givefood.org.uk/needs/at/brent/"
+      }
+    },
+    "needs": "Long-Life/UHT Milk\nTinned Fruit\nTinned Fish\nCoffee & Tea\nJuice/Squash",
+    "excess": "Biscuits",
+    "self": "https://www.givefood.org.uk/api/2/need/05de82ee-511f-4644-ab21-792adcf48d1f/"
+  },
+  {
+    "id": "63a3cbcf-b6ed-4597-b9e1-cd69cf7741fc",
+    "found": "2026-11-18T15:04:50.452",
+    "foodbank": {
+      "name": "Atherton & Leigh",
+      "slug": "atherton-leigh",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/atherton-leigh/",
+        "html": "https://www.givefood.org.uk/needs/at/atherton-leigh/"
+      }
+    },
+    "needs": "Cordial Pop Orange/Blackcurrant\nDeodorant (Men’s & Women’s)\nReady Made Custard\nLong Life Milk\nBreakfast Cereal\nBiscuits\nTinned Tomatoes\nTinned Fruit\nRice Pudding\nInstant Noodles\nToilet Rolls\nWashing Powder\nShampoo",
+    "excess": "Rice\nPasta\nSugar",
+    "self": "https://www.givefood.org.uk/api/2/need/63a3cbcf-b6ed-4597-b9e1-cd69cf7741fc/"
+  },
+  {
+    "id": "8764409a-9b7d-4d16-8fdb-c0114612237c",
+    "found": "2026-11-18T15:04:37.187",
+    "foodbank": {
+      "name": "Arden",
+      "slug": "arden",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/arden/",
+        "html": "https://www.givefood.org.uk/needs/at/arden/"
+      }
+    },
+    "needs": "Deodorant\nJam\nPasta\nPasta Sauce\nShampoo\nShower Gel\nTea Bags\nToothbrushes\nWashing Powder",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/8764409a-9b7d-4d16-8fdb-c0114612237c/"
+  },
+  {
+    "id": "c27b0c89-a765-4c64-b1ac-30505859fbd9",
+    "found": "2026-11-18T15:03:43.219",
+    "foodbank": {
+      "name": "Andover",
+      "slug": "andover",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/andover/",
+        "html": "https://www.givefood.org.uk/needs/at/andover/"
+      }
+    },
+    "needs": "Tinned Vegetarian Meals\nTinned Meat Meals\nInstant Mash\nPeanut Butter\nHot Chocolate\nCoffee\nLaundry Pods\nWashing Up Liquid\nCat Food",
+    "excess": "Tinned Fish\nBaked Beans",
+    "self": "https://www.givefood.org.uk/api/2/need/c27b0c89-a765-4c64-b1ac-30505859fbd9/"
+  },
+  {
+    "id": "4a26e204-51b6-467e-9c14-99ca60880075",
+    "found": "2026-11-18T15:03:41.688",
+    "foodbank": {
+      "name": "Anglesey",
+      "slug": "anglesey",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/anglesey/",
+        "html": "https://www.givefood.org.uk/needs/at/anglesey/"
+      }
+    },
+    "needs": "Bags For Life\nBaked Beans\nBiscuits\nBoxes Of Tissues\nCarrier Bags\nCat Food\nChristmas Chocolates/Biscuits\nChristmas Puddings\nCoffee\nCold Tinned Meat\nCooking Sauce In Jars\nDog Food\nHot Tinned Meat\nTinned Fish\nTinned Potatoes\nToiletries",
+    "excess": "Tinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/4a26e204-51b6-467e-9c14-99ca60880075/"
+  },
+  {
+    "id": "39852a8f-21ac-4fa8-8c5e-0aa428072879",
+    "found": "2026-11-17T15:21:24.810",
+    "foodbank": {
+      "name": "Wimbledon",
+      "slug": "wimbledon",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/wimbledon/",
+        "html": "https://www.givefood.org.uk/needs/at/wimbledon/"
+      }
+    },
+    "needs": "Strong Carrier Bags\nTinned Meat\nUHT Milk (Not Chilled)\nSweats & Treats\nTea Bags\nTable Sauces (Tomato, Brown, BBQ, Salad Cream, Mayo, Mustard, Ect.)\nGravy\nCranberry Sauce\nStuffing Mix (Dry)\nFestive Crisp (Sharing Pack)\nSweets & Treats\nSelection Boxes\nBiscuits, Sweet & Savoury\nShampoo\nShower Gel",
+    "excess": "Pasta\nPulses, Lentils and Chickpeas",
+    "self": "https://www.givefood.org.uk/api/2/need/39852a8f-21ac-4fa8-8c5e-0aa428072879/"
+  },
+  {
+    "id": "6ee27c77-a48f-4772-89f2-84da791d7361",
+    "found": "2026-11-17T15:21:11.474",
+    "foodbank": {
+      "name": "Uttlesford",
+      "slug": "uttlesford",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/uttlesford/",
+        "html": "https://www.givefood.org.uk/needs/at/uttlesford/"
+      }
+    },
+    "needs": "Advent Calendars\nBox Of Family Biscuits\nBox Of Sweets\nChristmas Cake\nChristmas Chocolates/Biscuits\nChristmas Puddings\nCleaning Spray\nCrackers\nDiluting Juice\nGravy Granules\nInstant Mashed Potato\nLong-Life Juice\nLong-Life Milk\nMince Pies\nNappies - Size 5\nNappies - Size 6\nRice\nShampoo\nSmall Christmas Cakes\nSponge Puddings\nTinned Potatoes\nTinned Ravioli\nToilet Roll\nTomato Sauce\nWashing Powder\nWashing Up Liquid",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/6ee27c77-a48f-4772-89f2-84da791d7361/"
+  },
+  {
+    "id": "fc17de31-6f0f-4a47-87ed-f7c1ec218d23",
+    "found": "2026-11-17T15:20:09.564",
+    "foodbank": {
+      "name": "Truro",
+      "slug": "truro",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/truro/",
+        "html": "https://www.givefood.org.uk/needs/at/truro/"
+      }
+    },
+    "needs": "Long-Life Fruit Juice\nLong-Life Milk\nTins Of Meat (Pies, In Sauce, Cold)\nMicrowaveable Rice\nPot Noodles & Other Instant Meals\nJam / Honey / Peanut Butter\nBiscuits\nWashing-Up Liquid\nLaundry Capsules Or Tablets\nShampoo\nToothpaste/Tooth Brushes\nSanitary Towels",
+    "excess": "Tins Of Chick Peas/Lentils\nTinned Fish\nTinned Baked Beans",
+    "self": "https://www.givefood.org.uk/api/2/need/fc17de31-6f0f-4a47-87ed-f7c1ec218d23/"
+  },
+  {
+    "id": "45af77c9-adea-4ab2-a018-84d09874f1c8",
+    "found": "2026-11-17T15:18:18.869",
+    "foodbank": {
+      "name": "Shrewsbury",
+      "slug": "shrewsbury",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/shrewsbury/",
+        "html": "https://www.givefood.org.uk/needs/at/shrewsbury/"
+      }
+    },
+    "needs": "UHT Milk\nJam/Spread\nRice Pudding\nSoap Bars\nToilet Paper",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/45af77c9-adea-4ab2-a018-84d09874f1c8/"
+  },
+  {
+    "id": "59bb1a9f-f9a8-4463-a844-fc8cb10e3668",
+    "found": "2026-11-17T15:18:04.628",
+    "foodbank": {
+      "name": "Rutherglen & Cambuslang",
+      "slug": "rutherglen-cambuslang",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/rutherglen-cambuslang/",
+        "html": "https://www.givefood.org.uk/needs/at/rutherglen-cambuslang/"
+      }
+    },
+    "needs": "Tinned Tomatoes\nTinned Fruit\nCustard (Tinned)\nTinned Macaroni Cheese\nTinned Beans and Sausage\nJam\nCereal\nTinned Meat\nPasta Sauce\nBiscuits\nDiluting Juice\nCoffee\nUHT Milk (Full Fat/Semi)\nHousehold Sprays\nSoap\nShaving Foam & Razors\nDeodorants\nSize 5 Nappies",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/59bb1a9f-f9a8-4463-a844-fc8cb10e3668/"
+  },
+  {
+    "id": "203aea1f-cb46-49af-9cb6-e4c70822868a",
+    "found": "2026-11-17T15:15:48.102",
+    "foodbank": {
+      "name": "Norwich",
+      "slug": "norwich",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/norwich/",
+        "html": "https://www.givefood.org.uk/needs/at/norwich/"
+      }
+    },
+    "needs": "Biscuits\nCereal (Variety Pack)\nInstant Mashed Potato\nJam\nLong-Life Juice\nPeanut Butter\nRice Sachets (Microwavable)\nSponge Puddings\nTinned Fruit\nTinned Meat\nTinned Rice Pudding\nTinned Vegetables",
+    "excess": "Mince Pies\nTinned Sweetcorn",
+    "self": "https://www.givefood.org.uk/api/2/need/203aea1f-cb46-49af-9cb6-e4c70822868a/"
+  },
+  {
+    "id": "cd041d27-aff0-4440-9a65-0aa44ceb8f48",
+    "found": "2026-11-17T15:15:18.094",
+    "foodbank": {
+      "name": "Market Drayton",
+      "slug": "market-drayton",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/market-drayton/",
+        "html": "https://www.givefood.org.uk/needs/at/market-drayton/"
+      }
+    },
+    "needs": "Cartons Long Life Fruit Juice\nSmall/Slices Cake\nTins Of Spam, Ham & Chicken\nMen's Deodorant/Shaving Gel\nShampoo & Shower Gel\nAnti-Bacterial Wipes",
+    "excess": "Baked Beans\nDry Dog Food",
+    "self": "https://www.givefood.org.uk/api/2/need/cd041d27-aff0-4440-9a65-0aa44ceb8f48/"
+  },
+  {
+    "id": "5813a5ba-f78c-4bd9-bd89-8079126c8367",
+    "found": "2026-11-17T15:14:30.016",
+    "foodbank": {
+      "name": "Meon Valley",
+      "slug": "meon-valley",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/meon-valley/",
+        "html": "https://www.givefood.org.uk/needs/at/meon-valley/"
+      }
+    },
+    "needs": "Tinned Fruit Cocktail\nTinned Corned Beef\nPorridge\nTinned Custard\nAdvent Calendars\nBox Of Biscuits\nChristmas Cake Or Other Niceties For Christmas\nTinned Meat Meals\nTinned Vegetables\nTinned Fruit\nWashing Tablets (Non-Bio)\nSmall (500G) Bags Of Sugar",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/5813a5ba-f78c-4bd9-bd89-8079126c8367/"
+  },
+  {
+    "id": "3f4f09da-0316-40b9-972a-91fa10d2f14f",
+    "found": "2026-11-17T15:13:19.752",
+    "foodbank": {
+      "name": "Hart",
+      "slug": "hart",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/hart/",
+        "html": "https://www.givefood.org.uk/needs/at/hart/"
+      }
+    },
+    "needs": "Instant Mashed Potato\nPacket Soup\nSavoury Biscuits\nWomen's Deodorant\nShampoo\nShower Gel",
+    "excess": "Baby Milk Or Baby Food\nPasta\nWater\nSugar\nFlour\nBaked Beans\nCereals",
+    "self": "https://www.givefood.org.uk/api/2/need/3f4f09da-0316-40b9-972a-91fa10d2f14f/"
+  },
+  {
+    "id": "0f52867d-86c1-42d8-a87d-af21e51016ce",
+    "found": "2026-11-17T15:12:13.072",
+    "foodbank": {
+      "name": "Farnborough",
+      "slug": "farnborough",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/farnborough/",
+        "html": "https://www.givefood.org.uk/needs/at/farnborough/"
+      }
+    },
+    "needs": "1 Litre UHT Skimmed And Semi-Skimmed Milk\nLong Life Fruit Juice Small Cartons\nToilet Roll\nSmall Tinned Of Corned Beef (200 G)\nSmall Sponge Puddings (Non-Refrigerated) Eg. Auntys And Mr Kipling\nChristmas Puddings\nTinned Ham\nTinned Salmon\nChristmas Biscuits And Sweets\nChristmas Cakes\nKelloggs Variety Packs\nSmall Pasta Sauce 440 G Or Less\nTinned Fruit\nRice Pudding",
+    "excess": "Bottled Water\nNappies\nBaby Formula Milk\nSkimmed Milk\nChocolate Breakfast Cereals",
+    "self": "https://www.givefood.org.uk/api/2/need/0f52867d-86c1-42d8-a87d-af21e51016ce/"
+  },
+  {
+    "id": "63e640f9-d7d0-4d36-9f7d-901096795611",
+    "found": "2026-11-17T15:09:43.045",
+    "foodbank": {
+      "name": "East Yorkshire",
+      "slug": "east-yorkshire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/east-yorkshire/",
+        "html": "https://www.givefood.org.uk/needs/at/east-yorkshire/"
+      }
+    },
+    "needs": "Jam/Spreads\nTinned Vegetables\nSoup\nCustard / Rice Pudding\nJuice Or Squash\nNon-Food Shower Gel",
+    "excess": "Tinned Tomatoes\nBiscuits",
+    "self": "https://www.givefood.org.uk/api/2/need/63e640f9-d7d0-4d36-9f7d-901096795611/"
+  },
+  {
+    "id": "4a52a653-2c15-4bd7-ad66-010ac8108aaa",
+    "found": "2026-11-17T15:09:09.950",
+    "foodbank": {
+      "name": "Chesterfield",
+      "slug": "chesterfield",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/chesterfield/",
+        "html": "https://www.givefood.org.uk/needs/at/chesterfield/"
+      }
+    },
+    "needs": "Tinned Meat\nTinned Fish\nTinned Soup\nMilk (Long Life)\nTinned Vegetables\nTinned Fruit\nTinned Tomatoes / Pasta Sauce\nInstant Mash\nCereal\nInstant Noodles\nFree From Foods\nStrong Carrier Bags\nRice Pudding\nTea Bags (Small Packs)\nInstant Coffee (Small Jars)\nPet Food\nJam\nPeriod Products\nSoap\nToilet Paper\nJuice (Long Life)\nSponge Puddings\nCooking Oil\nSavoury Snacks\nMeal Replacement Shakes (Ready To Drink)\nSweet Treats\nSugar\nChocolate\nBiscuits\nChocolate Biscuits\nCleaning Products\nWashing Up Liquid\nLaundry Detergent\nToiletries\nShampoo\nShower Gel\nDeodorant (Anti Perspirant)\nConditioner\nShaving Foam",
+    "excess": null,
+    "self": "https://www.givefood.org.uk/api/2/need/4a52a653-2c15-4bd7-ad66-010ac8108aaa/"
+  },
+  {
+    "id": "6e315c86-1604-42b8-87c6-0061488971ee",
+    "found": "2026-11-17T15:08:07.096",
+    "foodbank": {
+      "name": "Canterbury",
+      "slug": "canterbury",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/canterbury/",
+        "html": "https://www.givefood.org.uk/needs/at/canterbury/"
+      }
+    },
+    "needs": "Long Life Milk\nTinned Hot Dogs\nTinned Meatballs\nTinned Tomatoes\nTinned Ham",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/6e315c86-1604-42b8-87c6-0061488971ee/"
+  },
+  {
+    "id": "afc59ffb-a0bd-42e8-abc3-2a11dcba154f",
+    "found": "2026-11-16T15:24:09.795",
+    "foodbank": {
+      "name": "Sid Valley",
+      "slug": "sid-valley",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/sid-valley/",
+        "html": "https://www.givefood.org.uk/needs/at/sid-valley/"
+      }
+    },
+    "needs": "Instant Noodles\nJam\nTinned Rice Pudding\nPeanut Butter\nCustard – Ready Made\nSpaghetti Hoops\nNappies Size 4 & 5\nSoup\nTinned Fish\nTinned Meat\nBreakfast Cereals\nPackets Of Pasta\nSavoury Rice\nPlain Rice\nBiscuits – Savoury\nBiscuits – Sweet\nBaked Beans\nTinned Spaghetti\nTinned Tomatoes\nTinned Vegetables\nTinned Fruit\nPasta Sauce\nLong Life Mlk (1 Litre Or 2 Pints)\nGluten Free Items\nFood Suitable For Diabetics\nNon-Dairy Milk",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/afc59ffb-a0bd-42e8-abc3-2a11dcba154f/"
+  },
+  {
+    "id": "73c42d3c-fdd3-408c-97b5-692ac9f21d6a",
+    "found": "2026-11-16T15:24:06.503",
+    "foodbank": {
+      "name": "Yeovil",
+      "slug": "yeovil",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/yeovil/",
+        "html": "https://www.givefood.org.uk/needs/at/yeovil/"
+      }
+    },
+    "needs": "Tins Of Meatballs\nTins Of Baked Beans\nTins Of Tomatoes\nPackets Of Cuppa Soup\nTins Of Ravioli\nCustard\nTins Of Potatoes\nTins Of Soup\nToilet Rolls",
+    "excess": "Fresh Fruit Or Vegetables\nFrozen Product\nAny Out Of Life Food Items",
+    "self": "https://www.givefood.org.uk/api/2/need/73c42d3c-fdd3-408c-97b5-692ac9f21d6a/"
+  },
+  {
+    "id": "8162c005-b48c-4ad7-bb95-475400a6960a",
+    "found": "2026-11-16T15:23:49.246",
+    "foodbank": {
+      "name": "York",
+      "slug": "york",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/york/",
+        "html": "https://www.givefood.org.uk/needs/at/york/"
+      }
+    },
+    "needs": "Toilet Rolls\nSweets And Chocolate\nPackets Of Rice\nInstant Mash Potato\nJam (Not Homemade)\nSmall Packets Of Biscuits\nVegetarian Meals\nSponge Puddings\nInstant Noodles/ Pot Noodles/ Mug Shot\nUHT And Powdered Milk\nTinned Rice Pudding And Custard\nLong Life Cartons Of Fruit Juice\nSugar\nHousehold Cleaning Sprays",
+    "excess": "Tinned Pulses\nNappies Size 2, And 4\nOut Of Date (Past Best Before Date) Or Opened Items\nChilled/Frozen Products\nHomemade Items (Notably Jam And Chutney)\nBaby Formula Milk\nMedical Items (Tablets, Medicines, Medical Incontinence Pads, Fortisip Bottles)\nAlcohol",
+    "self": "https://www.givefood.org.uk/api/2/need/8162c005-b48c-4ad7-bb95-475400a6960a/"
+  },
+  {
+    "id": "7861ea0c-8a10-47ee-8823-e48577de1f29",
+    "found": "2026-11-16T15:23:39.594",
+    "foodbank": {
+      "name": "West Cheshire",
+      "slug": "west-cheshire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/west-cheshire/",
+        "html": "https://www.givefood.org.uk/needs/at/west-cheshire/"
+      }
+    },
+    "needs": "UHT Milk\nChocolate/Biscuits\nTinned Veg\nLong Life Juice\nCustard\nTinned Meat / Fish\nTinned Potatoes/ Veg\nTinned Tomatoes\nInstant Coffee\nCuppa Soups\nInstant Noodles\nUHT Fruit Juice/Milk\nInstant Pasta (Pasta and Sauce)\nPasta In Sauce\nTinned Custard\nTinned Fruit\nBiscuits And Small Treats\nJams And Spreads\nCoffee\nToiletries",
+    "excess": "Pasta\nCereal\nPorridge/Oats",
+    "self": "https://www.givefood.org.uk/api/2/need/7861ea0c-8a10-47ee-8823-e48577de1f29/"
+  },
+  {
+    "id": "227ef1ba-ae57-4070-9b06-b2b319179ff2",
+    "found": "2026-11-16T15:21:19.977",
+    "foodbank": {
+      "name": "St Neots",
+      "slug": "st-neots",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/st-neots/",
+        "html": "https://www.givefood.org.uk/needs/at/st-neots/"
+      }
+    },
+    "needs": "Shampoo\nShower Gel\nDeodorants\nJam\nLong Life Juice\nPasta Sauce\nTeabags (80s)\nTinned Meat (Not Pies)\nTinned Tomatoes\nSweet Treats\nMicrowave Rice",
+    "excess": "Rice\nCereal\nPasta\nNon-Dairy Milk\nCat Food",
+    "self": "https://www.givefood.org.uk/api/2/need/227ef1ba-ae57-4070-9b06-b2b319179ff2/"
+  },
+  {
+    "id": "d1ea0123-eeb9-420d-a027-b4d513167692",
+    "found": "2026-11-16T15:20:28.856",
+    "foodbank": {
+      "name": "St Ives (Cambridgeshire)",
+      "slug": "st-ives-cambridgeshire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/st-ives-cambridgeshire/",
+        "html": "https://www.givefood.org.uk/needs/at/st-ives-cambridgeshire/"
+      }
+    },
+    "needs": "Biscuits\nCream Crackers\nFruit Juice\nFruit Squash\nInstant Porridge Pots\nJam and Spreads\nPasta Sauce\nReady Meals\nRice Sauce\nSmall Instant Coffee (100g)\nSugar (500g)\nTinned Meat",
+    "excess": "Cup-a-Soup\nDried Pasta\nSweet Corn\nTinned Fruit",
+    "self": "https://www.givefood.org.uk/api/2/need/d1ea0123-eeb9-420d-a027-b4d513167692/"
+  },
+  {
+    "id": "2eeb14eb-357c-4339-b497-a6a595a3c4a9",
+    "found": "2026-11-16T15:16:52.815",
+    "foodbank": {
+      "name": "North Bristol & South Gloucestershire",
+      "slug": "north-bristol-south-gloucestershire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/north-bristol-south-gloucestershire/",
+        "html": "https://www.givefood.org.uk/needs/at/north-bristol-south-gloucestershire/"
+      }
+    },
+    "needs": "Toilet Roll\nLaundry Detergent (Small)\nDeodorant\nSanitary Products\nUHT Milk\nTinned Desserts\nCooking Sauces\nCoffee",
+    "excess": "Anything Containing Alcohol\nChilled Or Frozen Food\nFizzy Drinks\nInfant Formula Milk Or Powder\nFood That’s Out Of Date, Opened, Or Unpackaged",
+    "self": "https://www.givefood.org.uk/api/2/need/2eeb14eb-357c-4339-b497-a6a595a3c4a9/"
+  },
+  {
+    "id": "c972fb37-1e6c-4a8c-b140-4f67a9667de3",
+    "found": "2026-11-16T15:15:31.701",
+    "foodbank": {
+      "name": "Market Drayton",
+      "slug": "market-drayton",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/market-drayton/",
+        "html": "https://www.givefood.org.uk/needs/at/market-drayton/"
+      }
+    },
+    "needs": "Cartons Long Life Fruit Juice\nSmall/Slices Cake\nTins Of Spam, Ham & Chicken\nMen's Deodorant/Shaving Gel\nToothpaste\nAnti-Bacterial Sprays/ Bleach",
+    "excess": "Baked Beans\nDry Dog Food",
+    "self": "https://www.givefood.org.uk/api/2/need/c972fb37-1e6c-4a8c-b140-4f67a9667de3/"
+  },
+  {
+    "id": "00a8dabb-3af5-4965-bb2c-4b07eee5f39f",
+    "found": "2026-11-16T15:15:08.861",
+    "foodbank": {
+      "name": "Malmesbury & District",
+      "slug": "malmesbury-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/malmesbury-district/",
+        "html": "https://www.givefood.org.uk/needs/at/malmesbury-district/"
+      }
+    },
+    "needs": "Brown Sauce\nCold Tinned Meat\nMayonnaise\nSanitary Towels\nTomato Sauce\nWashing Powder",
+    "excess": "Baked Beans\nDog Food\nTinned Pulses\nTinned Soup\nVegan Milk",
+    "self": "https://www.givefood.org.uk/api/2/need/00a8dabb-3af5-4965-bb2c-4b07eee5f39f/"
+  },
+  {
+    "id": "886125b3-83fc-4086-bb29-bc135e106576",
+    "found": "2026-11-16T15:14:03.990",
+    "foodbank": {
+      "name": "Godalming & Villages Community Store",
+      "slug": "godalming-villages-community-store",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/godalming-villages-community-store/",
+        "html": "https://www.givefood.org.uk/needs/at/godalming-villages-community-store/"
+      }
+    },
+    "needs": "Tinned Corned Beef\nMayonnaise\nTomato Ketchup\nPacket Instant Mashed Potato\nSugar\nMeat Stock Cubes\nJelly Blocks: NOT Pots\nAngel Delight\nSweet Treats\nBleach\nWashing Up Liquid",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/886125b3-83fc-4086-bb29-bc135e106576/"
+  },
+  {
+    "id": "3d5e19f6-a69b-4f41-9738-e43999a704e3",
+    "found": "2026-11-16T15:13:01.875",
+    "foodbank": {
+      "name": "Faversham",
+      "slug": "faversham",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/faversham/",
+        "html": "https://www.givefood.org.uk/needs/at/faversham/"
+      }
+    },
+    "needs": "Tinned Cold Meat\nSize 6 Nappies\nWashing Powder",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/3d5e19f6-a69b-4f41-9738-e43999a704e3/"
+  },
+  {
+    "id": "f99fc62d-9a5c-4708-9336-c297a22b307b",
+    "found": "2026-11-16T15:04:17.751",
+    "foodbank": {
+      "name": "Ammanford",
+      "slug": "ammanford",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/ammanford/",
+        "html": "https://www.givefood.org.uk/needs/at/ammanford/"
+      }
+    },
+    "needs": "UHT Milk\nCoffee (Small Packs)\nTinned Potatoes\nBreakfast Cereals\nPeriod Products",
+    "excess": "Soup\nPasta\nBaked Beans\nTinned Spaghetti\nToilet Roll",
+    "self": "https://www.givefood.org.uk/api/2/need/f99fc62d-9a5c-4708-9336-c297a22b307b/"
+  },
+  {
+    "id": "0b04548e-b37c-437f-8131-b58b0072ff10",
+    "found": "2026-11-15T15:13:39.066",
+    "foodbank": {
+      "name": "Malmesbury & District",
+      "slug": "malmesbury-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/malmesbury-district/",
+        "html": "https://www.givefood.org.uk/needs/at/malmesbury-district/"
+      }
+    },
+    "needs": "Brown Sauce\nCold Tinned Meat\nSanitary Towels\nTomato Sauce\nWashing Powder",
+    "excess": "Baked Beans\nDog Food\nTinned Pulses\nTinned Soup\nVegan Milk",
+    "self": "https://www.givefood.org.uk/api/2/need/0b04548e-b37c-437f-8131-b58b0072ff10/"
+  },
+  {
+    "id": "06f2e9fe-ac5e-47f2-b330-af72c0aba7f3",
+    "found": "2026-11-15T15:08:50.080",
+    "foodbank": {
+      "name": "Cobham Area",
+      "slug": "cobham-area",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/cobham-area/",
+        "html": "https://www.givefood.org.uk/needs/at/cobham-area/"
+      }
+    },
+    "needs": "UHT Fruit Juice\nFruit Squash\nUHT Semi Skimmed Milk\nSugar 500g\nAdvent Calendars\nTinned Meat\nPasta Sauce\nTomato Ketchup\nTinned Custard\nShaving Foam\nSanitary Pads\nDeodorant For Women\nBleach\nToilet Cleaner\nAntibacterial Spray Cleaner\nFloor Cleaner\nDog Food In Tins\nCat Food In Tins Or Sachets",
+    "excess": "Baked Beans\nTea",
+    "self": "https://www.givefood.org.uk/api/2/need/06f2e9fe-ac5e-47f2-b330-af72c0aba7f3/"
+  },
+  {
+    "id": "a4229479-bd27-4353-993a-e68b9f0301b5",
+    "found": "2026-11-14T15:19:18.701",
+    "foodbank": {
+      "name": "Woking",
+      "slug": "woking",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/woking/",
+        "html": "https://www.givefood.org.uk/needs/at/woking/"
+      }
+    },
+    "needs": "Bottled Water (Still)\nChristmas Chocolates/Biscuits\nCleaning Spray\nConditioner\nCooking Oil\nHot Chocolate\nHousehold Cleaner\nMayonnaise\nMen's Deodorant\nNappies - Size 4\nPreserves\nRazors For Shaving\nShampoo\nShaving Gel & Foam\nSpreads\nSquash\nTinned Meat\nTinned Pies\nTinned Potatoes\nToilet Cleaner\nToilet Roll\nTomato Sauce\nToothbrushes\nToothpaste\nWashing Powder\nWashing Up Liquid",
+    "excess": "Baked Beans\nCereal\nPasta\nPorridge Oats\nTea Bags\nTinned Pulses\nTinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/a4229479-bd27-4353-993a-e68b9f0301b5/"
+  },
+  {
+    "id": "29014b6a-4eb0-40aa-ba95-337698e70462",
+    "found": "2026-11-14T15:19:05.464",
+    "foodbank": {
+      "name": "Truro",
+      "slug": "truro",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/truro/",
+        "html": "https://www.givefood.org.uk/needs/at/truro/"
+      }
+    },
+    "needs": "Long-Life Fruit Juice\nLong-Life Milk\nTins Of Meat (Pies, In Sauce, Cold)\nPot Noodles & Other Instant Meals\nJam / Honey / Peanut Butter\nBiscuits\nWashing-Up Liquid\nShampoo\nToothpaste/Tooth Brushes\nSanitary Towels",
+    "excess": "Tins Of Chick Peas/Lentils",
+    "self": "https://www.givefood.org.uk/api/2/need/29014b6a-4eb0-40aa-ba95-337698e70462/"
+  },
+  {
+    "id": "c833bd25-f468-46fa-8913-db547f804d0b",
+    "found": "2026-11-14T15:15:55.003",
+    "foodbank": {
+      "name": "Manna",
+      "slug": "manna",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/manna/",
+        "html": "https://www.givefood.org.uk/needs/at/manna/"
+      }
+    },
+    "needs": "Tinned Apricots\nTinned Pineapple\nTinned Cold Chicken Breast\nTinned Mixed Bean Salad\nTinned Hot Dogs\nRavioli And Bolognese\nAdvent Calendars\nChristmas Cakes And Mince Pies - Must Be Dated Until At Least End Of December\nChristmas Selection Boxes For Children/Chocolate Coins Etc.\nBoxed Chocolates For Adults\nCheesy Savouries - Twiglets/Cheese Footballs/Mini Cheddars Etc.\nPackets Of Nuts/Nuts &Raisins Etc",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/c833bd25-f468-46fa-8913-db547f804d0b/"
+  },
+  {
+    "id": "181836e7-48b7-4fe4-a10a-d368b8c26d0e",
+    "found": "2026-11-14T15:14:17.321",
+    "foodbank": {
+      "name": "Middlewich & District",
+      "slug": "middlewich-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/middlewich-district/",
+        "html": "https://www.givefood.org.uk/needs/at/middlewich-district/"
+      }
+    },
+    "needs": "Tinned Fish\nDesserts (Rice Pudding, Tinned Fruit, Angel Delight, Custard)\nCoffee\nUHT Milk\nFruit Juice\nTinned Potatoes\nInstant Mash\nPasta Sauce",
+    "excess": "Beans\nPasta",
+    "self": "https://www.givefood.org.uk/api/2/need/181836e7-48b7-4fe4-a10a-d368b8c26d0e/"
+  },
+  {
+    "id": "7f4469c0-3f96-4094-9478-aa1ff255d596",
+    "found": "2026-11-14T15:11:38.824",
+    "foodbank": {
+      "name": "Jubilee Storehouse",
+      "slug": "jubilee-storehouse",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/jubilee-storehouse/",
+        "html": "https://www.givefood.org.uk/needs/at/jubilee-storehouse/"
+      }
+    },
+    "needs": "Ravioli\nTinned Curry\nCoffee\nWomen’s Shower Gel\nMen’s Shampoo",
+    "excess": null,
+    "self": "https://www.givefood.org.uk/api/2/need/7f4469c0-3f96-4094-9478-aa1ff255d596/"
+  },
+  {
+    "id": "c120ccca-ca54-48ae-90c4-12ef1650e576",
+    "found": "2026-11-14T15:03:42.711",
+    "foodbank": {
+      "name": "Antrim",
+      "slug": "antrim",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/antrim/",
+        "html": "https://www.givefood.org.uk/needs/at/antrim/"
+      }
+    },
+    "needs": "Baked Beans\nLong-Life Milk\nTinned Fruit\nTinned Spaghetti\nTinned Vegetables\nToiletries",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/c120ccca-ca54-48ae-90c4-12ef1650e576/"
+  },
+  {
+    "id": "92d847a6-da48-41a8-b0d5-be3340ab98d4",
+    "found": "2026-11-14T15:01:57.242",
+    "foodbank": {
+      "name": "Aberdeen North",
+      "slug": "aberdeen-north",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/aberdeen-north/",
+        "html": "https://www.givefood.org.uk/needs/at/aberdeen-north/"
+      }
+    },
+    "needs": "UHT Milk\nCereal\nTinned Fish\nCustard\nTinned Vegetables\nToiletries + Toilet Roll",
+    "excess": "Sanitary Products\nFresh Food",
+    "self": "https://www.givefood.org.uk/api/2/need/92d847a6-da48-41a8-b0d5-be3340ab98d4/"
+  },
+  {
+    "id": "1a5eed0e-45d6-462a-a92e-95de0829129d",
+    "found": "2026-11-13T17:24:21.268",
+    "foodbank": {
+      "name": "Black Country",
+      "slug": "black-country",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/black-country/",
+        "html": "https://www.givefood.org.uk/needs/at/black-country/"
+      }
+    },
+    "needs": "Long Life Milk\nTinned Fruit\nTinned Meat\nBreakfast Cereals\nSmall Jars Of Coffee\nTinned Fish\nTinned Spaghetti\nJars Of Pasta Sauce/cooking Sauce\nIltr Cartons Of Long Life Fruit Juice\nRoll On Deodorant\nBars Of Soap\nToilet Roll\nShower Gel",
+    "excess": null,
+    "self": "https://www.givefood.org.uk/api/2/need/1a5eed0e-45d6-462a-a92e-95de0829129d/"
+  },
+  {
+    "id": "f15119c4-0219-4351-b26d-6dab342613d4",
+    "found": "2026-11-13T15:27:23.810",
+    "foodbank": {
+      "name": "West Northumberland",
+      "slug": "west-northumberland",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/west-northumberland/",
+        "html": "https://www.givefood.org.uk/needs/at/west-northumberland/"
+      }
+    },
+    "needs": "Biscuits\nMince Pies\nChristmas Puddings\nGravy Granules\nStuffing Mix\nCrisps\nCrackers\nNuts\nTinned Desserts\nLong-Life Custard\nSelection Boxes\nFestive Chocolates\nChocolate Coins\nToiletry Gift Sets\nCandles\nSoap\nSocks\nGloves\nAdvent Calendars\nCereal\nUHT Milk (And Non Dairy Alternatives)\nTinned Meat And Fish\nCoffee\nTeabags\nTinned Soup\nBiscuits And Cakes\nTinned And Dried Pasta\nCook-In Sauces\nTinned Fruit And Veg\nMicrowave Rice Pouches\nJams And Spreads\nToothpaste\nDeodorants\nToilet Rolls\nShower Gel\nShampoo\nRazors\nWashing Powder / Tablets\nBleach\nWashing Up Liquid\nHousehold Cleaning Sprays\nBaby Wipes\nPull Ups (Size 5 / 6 / 7)",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/f15119c4-0219-4351-b26d-6dab342613d4/"
+  },
+  {
+    "id": "394f62f6-970a-42a8-acee-9a61b0209786",
+    "found": "2026-11-13T15:22:11.502",
+    "foodbank": {
+      "name": "West Lothian",
+      "slug": "west-lothian",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/west-lothian/",
+        "html": "https://www.givefood.org.uk/needs/at/west-lothian/"
+      }
+    },
+    "needs": "Bags For Life\nCleaning Spray\nCold Tinned Meat\nGluten-Free Food Items\nHand Soap\nInstant Mashed Potato\nLong-Life Milk\nNappies - Size 6\nNappies - Size 7\nTinned Custard\nTinned Fruit\nTinned Tomatoes\nWashing Powder",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/394f62f6-970a-42a8-acee-9a61b0209786/"
+  },
+  {
+    "id": "7aac3f61-4fdb-49d9-bb8f-0edcab26eae1",
+    "found": "2026-11-13T15:19:03.011",
+    "foodbank": {
+      "name": "Walton & Hersham",
+      "slug": "walton-hersham",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/walton-hersham/",
+        "html": "https://www.givefood.org.uk/needs/at/walton-hersham/"
+      }
+    },
+    "needs": "Tinned Meat\nTinned Sweetcorn\nJam / Peanut Butter\nLong-Life Juice / Squash\nMayonnaise\nBiscuits And Chocolate\nWashing Up Liquid And Kitchen Roll\nShaving Gel / Foam\nShampoo And Deodorant\nFeminine Hygiene Products",
+    "excess": "Breakfast Cereal\nPasta\nSoup\nPulses\nNappies Of All Sizes",
+    "self": "https://www.givefood.org.uk/api/2/need/7aac3f61-4fdb-49d9-bb8f-0edcab26eae1/"
+  },
+  {
+    "id": "0b87f7f8-8825-410c-a6db-1b3109037eb4",
+    "found": "2026-11-13T15:17:44.700",
+    "foodbank": {
+      "name": "St Ives (Cambridgeshire)",
+      "slug": "st-ives-cambridgeshire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/st-ives-cambridgeshire/",
+        "html": "https://www.givefood.org.uk/needs/at/st-ives-cambridgeshire/"
+      }
+    },
+    "needs": "Cream Crackers\nFruit Juice\nFruit Squash\nInstant Porridge Pots\nJam and Spreads\nPasta Sauce\nReady Meals\nRice Sauce\nSmall Instant Coffee (100g)\nSugar (500g)\nTinned Meat",
+    "excess": "Cup-a-Soup\nDried Pasta\nSweet Corn\nTinned Fruit",
+    "self": "https://www.givefood.org.uk/api/2/need/0b87f7f8-8825-410c-a6db-1b3109037eb4/"
+  },
+  {
+    "id": "237e6c98-a0ec-4be6-b18e-9c04f5f7f419",
+    "found": "2026-11-13T15:11:51.589",
+    "foodbank": {
+      "name": "King's Lynn",
+      "slug": "king-s-lynn",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/king-s-lynn/",
+        "html": "https://www.givefood.org.uk/needs/at/king-s-lynn/"
+      }
+    },
+    "needs": "Bags For Life\nBiscuits\nChildren's Toothpaste\nCooking Sauce In Jars\nLong-Life Milk\nPasta\nSanitary Towels\nShampoo\nShower Gel\nSquash (Small)\nTinned Fish\nTinned Fruit\nTinned Rice Pudding\nToothpaste",
+    "excess": "Incontinence Products\nNappies - Size 0\nNappies - Size 1\nNappies - Size 2\nTampons",
+    "self": "https://www.givefood.org.uk/api/2/need/237e6c98-a0ec-4be6-b18e-9c04f5f7f419/"
+  },
+  {
+    "id": "faa9e15e-5b1c-4094-8aeb-3cfe14e0914b",
+    "found": "2026-11-13T15:10:56.877",
+    "foodbank": {
+      "name": "Gloucester",
+      "slug": "gloucester",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/gloucester/",
+        "html": "https://www.givefood.org.uk/needs/at/gloucester/"
+      }
+    },
+    "needs": "Biscuits\nCoffee\nDeodorant\nInstant Mashed Potato\nLong-Life Juice\nLong-Life Milk\nNappies - Size 6\nNappies - Size 7\nNappies - Size 8\nPasta Sauce\nRazors For Shaving\nShampoo\nShaving Foam/Gel\nSquash\nTinned Custard\nTinned Fish\nTinned Fruit\nTinned Potatoes\nTinned Rice Pudding\nTinned Spaghetti\nTinned Vegetables",
+    "excess": "Adult Toothpaste\nBaked Beans\nBottled Water (Still)\nCat Food\nCereal\nCup-A-Soup\nDog Food\nHand Soap\nNappies - Size 0\nNappies - Size 1\nNappies - Size 2\nNappies - Size 3\nNappies - Size 4\nNappies - Size 5\nPasta\nPorridge Oats\nRice\nShower Gel\nTea Bags\nTinned Chickpeas\nTinned Macaroni Cheese\nTinned Meat\nTinned Meatballs\nTinned Pies\nTinned Ravioli\nTinned Soup\nTinned Tomatoes\nWashing Up Liquid",
+    "self": "https://www.givefood.org.uk/api/2/need/faa9e15e-5b1c-4094-8aeb-3cfe14e0914b/"
+  },
+  {
+    "id": "85f2b921-4ee9-461f-937b-b795e2525986",
+    "found": "2026-11-12T15:22:58.845",
+    "foodbank": {
+      "name": "Uttlesford",
+      "slug": "uttlesford",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/uttlesford/",
+        "html": "https://www.givefood.org.uk/needs/at/uttlesford/"
+      }
+    },
+    "needs": "Cleaning Spray\nDiluting Juice\nGravy Granules\nInstant Mashed Potato\nLong-Life Juice\nLong-Life Milk\nRice\nShampoo\nSponge Puddings\nTinned Potatoes\nTinned Ravioli\nToilet Roll\nTomato Sauce\nWashing Powder\nWashing Up Liquid",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/85f2b921-4ee9-461f-937b-b795e2525986/"
+  },
+  {
+    "id": "8aee6e04-59f2-4f79-a329-6dd763d44a00",
+    "found": "2026-11-12T15:20:35.529",
+    "foodbank": {
+      "name": "Uckfield",
+      "slug": "uckfield",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/uckfield/",
+        "html": "https://www.givefood.org.uk/needs/at/uckfield/"
+      }
+    },
+    "needs": "Advent Calendars\nAngel Delight\nBox Of Family Biscuits\nChildren's Toothpaste\nChocolate\nCleaning Spray\nGluten-Free Food Items\nLong-Life Juice\nLong-Life Milk\nMen's Deodorant\nSnacks (e.g. Crisps, Cereal Bars, Etc)\nSweets\nTinned Ham\nTinned Macaroni Cheese\nTinned Meat\nTinned Pies\nTinned Rice Pudding\nTinned Tuna\nVegan Food Items\nVegetarian Food Items",
+    "excess": "Baby Food\nBaby Wipes\nBaked Beans\nIncontinence Products\nNappies\nSanitary Towels\nTampons\nTinned Tomatoes",
+    "self": "https://www.givefood.org.uk/api/2/need/8aee6e04-59f2-4f79-a329-6dd763d44a00/"
+  },
+  {
+    "id": "0ec2d91a-7431-479f-bfaf-6e43edfe98fa",
+    "found": "2026-11-12T15:18:19.486",
+    "foodbank": {
+      "name": "Skipton",
+      "slug": "skipton",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/skipton/",
+        "html": "https://www.givefood.org.uk/needs/at/skipton/"
+      }
+    },
+    "needs": "UHT Milk\nTinned Custard/Rice Pudding\nTinned Meat Eg: Ham\nWashing Up Liquid/Washing Detergent\nClean Strong Shopping Bags",
+    "excess": "Tea Bags\nPasta\nSoap",
+    "self": "https://www.givefood.org.uk/api/2/need/0ec2d91a-7431-479f-bfaf-6e43edfe98fa/"
+  },
+  {
+    "id": "6271bd4b-ace5-4bd8-bdb5-835400c3d9ca",
+    "found": "2026-11-12T15:17:43.770",
+    "foodbank": {
+      "name": "Shrewsbury",
+      "slug": "shrewsbury",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/shrewsbury/",
+        "html": "https://www.givefood.org.uk/needs/at/shrewsbury/"
+      }
+    },
+    "needs": "Tinned Main Meals\nMicrowave Rice\nPasta Sauce\nShampoo\nConditioner",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/6271bd4b-ace5-4bd8-bdb5-835400c3d9ca/"
+  },
+  {
+    "id": "5bd562f0-cb6e-4613-a7ee-dd8d3a9bfa4f",
+    "found": "2026-11-12T15:17:32.933",
+    "foodbank": {
+      "name": "Rugby",
+      "slug": "rugby",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/rugby/",
+        "html": "https://www.givefood.org.uk/needs/at/rugby/"
+      }
+    },
+    "needs": "Mashed Potato\nTinned Veg\nFruit Juice\nShampoo\nJam\nGood Strong Carrier Bags",
+    "excess": "Baked Beans\nPasta\nSoup",
+    "self": "https://www.givefood.org.uk/api/2/need/5bd562f0-cb6e-4613-a7ee-dd8d3a9bfa4f/"
+  },
+  {
+    "id": "9f44716b-1dc2-4c2b-b9cb-8b4041a7278c",
+    "found": "2026-11-12T15:15:56.583",
+    "foodbank": {
+      "name": "North Bristol & South Gloucestershire",
+      "slug": "north-bristol-south-gloucestershire",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/north-bristol-south-gloucestershire/",
+        "html": "https://www.givefood.org.uk/needs/at/north-bristol-south-gloucestershire/"
+      }
+    },
+    "needs": "Toilet Roll\nLaundry Detergent (Small)\nDeodorant\nSanitary Products\nUHT Milk\nTinned Desserts\nFruit Juice Cartons\nWashing Up Liquid",
+    "excess": "Anything Containing Alcohol\nChilled Or Frozen Food\nFizzy Drinks\nInfant Formula Milk Or Powder\nFood That’s Out Of Date, Opened, Or Unpackaged",
+    "self": "https://www.givefood.org.uk/api/2/need/9f44716b-1dc2-4c2b-b9cb-8b4041a7278c/"
+  },
+  {
+    "id": "3414ff5c-5f20-4ce4-acc7-61b48b1fe4c6",
+    "found": "2026-11-12T15:13:35.098",
+    "foodbank": {
+      "name": "Leicester South",
+      "slug": "leicester-south",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/leicester-south/",
+        "html": "https://www.givefood.org.uk/needs/at/leicester-south/"
+      }
+    },
+    "needs": "Tinned Soup\nTinned Tomatoes 400g\nTinned Potatoes\nTinned Sweetcorn\nTinned Carrots\n1ltr UHT Milk\n1ltr UHT Juice\nTinned Fruit 400g\nCurry Sauce\nCustard\nRice Pudding\nPot Noodles\nCuppa Soup\nSponge Puddings\nTinned Pulses\nDeodorant\nToothpaste\nSmall Selection Boxes 400g\nBoxes of Chocolates\nMince Pies\nChristmas Crackers\nAdvent Calendars",
+    "excess": "Cooking Oil\nPasta\nRice\nFlour\nConditioner\nSugar",
+    "self": "https://www.givefood.org.uk/api/2/need/3414ff5c-5f20-4ce4-acc7-61b48b1fe4c6/"
+  },
+  {
+    "id": "3b449f05-5867-4405-8aa0-de1349f0c1d4",
+    "found": "2026-11-12T15:12:27.081",
+    "foodbank": {
+      "name": "Lambeth & Croydon",
+      "slug": "lambeth-croydon",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/lambeth-croydon/",
+        "html": "https://www.givefood.org.uk/needs/at/lambeth-croydon/"
+      }
+    },
+    "needs": "Small And Medium-Size Freezer Bags\nBags For Life\nChristmas Chocolates/Biscuits\nCooking Oil\nInstant Coffee\nTinned Custard\nTinned Fish\nTinned Soup\nTinned Tomatoes\nTinned Tuna\nToilet Roll\nWashing Up Liquid",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/3b449f05-5867-4405-8aa0-de1349f0c1d4/"
+  },
+  {
+    "id": "dce258e0-6bd5-438c-a281-9ac728186f0b",
+    "found": "2026-11-12T15:11:31.684",
+    "foodbank": {
+      "name": "Hailsham",
+      "slug": "hailsham",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/hailsham/",
+        "html": "https://www.givefood.org.uk/needs/at/hailsham/"
+      }
+    },
+    "needs": "Long-Life Juice\nTinned Custard/Rice Pudding\nToiletries\nToilet Rolls\nShampoo\nJam/Marmalade\nSize 5 and 6 Nappies\nTinned Tomatoes\nLong-Life Milk\nTinned Meat\nSweets",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/dce258e0-6bd5-438c-a281-9ac728186f0b/"
+  },
+  {
+    "id": "bbe0ef43-617e-411a-9223-6b3deccc50cf",
+    "found": "2026-11-12T15:10:18.533",
+    "foodbank": {
+      "name": "Epsom and Ewell",
+      "slug": "epsom-and-ewell",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/epsom-and-ewell/",
+        "html": "https://www.givefood.org.uk/needs/at/epsom-and-ewell/"
+      }
+    },
+    "needs": "Tinned Meat\nKetchup/Brown Sauce/Mayonnaise\nJam/Honey/Marmalade/Peanut Butter/Chocolate Spread\nPorridge\nPasta/Beans With Meat\nNoodles\nCooking Sauce\nSugar\nCrisps\nLonglife Juice\nSquash\nInstant Coffee\nCereal Bars\nChocolate Biscuit Bars\nPacket Soup\nSponge Pudding\nHot Chocolate\nMale/Female Deodorant\nWashing Up Liquid\nChildren's Toothpaste\nShaving Foam\nWashing Powder\nAdult Toothpaste\nToilet Rolls",
+    "excess": "Pasta\nTinned Soup\nDog Food\nCat Food",
+    "self": "https://www.givefood.org.uk/api/2/need/bbe0ef43-617e-411a-9223-6b3deccc50cf/"
+  },
+  {
+    "id": "8e4ce038-c64c-4b45-8936-cd3b856ba534",
+    "found": "2026-11-12T15:09:44.759",
+    "foodbank": {
+      "name": "Crowthorne",
+      "slug": "crowthorne",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/crowthorne/",
+        "html": "https://www.givefood.org.uk/needs/at/crowthorne/"
+      }
+    },
+    "needs": "Hot Tinned Meat\nInstant Coffee\nPasta Sauce\nSquash (Small)\nTinned Custard\nTinned Hot Dogs\nTinned Meatballs\nTinned Potatoes\nTinned Spaghetti\nTinned Tomatoes\nToiletries",
+    "excess": "Baked Beans\nBiscuits\nCat Food\nDog Food\nPasta\nRice\nTinned Tuna\nToilet Roll",
+    "self": "https://www.givefood.org.uk/api/2/need/8e4ce038-c64c-4b45-8936-cd3b856ba534/"
+  },
+  {
+    "id": "4f5351b6-2a62-4226-95d6-01be04fd47fc",
+    "found": "2026-11-12T15:09:07.344",
+    "foodbank": {
+      "name": "Canterbury",
+      "slug": "canterbury",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/canterbury/",
+        "html": "https://www.givefood.org.uk/needs/at/canterbury/"
+      }
+    },
+    "needs": "Tinned Hot Dogs\nToothbrushes\nWeetabix\nWashing Up Liquid\nTinned Meatballs",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/4f5351b6-2a62-4226-95d6-01be04fd47fc/"
+  },
+  {
+    "id": "4c4900f7-cba0-4857-89d8-20c48d93d58d",
+    "found": "2026-11-12T15:07:31.799",
+    "foodbank": {
+      "name": "Cheadle and District",
+      "slug": "cheadle-and-district",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/cheadle-and-district/",
+        "html": "https://www.givefood.org.uk/needs/at/cheadle-and-district/"
+      }
+    },
+    "needs": "Coffee\nDiluting Juice\nLong-Life Juice\nSugar\nTinned Custard\nTinned Fruit\nTinned Rice Pudding",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/4c4900f7-cba0-4857-89d8-20c48d93d58d/"
+  },
+  {
+    "id": "381ddd1e-5d83-4607-9ff2-32b04b5c71ba",
+    "found": "2026-11-12T15:07:29.834",
+    "foodbank": {
+      "name": "Birchgrove Community",
+      "slug": "birchgrove-community",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/birchgrove-community/",
+        "html": "https://www.givefood.org.uk/needs/at/birchgrove-community/"
+      }
+    },
+    "needs": "Facebook",
+    "excess": null,
+    "self": "https://www.givefood.org.uk/api/2/need/381ddd1e-5d83-4607-9ff2-32b04b5c71ba/"
+  },
+  {
+    "id": "95045aae-912a-459c-9729-d8d3e0deb011",
+    "found": "2026-11-11T15:21:21.250",
+    "foodbank": {
+      "name": "Woking",
+      "slug": "woking",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/woking/",
+        "html": "https://www.givefood.org.uk/needs/at/woking/"
+      }
+    },
+    "needs": "Christmas Chocolates/Biscuits\nCleaning Spray\nConditioner\nCooking Oil\nHot Chocolate\nHot Tinned Meat\nHousehold Cleaner\nKitchen Roll\nMayonnaise\nMen's Deodorant\nNappies - Size 4\nRazors For Shaving\nShampoo\nShaving Gel & Foam\nSquash\nTinned Pies\nTinned Potatoes\nTinned Tomatoes\nToilet Cleaner\nToilet Roll\nTomato Sauce\nToothbrushes\nToothpaste\nWashing Powder\nWashing Up Liquid",
+    "excess": "Baked Beans\nCereal\nPasta\nPorridge Oats\nTea Bags\nTinned Pulses\nTinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/95045aae-912a-459c-9729-d8d3e0deb011/"
+  },
+  {
+    "id": "f8abbd23-ffb6-4df4-99cd-7b16a4da2317",
+    "found": "2026-11-11T15:20:38.308",
+    "foodbank": {
+      "name": "West Berks",
+      "slug": "west-berks",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/west-berks/",
+        "html": "https://www.givefood.org.uk/needs/at/west-berks/"
+      }
+    },
+    "needs": "Candle/Gift\nChildren`s Advent Calendar\nChristmas Crackers\nCranberry Sauce\nLuxury Biscuits\nPringles/Crisps\nSelection Box\nStuffing/Gravy\nTub of Chocolates\nYule Log/Xmas Cake",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/f8abbd23-ffb6-4df4-99cd-7b16a4da2317/"
+  },
+  {
+    "id": "de8b6152-6561-46d0-839b-569311005fd7",
+    "found": "2026-11-11T15:17:49.057",
+    "foodbank": {
+      "name": "Rochdale",
+      "slug": "rochdale",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/rochdale/",
+        "html": "https://www.givefood.org.uk/needs/at/rochdale/"
+      }
+    },
+    "needs": "Biscuits (Packets)\nBreakfast Cereals\nCooking Sauce In Jars\nCooking Sauce In Packets\nCup A Soup\nHoney (Jar)\nInstant Coffee (Jar)\nInstant Mash\nJam\nLong Life Fruit Juice\nLong Life Milk\nMultipack Crisps/ Snacks\nPasta Sauces\nRice\nSugar (500g)\nTea Bags\nTinned Custard (Or Packet)\nTinned Fish\nTinned Fruit\nTinned Meat\nTinned Potatoes\nTinned Rice Pudding\nTinned Soups\nTinned Tomatoes\nTinned Vegetables\nPersonal Toiletries\nTomato Ketchup (Small)",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/de8b6152-6561-46d0-839b-569311005fd7/"
+  },
+  {
+    "id": "7b7f3570-394b-43a2-8737-bd0eff483026",
+    "found": "2026-11-11T15:15:29.223",
+    "foodbank": {
+      "name": "Newquay",
+      "slug": "newquay",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/newquay/",
+        "html": "https://www.givefood.org.uk/needs/at/newquay/"
+      }
+    },
+    "needs": "Deodorant\nToilet Paper\nShower Gel\nShaving Gel\nShampoo\nSoap\nToothbrushes\nTooth Paste\nHand Wipes\nLaundry Liquid Detergent\nLaundry Powder\nWashing Up Liquid\nSanitary Towels\nTampons\nPet Food\nUHT Milk\nCoffee\nBaked Beans\nPulses\nRice Pudding\nCustard\nTinned Fruit\nUnisex Toiletries",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/7b7f3570-394b-43a2-8737-bd0eff483026/"
+  },
+  {
+    "id": "05a3cc0f-6612-4d93-87cb-7d6d4853e82e",
+    "found": "2026-11-11T15:14:26.238",
+    "foodbank": {
+      "name": "Leeds North & West",
+      "slug": "leeds-north-west",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/leeds-north-west/",
+        "html": "https://www.givefood.org.uk/needs/at/leeds-north-west/"
+      }
+    },
+    "needs": "Tinned Fish\nTinned Meat\nVegetarian/ Vegan Meals\nRice\nSoup",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/05a3cc0f-6612-4d93-87cb-7d6d4853e82e/"
+  },
+  {
+    "id": "5e99b474-7e75-4876-af66-2b92c17349ab",
+    "found": "2026-11-11T15:13:24.949",
+    "foodbank": {
+      "name": "Farnborough",
+      "slug": "farnborough",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/farnborough/",
+        "html": "https://www.givefood.org.uk/needs/at/farnborough/"
+      }
+    },
+    "needs": "1 Litre UHT Skimmed And Semi-Skimmed Milk\nLong Life Fruit Juice Small Cartons\nToilet Roll\nSmall Sponge Puddings (Non-Refrigerated) Eg. Auntys And Mr Kipling\nChristmas Puddings\nTinned Ham\nTinned Salmon\nChristmas Biscuits And Sweets\nChristmas Cakes\nKelloggs Variety Packs\nSmall Pasta Sauce 440 G Or Less\nTinned Fruit\nRice Pudding",
+    "excess": "Bottled Water\nNappies\nBaby Formula Milk\nSkimmed Milk\nChocolate Breakfast Cereals",
+    "self": "https://www.givefood.org.uk/api/2/need/5e99b474-7e75-4876-af66-2b92c17349ab/"
+  },
+  {
+    "id": "91469126-9d24-46c2-b6ef-1db10c0cbceb",
+    "found": "2026-11-11T15:12:12.766",
+    "foodbank": {
+      "name": "Glasgow SE",
+      "slug": "glasgow-se",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/glasgow-se/",
+        "html": "https://www.givefood.org.uk/needs/at/glasgow-se/"
+      }
+    },
+    "needs": "Box Of Family Biscuits\nBox Of Sweets\nCereal\nDiluting Juice\nInstant Coffee\nLong-Life Milk\nRed Lentils\nShampoo\nTea Bags\nTinned Chickpeas\nTinned Fish\nTinned Meat\nTinned Tomatoes",
+    "excess": "",
+    "self": "https://www.givefood.org.uk/api/2/need/91469126-9d24-46c2-b6ef-1db10c0cbceb/"
+  },
+  {
+    "id": "2e84f41b-aaef-47df-8bdc-f15b7c259715",
+    "found": "2026-11-11T15:11:57.875",
+    "foodbank": {
+      "name": "Hart",
+      "slug": "hart",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/hart/",
+        "html": "https://www.givefood.org.uk/needs/at/hart/"
+      }
+    },
+    "needs": "Instant Mashed Potato\nBiscuits\nLong-Life Milk\nWomen's Deodorant\nWashing-Up Liquid\nMen's Shaving Foam & Razors",
+    "excess": "Baby Milk Or Baby Food\nPasta\nWater\nSugar\nFlour\nBaked Beans\nCereals",
+    "self": "https://www.givefood.org.uk/api/2/need/2e84f41b-aaef-47df-8bdc-f15b7c259715/"
+  },
+  {
+    "id": "12b32a45-29b6-47f1-bdad-987e1741801b",
+    "found": "2026-11-11T15:08:56.673",
+    "foodbank": {
+      "name": "Bradford North",
+      "slug": "bradford-north",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/bradford-north/",
+        "html": "https://www.givefood.org.uk/needs/at/bradford-north/"
+      }
+    },
+    "needs": "Christmas Cake\nChristmas Chocolates/Biscuits\nGravy Granules\nSponge Puddings\nTinned Chicken\nTinned Custard\nTinned Fruit\nTinned Ham\nTinned Vegetables",
+    "excess": "Bottled Water (Still)\nNon-Alcoholic Sparkling Drinks\nTea Bags\nTinned Chickpeas\nTinned Meat\nTinned Pulses",
+    "self": "https://www.givefood.org.uk/api/2/need/12b32a45-29b6-47f1-bdad-987e1741801b/"
+  },
+  {
+    "id": "1620c099-b1d8-4d9a-ade9-b086be1bfffd",
+    "found": "2026-11-11T15:08:20.365",
+    "foodbank": {
+      "name": "Bromley Borough",
+      "slug": "bromley-borough",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/bromley-borough/",
+        "html": "https://www.givefood.org.uk/needs/at/bromley-borough/"
+      }
+    },
+    "needs": "Angel Delight\nBars Of Soap\nCleaning Spray\nCooking Sauce In Jars\nHand Soap\nRazors For Shaving\nSponge Puddings\nSugar\nTinned Custard\nTinned Dessert\nWomen's Deodorant",
+    "excess": "Pasta\nRice",
+    "self": "https://www.givefood.org.uk/api/2/need/1620c099-b1d8-4d9a-ade9-b086be1bfffd/"
+  },
+  {
+    "id": "89b5689b-a57f-440a-bf26-d4d72e3ae19d",
+    "found": "2026-11-11T15:07:12.957",
+    "foodbank": {
+      "name": "Belfast South",
+      "slug": "belfast-south",
+      "urls": {
+        "self": "https://www.givefood.org.uk/api/2/foodbank/belfast-south/",
+        "html": "https://www.givefood.org.uk/needs/at/belfast-south/"
+      }
+    },
+    "needs": "Coffee\nCold Tinned Meat\nJam\nLong-Life Juice\nLong-Life Milk\nShampoo\nShower Gel\nTinned Fruit\nTinned Vegetables\nWashing Powder",
+    "excess": "Baked Beans\nPasta\nTinned Fish\nTinned Soup",
+    "self": "https://www.givefood.org.uk/api/2/need/89b5689b-a57f-440a-bf26-d4d72e3ae19d/"
+  }
+]

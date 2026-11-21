@@ -1,0 +1,6 @@
+model,train_obs,test_obs,num_features,mae,rmse,r2,wape_pct,training_time_sec,random_seed
+Seasonal_Naive_Baseline,3858,1284,1,0.264,0.3894,0.7507,35.5,0.0001,42
+Ridge_Regression,3858,1284,36,0.2603,0.3348,0.8157,34.99,0.013,42
+Random_Forest,3858,1284,36,0.2723,0.3409,0.8089,36.61,1.04,42
+Gradient_Boosting,3858,1284,36,0.3657,0.4835,0.6157,49.16,6.072,42
+XGBoost,3858,1284,36,0.3496,0.4588,0.6538,47.0,0.769,42

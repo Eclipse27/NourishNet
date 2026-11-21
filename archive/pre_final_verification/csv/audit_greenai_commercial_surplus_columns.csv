@@ -1,0 +1,19 @@
+column_name,dtype,non_null_count,null_count,null_percentage,unique_values,sample_val
+date,datetime64[us],5142,0,0.0,847,2021-08-02 00:00:00
+store,str,5142,0,0.0,9,store_5
+is_state_holiday,str,5142,0,0.0,4,normal_day
+is_school_holiday,str,5142,0,0.0,2,school_holiday
+is_special_day,str,5142,0,0.0,3,normal_day
+temperature_max,float64,5142,0,0.0,326,21.8
+temperature_min,float64,5142,0,0.0,282,16.3
+temperature_mean,float64,5142,0,0.0,1003,19.59090909090909
+sunshine_sum,int64,5142,0,0.0,431,203
+precipitation_sum,float64,5142,0,0.0,94,0.0
+sales,float64,5142,0,0.0,1602,1.4327476970685655
+unsold,float64,3226,1916,37.26,483,-0.9741337431121042
+ordered,float64,3226,1916,37.26,1330,0.7319546738043231
+day_of_week,str,5142,0,0.0,7,Monday
+day_of_week_num,int32,5142,0,0.0,7,0
+month,int32,5142,0,0.0,12,8
+year,int32,5142,0,0.0,3,2021
+is_weekend,int64,5142,0,0.0,2,0

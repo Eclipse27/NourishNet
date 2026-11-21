@@ -1,0 +1,13 @@
+subsystem,scenario,target,best_algorithm,train_samples,test_samples,features_count,reproduced_mae,reproduced_rmse,reproduced_r2,reproduced_wape_pct,leakage_status,verdict
+Exp 1: Food Surplus,Pre-Production (No Ordered),unsold,Random_Forest,2013,1213,36,0.5947,0.7426,-0.0286,94.85,None (ordered and sales strictly excluded),Verified (Empirical negative R2 retained)
+Exp 1: Food Surplus,Operational (With Ordered),unsold,Gradient_Boosting,2013,1213,37,0.5366,0.6959,0.0966,85.58,None (ordered is valid morning operational input),"Verified with limitations (Weak R2=0.0966, WAPE=85.58%)"
+Exp 2: Retail Pastry Demand,Rolling 1-Day Autoregressive,sales,Random_Forest,3858,1284,33,0.2625,0.3247,0.8267,35.29,None (all unsold_lag_* features stripped),Verified (Beats Seasonal Naive baseline R2=0.7507)
+Exp 2: Retail Pastry Demand,Rolling 1-Day Linear Baseline,sales,Ridge_Regression,3858,1284,33,0.2601,0.3343,0.8163,34.96,None (clean sales lags and calendar only),Verified (Regularized linear model R2=0.8163)
+Exp 3: NGO Spatial Profiling,Metric CRS K-Means (K=4),Spatial Cluster ID,K-Means on EPSG:27700,1025,1025,2,,9394170.77,0.5012,,N/A (Unsupervised spatial clustering),"Verified (Metric Sil=0.5012, Stability ARI=1.0000)"
+Exp 4: Static Shelf Life,Pantry Preservation Mode,pantry_days,Descriptive Median/IQR,196,196,1,365.0,448.92,479.1,29.65,N/A (Descriptive catalog bounds),"Verified (Median=365.0d, IQR=610.0d)"
+Exp 4: Static Shelf Life,Refrigerated Preservation Mode,refrigerate_days,Descriptive Median/IQR,235,235,1,7.0,112.29,53.96,35.55,N/A (Descriptive catalog bounds),"Verified (Median=7.0d, IQR=16.0d, Mean=53.96d)"
+Exp 4: Static Shelf Life,Frozen Preservation Mode,freeze_days,Descriptive Median/IQR,196,196,1,270.0,170.22,266.71,29.65,N/A (Descriptive catalog bounds),"Verified (Median=270.0d, IQR=240.0d)"
+Exp 5: Dynamic Perishability,Primary In-Distribution (+-1.5C noise),remaining_shelf_life_hours,Random_Forest,2000,500,9,0.1573,0.2463,0.999,,None (initial_rsl_hours strictly excluded),"Verified (MAE=0.1573h ~9.4m, R2=0.9990)"
+Exp 5: Dynamic Perishability,Leave-One-Category-Out (Produce),remaining_shelf_life_hours,Random_Forest (LOCO),1971,529,5,1.4597,2.1576,0.0579,,Zero (Unseen category transfer),Verified (Domain transfer limitation quantified)
+Exp 5: Dynamic Perishability,Leave-One-Category-Out (Bakery),remaining_shelf_life_hours,Random_Forest (LOCO),1987,513,5,18.7645,18.8086,-500.1957,,Zero (Unseen category transfer),Verified (Proves category taxonomy is mandatory)
+Exp 5: Dynamic Perishability,Thermal Extrapolation (> 30C Heatwave),remaining_shelf_life_hours,Random_Forest,1491,1009,9,0.5722,0.9425,0.9877,,Zero (Unseen high-temperature regime),Verified (Error rises 3.6x under extreme heat)

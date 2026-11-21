@@ -1,0 +1,5 @@
+algorithm,total_supply_kg,total_allocated_kg,sum_of_records_kg,record_discrepancy_kg,unallocated_kg,supply_conserved,capacity_violations,ineligible_allocations,demand_fulfillment_pct,jains_fairness_index,gini_coefficient,starvation_rate_pct,hhi_concentration
+FCFS,350.0,350.0,350.0,0.0,0.0,True,0,0,35.0,0.4379,0.5815,50.0,0.3208
+HPF,350.0,350.0,350.0,0.0,0.0,True,0,0,35.0,0.2499,0.753,75.0,0.5102
+Pure_Proportional,350.0,350.01,350.01,0.0,0.0,True,0,0,35.0,0.9916,0.0305,0.0,0.146
+PAPS_2.0,350.0,350.0,350.0,0.0,0.0,True,0,0,35.0,0.8215,0.26,0.0,0.1345

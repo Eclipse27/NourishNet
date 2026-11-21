@@ -1,0 +1,8 @@
+case_id,description,inputs,jains_fairness_index,gini_coefficient,hhi_concentration,expected_behavior
+Case_1_Equal_Fulfillment,All 4 NGOs receive exactly 50% fulfillment,"[0.5, 0.5, 0.5, 0.5]",1.0,0.0,0.25,"J=1.0, G=0.0, HHI=0.25 (Perfect equity)"
+Case_2_Total_Monopoly,"1 NGO gets 100%, 3 get 0%","[1.0, 0.0, 0.0, 0.0]",0.25,0.75,1.0,"J=0.25 (1/n), G=0.75, HHI=1.0 (Maximal inequality)"
+Case_3_Zero_Allocation_Blackout,All NGOs receive 0 kg (supply = 0),"[0.0, 0.0, 0.0, 0.0]",1.0,0.0,0.0,"J=1.0 (equally unfulfilled), G=0.0, HHI=0.0 (Handled safely)"
+Case_4a_Unequal_Demand_Fulfillment_Ratios,"Heterogeneous demands [200, 100, 50, 50] all fulfilled at 50%","[0.5, 0.5, 0.5, 0.5]",1.0,0.0,0.25,J=1.0 (Proportionally perfectly fair)
+Case_4b_Unequal_Demand_Raw_Kg_Flawed,"Same allocation evaluated on absolute kg [100, 50, 25, 25]","[100.0, 50.0, 25.0, 25.0]",0.7272727272727273,0.3125,0.34375,J=0.727 (Artificially penalizes larger scale charities)
+Case_5_Storage_Capacity_Clamping,"1 NGO clamped at 20% by storage, 3 receive 80%","[0.2, 0.8, 0.8, 0.8]",0.8622448979591836,0.17307692307692313,0.2899408284023669,"J=0.8622, G=0.1731 (Reflects physical storage constraint)"
+Case_6_Ineligible_Exclusion_Impact,2 NGOs eligible and 50% fulfilled; 2 ineligible receiving 0,"[0.5, 0.5, 0.0, 0.0]",0.5,0.5,0.5,J=0.50 across total network; J=1.0 across eligible pool

@@ -1,0 +1,2501 @@
+observation_id,food_category,ambient_temp_c,storage_type,effective_temp_c,elapsed_hours,initial_rsl_hours,remaining_shelf_life_hours,spoilage_risk_index,is_spoiled
+PERISH_0000,Fresh Produce/Cut Salad,37.01,Ambient,37.01,5.99,10.0,2.15,0.7851,0
+PERISH_0001,Dairy/Paneer,21.12,Insulated Container,15.72,0.94,8.0,7.63,0.0459,0
+PERISH_0002,Bakery/Pastry,18.41,Insulated Container,14.56,7.77,24.0,22.7,0.0541,0
+PERISH_0003,Fresh Produce/Cut Salad,21.67,Ambient,21.67,2.78,10.0,8.67,0.1329,0
+PERISH_0004,Fresh Produce/Cut Salad,18.46,Ambient,18.46,4.44,10.0,8.31,0.1693,0
+PERISH_0005,Fresh Produce/Cut Salad,37.48,Ambient,37.48,2.25,10.0,6.97,0.3029,0
+PERISH_0006,Bakery/Pastry,25.65,Ambient,25.65,7.87,24.0,21.55,0.1019,0
+PERISH_0007,Cooked Meat/Biryani,30.15,Ambient,30.15,1.78,5.0,1.55,0.6897,0
+PERISH_0008,Fresh Produce/Cut Salad,36.84,Ambient,36.84,4.72,10.0,3.87,0.6127,0
+PERISH_0009,Dairy/Paneer,19.95,Ambient,19.95,5.63,8.0,4.93,0.3844,0
+PERISH_0010,Fresh Produce/Cut Salad,27.9,Refrigerated Carrier,5.04,0.76,10.0,9.89,0.0107,0
+PERISH_0011,Fresh Produce/Cut Salad,24.23,Ambient,24.23,4.4,10.0,7.49,0.2507,0
+PERISH_0012,Cooked Meat/Biryani,37.39,Refrigerated Carrier,7.58,6.31,5.0,3.69,0.2627,0
+PERISH_0013,Fresh Produce/Cut Salad,18.9,Ambient,18.9,2.94,10.0,8.84,0.1158,0
+PERISH_0014,Dairy/Paneer,28.79,Refrigerated Carrier,6.43,4.9,8.0,7.1,0.1122,0
+PERISH_0015,Cooked Meat/Biryani,20.82,Ambient,20.82,6.52,5.0,0.0,1.0,1
+PERISH_0016,Cooked Rice/Curry,33.44,Ambient,33.44,1.99,6.0,1.9,0.6831,0
+PERISH_0017,Bakery/Pastry,21.98,Insulated Container,16.55,5.84,24.0,22.91,0.0456,0
+PERISH_0018,Dairy/Paneer,25.17,Insulated Container,19.68,1.37,8.0,7.27,0.0915,0
+PERISH_0019,Dairy/Paneer,19.91,Insulated Container,14.24,3.28,8.0,6.86,0.143,0
+PERISH_0020,Fresh Produce/Cut Salad,30.75,Ambient,30.75,7.15,10.0,3.71,0.6288,0
+PERISH_0021,Cooked Meat/Biryani,37.43,Insulated Container,33.49,6.87,5.0,0.0,1.0,1
+PERISH_0022,Bakery/Pastry,28.45,Ambient,28.45,3.71,24.0,22.66,0.0557,0
+PERISH_0023,Cooked Meat/Biryani,22.03,Ambient,22.03,7.22,5.0,0.0,1.0,1
+PERISH_0024,Cooked Meat/Biryani,28.17,Ambient,28.17,7.31,5.0,0.0,1.0,1
+PERISH_0025,Cooked Meat/Biryani,28.8,Refrigerated Carrier,6.4,2.02,5.0,4.63,0.0741,0
+PERISH_0026,Bakery/Pastry,21.22,Insulated Container,15.69,7.47,24.0,22.67,0.0555,0
+PERISH_0027,Fresh Produce/Cut Salad,34.07,Insulated Container,28.92,1.9,10.0,8.52,0.148,0
+PERISH_0028,Dairy/Paneer,20.44,Refrigerated Carrier,5.09,3.17,8.0,7.48,0.0648,0
+PERISH_0029,Bakery/Pastry,26.54,Insulated Container,23.51,6.64,24.0,22.16,0.0765,0
+PERISH_0030,Bakery/Pastry,26.35,Ambient,26.35,2.17,24.0,23.3,0.0291,0
+PERISH_0031,Fresh Produce/Cut Salad,22.88,Ambient,22.88,1.76,10.0,9.08,0.0915,0
+PERISH_0032,Cooked Rice/Curry,26.08,Ambient,26.08,0.99,6.0,4.92,0.1807,0
+PERISH_0033,Fresh Produce/Cut Salad,23.04,Ambient,23.04,4.23,10.0,7.78,0.222,0
+PERISH_0034,Cooked Rice/Curry,37.95,Refrigerated Carrier,5.64,2.5,6.0,5.6,0.0675,0
+PERISH_0035,Cooked Meat/Biryani,24.9,Insulated Container,19.78,5.26,5.0,1.19,0.7627,0
+PERISH_0036,Dairy/Paneer,37.71,Insulated Container,31.67,2.32,8.0,4.99,0.3762,0
+PERISH_0037,Bakery/Pastry,22.84,Ambient,22.84,6.52,24.0,22.26,0.0725,0
+PERISH_0038,Dairy/Paneer,30.67,Ambient,30.67,4.52,8.0,2.53,0.6836,0
+PERISH_0039,Cooked Rice/Curry,21.01,Insulated Container,14.58,4.31,6.0,4.33,0.278,0
+PERISH_0040,Fresh Produce/Cut Salad,31.55,Ambient,31.55,0.62,10.0,9.42,0.0578,0
+PERISH_0041,Bakery/Pastry,24.97,Refrigerated Carrier,5.59,1.22,24.0,23.88,0.005,0
+PERISH_0042,Dairy/Paneer,34.75,Insulated Container,30.92,5.57,8.0,1.14,0.8575,0
+PERISH_0043,Dairy/Paneer,23.16,Insulated Container,17.94,5.45,8.0,5.45,0.3181,0
+PERISH_0044,Fresh Produce/Cut Salad,23.22,Refrigerated Carrier,6.23,7.97,10.0,8.77,0.1234,0
+PERISH_0045,Bakery/Pastry,21.77,Insulated Container,15.39,2.59,24.0,23.55,0.0189,0
+PERISH_0046,Fresh Produce/Cut Salad,35.74,Insulated Container,32.41,6.35,10.0,3.79,0.6211,0
+PERISH_0047,Fresh Produce/Cut Salad,35.97,Ambient,35.97,5.05,10.0,3.8,0.6197,0
+PERISH_0048,Cooked Rice/Curry,31.27,Ambient,31.27,0.54,6.0,5.08,0.1539,0
+PERISH_0049,Dairy/Paneer,27.71,Refrigerated Carrier,4.7,3.86,8.0,7.39,0.0764,0
+PERISH_0050,Fresh Produce/Cut Salad,22.74,Insulated Container,17.15,2.94,10.0,8.98,0.1022,0
+PERISH_0051,Bakery/Pastry,31.15,Ambient,31.15,4.76,24.0,22.02,0.0825,0
+PERISH_0052,Bakery/Pastry,30.73,Ambient,30.73,2.38,24.0,23.03,0.0403,0
+PERISH_0053,Cooked Meat/Biryani,27.73,Ambient,27.73,7.3,5.0,0.0,1.0,1
+PERISH_0054,Cooked Meat/Biryani,28.05,Ambient,28.05,4.83,5.0,0.0,1.0,1
+PERISH_0055,Cooked Meat/Biryani,22.6,Ambient,22.6,4.24,5.0,0.95,0.8102,0
+PERISH_0056,Cooked Rice/Curry,18.87,Ambient,18.87,7.96,6.0,1.41,0.7651,0
+PERISH_0057,Cooked Meat/Biryani,35.67,Refrigerated Carrier,5.32,6.11,5.0,4.0,0.1993,0
+PERISH_0058,Cooked Meat/Biryani,29.45,Ambient,29.45,7.85,5.0,0.0,1.0,1
+PERISH_0059,Cooked Meat/Biryani,25.7,Ambient,25.7,6.88,5.0,0.0,1.0,1
+PERISH_0060,Dairy/Paneer,29.14,Insulated Container,23.86,7.52,8.0,2.48,0.6905,0
+PERISH_0061,Dairy/Paneer,30.3,Ambient,30.3,7.93,8.0,0.0,1.0,1
+PERISH_0062,Bakery/Pastry,23.91,Insulated Container,20.36,2.92,24.0,23.32,0.0283,0
+PERISH_0063,Cooked Meat/Biryani,23.93,Ambient,23.93,3.65,5.0,1.05,0.7909,0
+PERISH_0064,Cooked Meat/Biryani,19.63,Insulated Container,15.85,0.54,5.0,4.74,0.0529,0
+PERISH_0065,Fresh Produce/Cut Salad,35.73,Ambient,35.73,0.71,10.0,9.14,0.0855,0
+PERISH_0066,Bakery/Pastry,27.31,Ambient,27.31,4.57,24.0,22.45,0.0647,0
+PERISH_0067,Dairy/Paneer,35.21,Ambient,35.21,2.38,8.0,4.04,0.4955,0
+PERISH_0068,Bakery/Pastry,20.54,Insulated Container,16.68,4.42,24.0,23.17,0.0347,0
+PERISH_0069,Cooked Meat/Biryani,27.15,Ambient,27.15,6.82,5.0,0.0,1.0,1
+PERISH_0070,Bakery/Pastry,30.75,Refrigerated Carrier,6.07,5.95,24.0,23.4,0.0249,0
+PERISH_0071,Bakery/Pastry,33.9,Ambient,33.9,2.53,24.0,22.79,0.0505,0
+PERISH_0072,Dairy/Paneer,18.51,Insulated Container,12.72,7.72,8.0,5.62,0.2977,0
+PERISH_0073,Cooked Meat/Biryani,19.16,Ambient,19.16,7.36,5.0,0.0,1.0,1
+PERISH_0074,Cooked Rice/Curry,31.2,Refrigerated Carrier,6.95,2.6,6.0,5.52,0.08,0
+PERISH_0075,Cooked Meat/Biryani,30.23,Ambient,30.23,3.65,5.0,0.0,1.0,1
+PERISH_0076,Bakery/Pastry,33.16,Ambient,33.16,0.61,24.0,23.72,0.0117,0
+PERISH_0077,Cooked Meat/Biryani,19.88,Refrigerated Carrier,4.7,2.84,5.0,4.57,0.0865,0
+PERISH_0078,Dairy/Paneer,33.27,Ambient,33.27,6.55,8.0,0.0,1.0,1
+PERISH_0079,Cooked Meat/Biryani,25.97,Insulated Container,22.79,5.12,5.0,0.03,0.9948,0
+PERISH_0080,Dairy/Paneer,30.52,Insulated Container,24.88,4.27,8.0,4.61,0.4236,0
+PERISH_0081,Fresh Produce/Cut Salad,30.32,Refrigerated Carrier,7.47,7.58,10.0,8.71,0.129,0
+PERISH_0082,Bakery/Pastry,34.02,Ambient,34.02,5.58,24.0,21.31,0.112,0
+PERISH_0083,Cooked Rice/Curry,27.17,Refrigerated Carrier,5.54,4.59,6.0,5.26,0.1227,0
+PERISH_0084,Cooked Rice/Curry,31.03,Ambient,31.03,2.05,6.0,2.55,0.5746,0
+PERISH_0085,Fresh Produce/Cut Salad,20.02,Ambient,20.02,0.64,10.0,9.73,0.0271,0
+PERISH_0086,Bakery/Pastry,24.73,Ambient,24.73,5.42,24.0,22.4,0.0667,0
+PERISH_0087,Dairy/Paneer,18.47,Ambient,18.47,6.61,8.0,4.78,0.402,0
+PERISH_0088,Fresh Produce/Cut Salad,31.86,Refrigerated Carrier,4.16,3.11,10.0,9.59,0.041,0
+PERISH_0089,Cooked Rice/Curry,34.07,Ambient,34.07,2.62,6.0,0.33,0.9453,0
+PERISH_0090,Cooked Rice/Curry,29.37,Insulated Container,25.86,4.82,6.0,0.8,0.8661,0
+PERISH_0091,Cooked Rice/Curry,33.53,Refrigerated Carrier,7.43,3.06,6.0,5.41,0.0986,0
+PERISH_0092,Cooked Rice/Curry,31.6,Ambient,31.6,6.05,6.0,0.0,1.0,1
+PERISH_0093,Cooked Rice/Curry,28.69,Ambient,28.69,4.22,6.0,0.18,0.9698,0
+PERISH_0094,Cooked Meat/Biryani,35.91,Ambient,35.91,3.42,5.0,0.0,1.0,1
+PERISH_0095,Cooked Rice/Curry,34.94,Refrigerated Carrier,6.71,3.16,6.0,5.43,0.0949,0
+PERISH_0096,Fresh Produce/Cut Salad,29.47,Ambient,29.47,5.24,10.0,5.77,0.4234,0
+PERISH_0097,Bakery/Pastry,30.05,Ambient,30.05,4.65,24.0,22.17,0.0761,0
+PERISH_0098,Cooked Meat/Biryani,33.83,Ambient,33.83,6.42,5.0,0.0,1.0,1
+PERISH_0099,Dairy/Paneer,37.48,Ambient,37.48,7.97,8.0,0.0,1.0,1
+PERISH_0100,Bakery/Pastry,35.75,Ambient,35.75,3.13,24.0,22.35,0.0687,0
+PERISH_0101,Fresh Produce/Cut Salad,31.76,Insulated Container,25.41,6.78,10.0,5.82,0.418,0
+PERISH_0102,Cooked Meat/Biryani,22.45,Insulated Container,18.87,3.47,5.0,2.7,0.4608,0
+PERISH_0103,Cooked Meat/Biryani,19.7,Ambient,19.7,7.9,5.0,0.0,1.0,1
+PERISH_0104,Cooked Rice/Curry,35.61,Refrigerated Carrier,6.37,2.28,6.0,5.6,0.066,0
+PERISH_0105,Fresh Produce/Cut Salad,25.53,Insulated Container,20.29,1.13,10.0,9.51,0.0489,0
+PERISH_0106,Bakery/Pastry,22.97,Ambient,22.97,2.98,24.0,23.2,0.0333,0
+PERISH_0107,Cooked Meat/Biryani,18.23,Ambient,18.23,4.01,5.0,2.5,0.4998,0
+PERISH_0108,Fresh Produce/Cut Salad,33.34,Insulated Container,27.62,6.67,10.0,5.23,0.4771,0
+PERISH_0109,Fresh Produce/Cut Salad,37.24,Ambient,37.24,3.31,10.0,5.6,0.4403,0
+PERISH_0110,Cooked Rice/Curry,22.47,Ambient,22.47,7.72,6.0,0.0,1.0,1
+PERISH_0111,Cooked Meat/Biryani,18.86,Ambient,18.86,7.18,5.0,0.24,0.9524,0
+PERISH_0112,Bakery/Pastry,36.38,Insulated Container,33.08,2.4,24.0,22.9,0.0459,0
+PERISH_0113,Cooked Rice/Curry,22.34,Refrigerated Carrier,6.79,2.71,6.0,5.51,0.082,0
+PERISH_0114,Bakery/Pastry,36.02,Ambient,36.02,0.84,24.0,23.55,0.0187,0
+PERISH_0115,Fresh Produce/Cut Salad,20.14,Ambient,20.14,3.02,10.0,8.7,0.1296,0
+PERISH_0116,Fresh Produce/Cut Salad,27.27,Ambient,27.27,3.15,10.0,7.8,0.2202,0
+PERISH_0117,Fresh Produce/Cut Salad,25.21,Ambient,25.21,2.45,10.0,8.51,0.149,0
+PERISH_0118,Cooked Rice/Curry,23.6,Insulated Container,19.51,3.58,6.0,3.81,0.3653,0
+PERISH_0119,Cooked Meat/Biryani,36.22,Refrigerated Carrier,6.9,6.67,5.0,3.71,0.2581,0
+PERISH_0120,Cooked Rice/Curry,26.36,Insulated Container,23.18,7.5,6.0,0.0,1.0,1
+PERISH_0121,Cooked Rice/Curry,33.55,Refrigerated Carrier,5.51,4.1,6.0,5.34,0.1092,0
+PERISH_0122,Dairy/Paneer,25.62,Insulated Container,19.26,7.77,8.0,3.98,0.5031,0
+PERISH_0123,Dairy/Paneer,18.74,Ambient,18.74,1.5,8.0,7.25,0.0934,0
+PERISH_0124,Fresh Produce/Cut Salad,34.26,Refrigerated Carrier,6.22,8.0,10.0,8.76,0.1237,0
+PERISH_0125,Cooked Meat/Biryani,32.52,Ambient,32.52,6.18,5.0,0.0,1.0,1
+PERISH_0126,Cooked Meat/Biryani,27.01,Refrigerated Carrier,6.42,1.47,5.0,4.73,0.054,0
+PERISH_0127,Cooked Rice/Curry,31.43,Ambient,31.43,5.14,6.0,0.0,1.0,1
+PERISH_0128,Dairy/Paneer,27.96,Insulated Container,23.73,4.07,8.0,5.04,0.3704,0
+PERISH_0129,Cooked Rice/Curry,29.04,Insulated Container,24.42,4.71,6.0,1.53,0.7457,0
+PERISH_0130,Cooked Meat/Biryani,30.41,Ambient,30.41,5.78,5.0,0.0,1.0,1
+PERISH_0131,Fresh Produce/Cut Salad,37.61,Insulated Container,32.39,5.06,10.0,5.05,0.4946,0
+PERISH_0132,Bakery/Pastry,36.08,Ambient,36.08,3.11,24.0,22.34,0.0694,0
+PERISH_0133,Fresh Produce/Cut Salad,23.96,Insulated Container,17.77,4.43,10.0,8.39,0.1609,0
+PERISH_0134,Dairy/Paneer,36.53,Ambient,36.53,4.19,8.0,0.34,0.9575,0
+PERISH_0135,Cooked Meat/Biryani,37.6,Ambient,37.6,4.19,5.0,0.0,1.0,1
+PERISH_0136,Bakery/Pastry,29.59,Ambient,29.59,3.06,24.0,22.83,0.0489,0
+PERISH_0137,Bakery/Pastry,20.78,Ambient,20.78,5.31,24.0,22.74,0.0526,0
+PERISH_0138,Cooked Rice/Curry,35.94,Insulated Container,32.25,4.05,6.0,0.0,1.0,1
+PERISH_0139,Dairy/Paneer,22.48,Ambient,22.48,6.66,8.0,3.59,0.5514,0
+PERISH_0140,Dairy/Paneer,21.54,Ambient,21.54,1.17,8.0,7.28,0.0898,0
+PERISH_0141,Cooked Rice/Curry,25.12,Ambient,25.12,7.21,6.0,0.0,1.0,1
+PERISH_0142,Dairy/Paneer,31.81,Insulated Container,26.3,0.79,8.0,7.3,0.0875,0
+PERISH_0143,Bakery/Pastry,36.42,Ambient,36.42,0.96,24.0,23.48,0.0217,0
+PERISH_0144,Cooked Rice/Curry,19.69,Refrigerated Carrier,6.15,4.98,6.0,5.15,0.1414,0
+PERISH_0145,Dairy/Paneer,33.2,Insulated Container,29.95,4.48,8.0,2.85,0.6443,0
+PERISH_0146,Bakery/Pastry,23.05,Insulated Container,18.0,5.85,24.0,22.81,0.0496,0
+PERISH_0147,Fresh Produce/Cut Salad,20.14,Ambient,20.14,3.86,10.0,8.34,0.1656,0
+PERISH_0148,Cooked Rice/Curry,32.75,Ambient,32.75,1.87,6.0,2.37,0.6046,0
+PERISH_0149,Cooked Rice/Curry,22.23,Ambient,22.23,2.96,6.0,3.69,0.3853,0
+PERISH_0150,Cooked Rice/Curry,24.86,Ambient,24.86,4.05,6.0,2.0,0.6674,0
+PERISH_0151,Cooked Rice/Curry,27.97,Ambient,27.97,1.15,6.0,4.51,0.2486,0
+PERISH_0152,Dairy/Paneer,29.15,Ambient,29.15,4.9,8.0,2.68,0.6646,0
+PERISH_0153,Dairy/Paneer,23.68,Insulated Container,18.39,3.22,8.0,6.44,0.1949,0
+PERISH_0154,Bakery/Pastry,37.73,Ambient,37.73,5.04,24.0,21.07,0.1221,0
+PERISH_0155,Cooked Meat/Biryani,21.06,Ambient,21.06,2.34,5.0,3.07,0.3854,0
+PERISH_0156,Bakery/Pastry,19.76,Ambient,19.76,6.54,24.0,22.53,0.0613,0
+PERISH_0157,Cooked Rice/Curry,19.6,Ambient,19.6,4.43,6.0,3.27,0.4558,0
+PERISH_0158,Fresh Produce/Cut Salad,37.95,Ambient,37.95,7.22,10.0,0.0,1.0,1
+PERISH_0159,Bakery/Pastry,35.31,Ambient,35.31,6.63,24.0,20.59,0.1421,0
+PERISH_0160,Bakery/Pastry,34.42,Ambient,34.42,5.89,24.0,21.1,0.1206,0
+PERISH_0161,Dairy/Paneer,23.6,Ambient,23.6,6.27,8.0,3.48,0.5648,0
+PERISH_0162,Fresh Produce/Cut Salad,26.51,Ambient,26.51,4.31,10.0,7.14,0.286,0
+PERISH_0163,Cooked Rice/Curry,30.21,Ambient,30.21,2.66,6.0,1.82,0.6969,0
+PERISH_0164,Bakery/Pastry,36.64,Ambient,36.64,2.9,24.0,22.4,0.0666,0
+PERISH_0165,Dairy/Paneer,27.09,Ambient,27.09,4.61,8.0,3.69,0.5383,0
+PERISH_0166,Dairy/Paneer,24.45,Ambient,24.45,6.57,8.0,2.95,0.6309,0
+PERISH_0167,Cooked Meat/Biryani,18.05,Ambient,18.05,1.38,5.0,4.16,0.1683,0
+PERISH_0168,Bakery/Pastry,24.98,Insulated Container,18.12,7.47,24.0,22.47,0.0638,0
+PERISH_0169,Cooked Meat/Biryani,32.62,Ambient,32.62,7.54,5.0,0.0,1.0,1
+PERISH_0170,Bakery/Pastry,36.53,Ambient,36.53,5.91,24.0,20.77,0.1348,0
+PERISH_0171,Cooked Meat/Biryani,20.8,Ambient,20.8,6.46,5.0,0.0,1.0,1
+PERISH_0172,Bakery/Pastry,21.29,Insulated Container,16.19,6.61,24.0,22.79,0.0506,0
+PERISH_0173,Fresh Produce/Cut Salad,24.32,Insulated Container,19.52,4.91,10.0,7.98,0.202,0
+PERISH_0174,Bakery/Pastry,30.48,Ambient,30.48,4.55,24.0,22.17,0.0761,0
+PERISH_0175,Cooked Rice/Curry,22.64,Ambient,22.64,7.25,6.0,0.12,0.9802,0
+PERISH_0176,Cooked Meat/Biryani,36.13,Ambient,36.13,5.18,5.0,0.0,1.0,1
+PERISH_0177,Bakery/Pastry,30.55,Ambient,30.55,3.01,24.0,22.79,0.0506,0
+PERISH_0178,Cooked Meat/Biryani,27.91,Ambient,27.91,6.06,5.0,0.0,1.0,1
+PERISH_0179,Cooked Meat/Biryani,21.03,Ambient,21.03,2.84,5.0,2.67,0.4654,0
+PERISH_0180,Cooked Rice/Curry,18.67,Insulated Container,12.16,4.77,6.0,4.53,0.2446,0
+PERISH_0181,Cooked Rice/Curry,20.06,Ambient,20.06,4.52,6.0,3.09,0.4846,0
+PERISH_0182,Cooked Meat/Biryani,20.55,Insulated Container,16.95,3.48,5.0,3.09,0.3814,0
+PERISH_0183,Fresh Produce/Cut Salad,32.45,Insulated Container,26.67,5.9,10.0,6.04,0.3961,0
+PERISH_0184,Fresh Produce/Cut Salad,32.32,Insulated Container,25.49,4.99,10.0,6.9,0.3096,0
+PERISH_0185,Dairy/Paneer,36.95,Ambient,36.95,1.65,8.0,4.9,0.3879,0
+PERISH_0186,Dairy/Paneer,30.23,Insulated Container,23.5,0.64,8.0,7.55,0.0568,0
+PERISH_0187,Fresh Produce/Cut Salad,36.38,Ambient,36.38,6.43,10.0,1.91,0.8091,0
+PERISH_0188,Dairy/Paneer,33.42,Ambient,33.42,3.31,8.0,3.13,0.6087,0
+PERISH_0189,Bakery/Pastry,32.73,Refrigerated Carrier,5.8,7.51,24.0,23.26,0.0309,0
+PERISH_0190,Cooked Meat/Biryani,37.7,Ambient,37.7,6.79,5.0,0.0,1.0,1
+PERISH_0191,Cooked Rice/Curry,24.64,Ambient,24.64,2.84,6.0,3.25,0.458,0
+PERISH_0192,Cooked Meat/Biryani,25.59,Ambient,25.59,6.08,5.0,0.0,1.0,1
+PERISH_0193,Cooked Rice/Curry,18.09,Ambient,18.09,3.0,6.0,4.39,0.2686,0
+PERISH_0194,Cooked Rice/Curry,35.27,Ambient,35.27,7.42,6.0,0.0,1.0,1
+PERISH_0195,Bakery/Pastry,32.75,Ambient,32.75,3.89,24.0,22.24,0.0732,0
+PERISH_0196,Fresh Produce/Cut Salad,36.25,Ambient,36.25,2.36,10.0,7.05,0.2951,0
+PERISH_0197,Fresh Produce/Cut Salad,26.38,Ambient,26.38,7.36,10.0,5.15,0.4846,0
+PERISH_0198,Bakery/Pastry,30.65,Insulated Container,26.93,0.6,24.0,23.8,0.0083,0
+PERISH_0199,Fresh Produce/Cut Salad,27.18,Insulated Container,22.04,4.68,10.0,7.71,0.2294,0
+PERISH_0200,Cooked Rice/Curry,23.99,Ambient,23.99,2.82,6.0,3.42,0.4307,0
+PERISH_0201,Bakery/Pastry,22.2,Ambient,22.2,7.24,24.0,22.14,0.0776,0
+PERISH_0202,Cooked Meat/Biryani,30.5,Insulated Container,25.15,3.33,5.0,0.94,0.8113,0
+PERISH_0203,Cooked Rice/Curry,33.51,Ambient,33.51,3.9,6.0,0.0,1.0,1
+PERISH_0204,Fresh Produce/Cut Salad,27.62,Insulated Container,24.21,4.23,10.0,7.6,0.2404,0
+PERISH_0205,Cooked Meat/Biryani,19.51,Ambient,19.51,6.15,5.0,0.66,0.8689,0
+PERISH_0206,Bakery/Pastry,30.88,Ambient,30.88,3.57,24.0,22.54,0.0609,0
+PERISH_0207,Fresh Produce/Cut Salad,34.8,Ambient,34.8,7.0,10.0,2.02,0.7981,0
+PERISH_0208,Cooked Rice/Curry,22.44,Insulated Container,19.36,2.23,6.0,4.65,0.2245,0
+PERISH_0209,Cooked Rice/Curry,34.0,Insulated Container,30.05,1.84,6.0,3.15,0.4742,0
+PERISH_0210,Dairy/Paneer,34.11,Insulated Container,27.88,7.92,8.0,0.17,0.9787,0
+PERISH_0211,Fresh Produce/Cut Salad,36.89,Ambient,36.89,1.56,10.0,7.97,0.2026,0
+PERISH_0212,Dairy/Paneer,18.26,Ambient,18.26,1.14,8.0,7.45,0.0683,0
+PERISH_0213,Bakery/Pastry,20.46,Insulated Container,14.64,7.07,24.0,22.81,0.0495,0
+PERISH_0214,Cooked Rice/Curry,34.35,Ambient,34.35,3.06,6.0,0.0,1.0,1
+PERISH_0215,Dairy/Paneer,25.26,Insulated Container,20.88,0.76,8.0,7.56,0.0555,0
+PERISH_0216,Cooked Rice/Curry,26.72,Refrigerated Carrier,7.05,2.71,6.0,5.49,0.0842,0
+PERISH_0217,Cooked Rice/Curry,35.37,Insulated Container,29.17,4.16,6.0,0.03,0.9944,0
+PERISH_0218,Cooked Rice/Curry,27.7,Insulated Container,21.9,4.34,6.0,2.7,0.5496,0
+PERISH_0219,Cooked Rice/Curry,23.16,Insulated Container,16.22,1.55,6.0,5.3,0.1162,0
+PERISH_0220,Dairy/Paneer,36.01,Insulated Container,29.72,5.68,8.0,1.57,0.8033,0
+PERISH_0221,Cooked Meat/Biryani,34.3,Ambient,34.3,4.24,5.0,0.0,1.0,1
+PERISH_0222,Cooked Meat/Biryani,31.03,Ambient,31.03,6.72,5.0,0.0,1.0,1
+PERISH_0223,Dairy/Paneer,20.8,Ambient,20.8,2.48,8.0,6.56,0.1805,0
+PERISH_0224,Bakery/Pastry,29.95,Insulated Container,26.25,5.0,24.0,22.39,0.0669,0
+PERISH_0225,Cooked Meat/Biryani,34.76,Insulated Container,30.07,3.53,5.0,0.0,1.0,1
+PERISH_0226,Dairy/Paneer,21.33,Ambient,21.33,6.04,8.0,4.34,0.4576,0
+PERISH_0227,Fresh Produce/Cut Salad,33.42,Insulated Container,28.67,1.01,10.0,9.22,0.0776,0
+PERISH_0228,Fresh Produce/Cut Salad,32.38,Ambient,32.38,2.73,10.0,7.34,0.2665,0
+PERISH_0229,Dairy/Paneer,25.93,Ambient,25.93,7.66,8.0,1.44,0.8204,0
+PERISH_0230,Cooked Rice/Curry,23.4,Ambient,23.4,4.55,6.0,2.05,0.658,0
+PERISH_0231,Fresh Produce/Cut Salad,19.03,Ambient,19.03,4.22,10.0,8.32,0.1678,0
+PERISH_0232,Dairy/Paneer,30.47,Ambient,30.47,4.06,8.0,3.16,0.6049,0
+PERISH_0233,Cooked Rice/Curry,26.26,Ambient,26.26,5.79,6.0,0.0,1.0,1
+PERISH_0234,Cooked Rice/Curry,22.93,Insulated Container,17.15,6.64,6.0,2.73,0.5448,0
+PERISH_0235,Dairy/Paneer,20.06,Insulated Container,13.21,2.86,8.0,7.08,0.1147,0
+PERISH_0236,Cooked Rice/Curry,37.0,Ambient,37.0,3.85,6.0,0.0,1.0,1
+PERISH_0237,Bakery/Pastry,32.64,Insulated Container,26.88,6.55,24.0,21.83,0.0906,0
+PERISH_0238,Cooked Rice/Curry,36.07,Insulated Container,32.86,5.35,6.0,0.0,1.0,1
+PERISH_0239,Dairy/Paneer,18.79,Refrigerated Carrier,4.72,5.79,8.0,7.08,0.1147,0
+PERISH_0240,Cooked Meat/Biryani,27.46,Ambient,27.46,2.85,5.0,0.69,0.8611,0
+PERISH_0241,Cooked Rice/Curry,21.85,Ambient,21.85,1.36,6.0,4.97,0.1719,0
+PERISH_0242,Cooked Meat/Biryani,27.48,Insulated Container,23.21,6.97,5.0,0.0,1.0,1
+PERISH_0243,Dairy/Paneer,30.89,Ambient,30.89,5.38,8.0,1.39,0.8264,0
+PERISH_0244,Fresh Produce/Cut Salad,20.41,Insulated Container,16.05,1.08,10.0,9.65,0.0346,0
+PERISH_0245,Fresh Produce/Cut Salad,29.45,Ambient,29.45,6.53,10.0,4.73,0.527,0
+PERISH_0246,Cooked Rice/Curry,32.76,Ambient,32.76,4.4,6.0,0.0,1.0,1
+PERISH_0247,Fresh Produce/Cut Salad,22.66,Insulated Container,19.57,0.68,10.0,9.72,0.0282,0
+PERISH_0248,Cooked Meat/Biryani,28.58,Insulated Container,21.59,7.54,5.0,0.0,1.0,1
+PERISH_0249,Fresh Produce/Cut Salad,19.05,Ambient,19.05,1.16,10.0,9.54,0.0463,0
+PERISH_0250,Fresh Produce/Cut Salad,30.55,Refrigerated Carrier,7.07,7.05,10.0,8.84,0.1164,0
+PERISH_0251,Cooked Rice/Curry,24.73,Insulated Container,21.71,4.42,6.0,2.7,0.5499,0
+PERISH_0252,Cooked Meat/Biryani,25.09,Ambient,25.09,2.65,5.0,1.79,0.6426,0
+PERISH_0253,Cooked Meat/Biryani,18.84,Refrigerated Carrier,5.71,0.63,5.0,4.89,0.0216,0
+PERISH_0254,Cooked Rice/Curry,25.83,Refrigerated Carrier,7.19,1.43,6.0,5.73,0.0452,0
+PERISH_0255,Cooked Meat/Biryani,19.79,Insulated Container,13.01,3.63,5.0,3.67,0.267,0
+PERISH_0256,Bakery/Pastry,36.07,Insulated Container,32.81,7.92,24.0,20.41,0.1495,0
+PERISH_0257,Fresh Produce/Cut Salad,34.76,Insulated Container,31.28,2.23,10.0,7.97,0.2027,0
+PERISH_0258,Bakery/Pastry,21.53,Ambient,21.53,2.15,24.0,23.47,0.0223,0
+PERISH_0259,Bakery/Pastry,34.52,Insulated Container,30.66,6.51,24.0,21.36,0.1098,0
+PERISH_0260,Cooked Rice/Curry,36.56,Ambient,36.56,7.96,6.0,0.0,1.0,1
+PERISH_0261,Dairy/Paneer,28.3,Refrigerated Carrier,7.59,4.18,8.0,7.15,0.1057,0
+PERISH_0262,Bakery/Pastry,22.49,Ambient,22.49,2.18,24.0,23.43,0.0237,0
+PERISH_0263,Cooked Rice/Curry,35.9,Ambient,35.9,6.95,6.0,0.0,1.0,1
+PERISH_0264,Bakery/Pastry,23.46,Ambient,23.46,4.08,24.0,22.88,0.0468,0
+PERISH_0265,Dairy/Paneer,35.24,Insulated Container,30.04,6.57,8.0,0.4,0.9502,0
+PERISH_0266,Bakery/Pastry,23.63,Ambient,23.63,2.39,24.0,23.33,0.0278,0
+PERISH_0267,Bakery/Pastry,32.47,Ambient,32.47,4.22,24.0,22.12,0.0782,0
+PERISH_0268,Fresh Produce/Cut Salad,20.19,Refrigerated Carrier,4.25,7.21,10.0,9.04,0.0956,0
+PERISH_0269,Cooked Meat/Biryani,27.61,Insulated Container,23.22,4.94,5.0,0.0,1.0,1
+PERISH_0270,Dairy/Paneer,28.88,Insulated Container,23.79,6.98,8.0,2.9,0.638,0
+PERISH_0271,Fresh Produce/Cut Salad,35.01,Insulated Container,28.66,7.0,10.0,4.63,0.5369,0
+PERISH_0272,Cooked Rice/Curry,36.6,Insulated Container,32.84,1.29,6.0,3.47,0.4223,0
+PERISH_0273,Cooked Meat/Biryani,35.62,Ambient,35.62,7.04,5.0,0.0,1.0,1
+PERISH_0274,Dairy/Paneer,20.58,Insulated Container,16.93,3.01,8.0,6.7,0.1626,0
+PERISH_0275,Fresh Produce/Cut Salad,29.12,Ambient,29.12,6.17,10.0,5.12,0.4878,0
+PERISH_0276,Dairy/Paneer,23.74,Refrigerated Carrier,6.53,5.13,8.0,7.05,0.1184,0
+PERISH_0277,Dairy/Paneer,30.68,Insulated Container,27.25,4.55,8.0,3.7,0.5373,0
+PERISH_0278,Dairy/Paneer,26.64,Ambient,26.64,6.8,8.0,1.85,0.7681,0
+PERISH_0279,Cooked Meat/Biryani,20.05,Insulated Container,16.78,7.53,5.0,0.94,0.8113,0
+PERISH_0280,Bakery/Pastry,21.33,Insulated Container,16.43,6.28,24.0,22.83,0.0487,0
+PERISH_0281,Dairy/Paneer,19.49,Refrigerated Carrier,6.7,6.89,8.0,6.71,0.1616,0
+PERISH_0282,Fresh Produce/Cut Salad,32.99,Insulated Container,29.89,1.48,10.0,8.77,0.1226,0
+PERISH_0283,Bakery/Pastry,34.43,Insulated Container,30.42,3.29,24.0,22.68,0.0548,0
+PERISH_0284,Dairy/Paneer,21.18,Refrigerated Carrier,4.41,4.01,8.0,7.38,0.0774,0
+PERISH_0285,Cooked Rice/Curry,21.27,Insulated Container,17.39,6.46,6.0,2.75,0.5418,0
+PERISH_0286,Dairy/Paneer,33.46,Ambient,33.46,2.23,8.0,4.72,0.4104,0
+PERISH_0287,Bakery/Pastry,37.02,Ambient,37.02,1.63,24.0,23.08,0.0381,0
+PERISH_0288,Cooked Meat/Biryani,36.19,Refrigerated Carrier,7.04,6.93,5.0,3.64,0.2722,0
+PERISH_0289,Cooked Meat/Biryani,37.68,Insulated Container,33.76,3.57,5.0,0.0,1.0,1
+PERISH_0290,Cooked Meat/Biryani,22.01,Insulated Container,16.76,7.01,5.0,1.23,0.7538,0
+PERISH_0291,Fresh Produce/Cut Salad,27.46,Ambient,27.46,7.76,10.0,4.51,0.5494,0
+PERISH_0292,Cooked Rice/Curry,19.82,Ambient,19.82,1.65,6.0,4.96,0.1733,0
+PERISH_0293,Dairy/Paneer,33.22,Ambient,33.22,5.2,8.0,0.46,0.9425,0
+PERISH_0294,Cooked Meat/Biryani,36.24,Ambient,36.24,7.76,5.0,0.0,1.0,1
+PERISH_0295,Cooked Rice/Curry,18.02,Insulated Container,14.03,4.99,6.0,4.17,0.3054,0
+PERISH_0296,Cooked Rice/Curry,22.01,Ambient,22.01,4.19,6.0,2.79,0.5351,0
+PERISH_0297,Cooked Meat/Biryani,23.38,Ambient,23.38,6.48,5.0,0.0,1.0,1
+PERISH_0298,Cooked Meat/Biryani,20.99,Insulated Container,16.41,3.98,5.0,2.93,0.4137,0
+PERISH_0299,Bakery/Pastry,31.9,Insulated Container,28.74,6.95,24.0,21.45,0.1061,0
+PERISH_0300,Bakery/Pastry,20.1,Refrigerated Carrier,4.57,2.32,24.0,23.79,0.0088,0
+PERISH_0301,Fresh Produce/Cut Salad,32.05,Ambient,32.05,4.7,10.0,5.51,0.4491,0
+PERISH_0302,Fresh Produce/Cut Salad,19.45,Insulated Container,16.12,4.51,10.0,8.54,0.1456,0
+PERISH_0303,Cooked Meat/Biryani,19.57,Ambient,19.57,3.48,5.0,2.53,0.4943,0
+PERISH_0304,Dairy/Paneer,31.79,Ambient,31.79,6.5,8.0,0.0,1.0,1
+PERISH_0305,Fresh Produce/Cut Salad,20.09,Insulated Container,16.97,5.27,10.0,8.19,0.181,0
+PERISH_0306,Cooked Rice/Curry,19.04,Insulated Container,12.56,4.56,6.0,4.54,0.2425,0
+PERISH_0307,Dairy/Paneer,30.51,Insulated Container,25.57,6.38,8.0,2.68,0.6651,0
+PERISH_0308,Bakery/Pastry,35.9,Insulated Container,31.09,4.61,24.0,22.09,0.0795,0
+PERISH_0309,Bakery/Pastry,18.82,Ambient,18.82,1.73,24.0,23.63,0.0154,0
+PERISH_0310,Dairy/Paneer,19.21,Ambient,19.21,2.35,8.0,6.79,0.1516,0
+PERISH_0311,Cooked Meat/Biryani,30.31,Ambient,30.31,2.97,5.0,0.0,1.0,1
+PERISH_0312,Cooked Meat/Biryani,21.64,Insulated Container,16.65,6.42,5.0,1.58,0.6832,0
+PERISH_0313,Dairy/Paneer,18.42,Ambient,18.42,5.4,8.0,5.38,0.3272,0
+PERISH_0314,Cooked Rice/Curry,27.87,Ambient,27.87,1.11,6.0,4.57,0.2378,0
+PERISH_0315,Cooked Meat/Biryani,19.44,Ambient,19.44,0.73,5.0,4.49,0.1025,0
+PERISH_0316,Fresh Produce/Cut Salad,21.48,Ambient,21.48,7.71,10.0,6.37,0.3634,0
+PERISH_0317,Fresh Produce/Cut Salad,30.58,Insulated Container,25.56,6.02,10.0,6.25,0.3747,0
+PERISH_0318,Dairy/Paneer,35.34,Ambient,35.34,4.84,8.0,0.0,1.0,1
+PERISH_0319,Cooked Meat/Biryani,25.91,Ambient,25.91,5.05,5.0,0.0,1.0,1
+PERISH_0320,Fresh Produce/Cut Salad,26.43,Ambient,26.43,2.58,10.0,8.3,0.1702,0
+PERISH_0321,Cooked Meat/Biryani,22.21,Insulated Container,16.28,5.17,5.0,2.35,0.5302,0
+PERISH_0322,Bakery/Pastry,33.52,Insulated Container,27.99,3.54,24.0,22.75,0.0519,0
+PERISH_0323,Dairy/Paneer,21.62,Ambient,21.62,6.91,8.0,3.72,0.5356,0
+PERISH_0324,Fresh Produce/Cut Salad,26.1,Ambient,26.1,4.95,10.0,6.8,0.3197,0
+PERISH_0325,Fresh Produce/Cut Salad,29.86,Ambient,29.86,1.73,10.0,8.57,0.1431,0
+PERISH_0326,Cooked Rice/Curry,25.98,Ambient,25.98,6.93,6.0,0.0,1.0,1
+PERISH_0327,Cooked Rice/Curry,33.47,Refrigerated Carrier,5.82,1.48,6.0,5.76,0.0407,0
+PERISH_0328,Bakery/Pastry,35.67,Ambient,35.67,3.82,24.0,22.0,0.0833,0
+PERISH_0329,Cooked Meat/Biryani,24.74,Ambient,24.74,6.72,5.0,0.0,1.0,1
+PERISH_0330,Fresh Produce/Cut Salad,29.76,Ambient,29.76,7.61,10.0,3.73,0.6272,0
+PERISH_0331,Fresh Produce/Cut Salad,25.59,Ambient,25.59,5.04,10.0,6.85,0.3147,0
+PERISH_0332,Fresh Produce/Cut Salad,27.49,Insulated Container,22.15,6.83,10.0,6.63,0.3374,0
+PERISH_0333,Fresh Produce/Cut Salad,28.8,Refrigerated Carrier,4.49,0.76,10.0,9.9,0.0102,0
+PERISH_0334,Cooked Meat/Biryani,36.73,Ambient,36.73,0.8,5.0,2.22,0.5558,0
+PERISH_0335,Cooked Meat/Biryani,36.68,Ambient,36.68,2.87,5.0,0.0,1.0,1
+PERISH_0336,Fresh Produce/Cut Salad,20.97,Refrigerated Carrier,4.02,7.9,10.0,8.97,0.103,0
+PERISH_0337,Dairy/Paneer,24.46,Ambient,24.46,7.8,8.0,2.01,0.7492,0
+PERISH_0338,Bakery/Pastry,27.78,Ambient,27.78,5.5,24.0,22.08,0.0798,0
+PERISH_0339,Cooked Meat/Biryani,20.87,Insulated Container,17.22,7.55,5.0,0.75,0.8502,0
+PERISH_0340,Cooked Meat/Biryani,19.88,Ambient,19.88,5.54,5.0,0.94,0.8123,0
+PERISH_0341,Cooked Meat/Biryani,37.27,Insulated Container,30.35,2.41,5.0,0.23,0.9536,0
+PERISH_0342,Bakery/Pastry,31.66,Insulated Container,25.19,4.23,24.0,22.72,0.0534,0
+PERISH_0343,Cooked Rice/Curry,18.61,Insulated Container,12.9,7.48,6.0,3.53,0.4114,0
+PERISH_0344,Bakery/Pastry,36.82,Insulated Container,31.51,6.7,24.0,21.16,0.1182,0
+PERISH_0345,Fresh Produce/Cut Salad,21.19,Ambient,21.19,5.04,10.0,7.67,0.2327,0
+PERISH_0346,Cooked Rice/Curry,26.14,Insulated Container,20.87,7.03,6.0,1.14,0.8107,0
+PERISH_0347,Cooked Rice/Curry,20.18,Insulated Container,13.48,5.38,6.0,4.13,0.3125,0
+PERISH_0348,Bakery/Pastry,34.16,Insulated Container,29.41,6.22,24.0,21.64,0.0983,0
+PERISH_0349,Bakery/Pastry,25.51,Insulated Container,21.2,2.73,24.0,23.34,0.0277,0
+PERISH_0350,Cooked Rice/Curry,25.33,Insulated Container,20.77,3.47,6.0,3.62,0.3969,0
+PERISH_0351,Cooked Rice/Curry,29.93,Ambient,29.93,4.59,6.0,0.0,1.0,1
+PERISH_0352,Dairy/Paneer,29.74,Insulated Container,23.7,1.76,8.0,6.72,0.1601,0
+PERISH_0353,Cooked Rice/Curry,25.6,Ambient,25.6,6.98,6.0,0.0,1.0,1
+PERISH_0354,Fresh Produce/Cut Salad,18.51,Ambient,18.51,3.06,10.0,8.83,0.1172,0
+PERISH_0355,Dairy/Paneer,28.53,Ambient,28.53,2.35,8.0,5.57,0.3041,0
+PERISH_0356,Bakery/Pastry,33.3,Insulated Container,26.48,6.6,24.0,21.86,0.0893,0
+PERISH_0357,Cooked Meat/Biryani,34.45,Insulated Container,31.16,3.73,5.0,0.0,1.0,1
+PERISH_0358,Cooked Rice/Curry,31.09,Ambient,31.09,3.35,6.0,0.33,0.9442,0
+PERISH_0359,Cooked Meat/Biryani,25.03,Ambient,25.03,1.26,5.0,3.48,0.3035,0
+PERISH_0360,Cooked Meat/Biryani,23.7,Insulated Container,18.54,2.8,5.0,3.2,0.3602,0
+PERISH_0361,Dairy/Paneer,30.21,Ambient,30.21,5.87,8.0,1.13,0.8592,0
+PERISH_0362,Fresh Produce/Cut Salad,34.46,Ambient,34.46,4.42,10.0,5.07,0.4931,0
+PERISH_0363,Fresh Produce/Cut Salad,21.63,Insulated Container,18.2,4.44,10.0,8.34,0.1663,0
+PERISH_0364,Dairy/Paneer,21.7,Ambient,21.7,7.38,8.0,3.39,0.5762,0
+PERISH_0365,Cooked Rice/Curry,25.47,Ambient,25.47,4.45,6.0,1.36,0.7727,0
+PERISH_0366,Cooked Meat/Biryani,30.03,Insulated Container,26.12,6.64,5.0,0.0,1.0,1
+PERISH_0367,Cooked Rice/Curry,30.93,Ambient,30.93,1.81,6.0,2.98,0.5034,0
+PERISH_0368,Dairy/Paneer,36.0,Ambient,36.0,3.15,8.0,2.45,0.6939,0
+PERISH_0369,Cooked Meat/Biryani,24.04,Insulated Container,18.36,5.99,5.0,1.22,0.7552,0
+PERISH_0370,Cooked Rice/Curry,19.91,Ambient,19.91,5.18,6.0,2.72,0.5474,0
+PERISH_0371,Dairy/Paneer,21.06,Insulated Container,16.17,2.26,8.0,7.08,0.115,0
+PERISH_0372,Cooked Meat/Biryani,19.91,Insulated Container,14.49,0.68,5.0,4.71,0.0579,0
+PERISH_0373,Bakery/Pastry,22.64,Ambient,22.64,3.43,24.0,23.09,0.0377,0
+PERISH_0374,Cooked Rice/Curry,37.76,Insulated Container,33.14,1.52,6.0,2.94,0.5096,0
+PERISH_0375,Cooked Meat/Biryani,32.35,Refrigerated Carrier,4.51,5.69,5.0,4.15,0.1701,0
+PERISH_0376,Bakery/Pastry,30.06,Refrigerated Carrier,7.09,3.03,24.0,23.68,0.0135,0
+PERISH_0377,Fresh Produce/Cut Salad,19.71,Ambient,19.71,7.21,10.0,7.0,0.3004,0
+PERISH_0378,Cooked Rice/Curry,22.53,Ambient,22.53,3.16,6.0,3.46,0.4235,0
+PERISH_0379,Cooked Rice/Curry,34.64,Ambient,34.64,5.52,6.0,0.0,1.0,1
+PERISH_0380,Cooked Meat/Biryani,23.42,Insulated Container,19.5,4.95,5.0,1.51,0.6982,0
+PERISH_0381,Dairy/Paneer,24.66,Refrigerated Carrier,6.65,5.52,8.0,6.97,0.1288,0
+PERISH_0382,Cooked Rice/Curry,37.91,Ambient,37.91,3.85,6.0,0.0,1.0,1
+PERISH_0383,Fresh Produce/Cut Salad,19.78,Insulated Container,13.76,7.71,10.0,7.9,0.2099,0
+PERISH_0384,Dairy/Paneer,19.93,Insulated Container,15.54,3.88,8.0,6.5,0.1875,0
+PERISH_0385,Fresh Produce/Cut Salad,37.62,Ambient,37.62,4.06,10.0,4.47,0.553,0
+PERISH_0386,Fresh Produce/Cut Salad,37.48,Insulated Container,31.41,0.65,10.0,9.4,0.0596,0
+PERISH_0387,Cooked Rice/Curry,34.84,Insulated Container,31.48,4.41,6.0,0.0,1.0,1
+PERISH_0388,Cooked Rice/Curry,30.17,Ambient,30.17,4.3,6.0,0.0,1.0,1
+PERISH_0389,Cooked Meat/Biryani,18.72,Ambient,18.72,2.77,5.0,3.19,0.3627,0
+PERISH_0390,Dairy/Paneer,25.62,Ambient,25.62,3.1,8.0,5.41,0.3243,0
+PERISH_0391,Cooked Rice/Curry,24.11,Ambient,24.11,3.48,6.0,2.79,0.5358,0
+PERISH_0392,Fresh Produce/Cut Salad,35.47,Insulated Container,30.17,1.71,10.0,8.55,0.145,0
+PERISH_0393,Fresh Produce/Cut Salad,35.03,Refrigerated Carrier,4.47,2.06,10.0,9.72,0.0279,0
+PERISH_0394,Dairy/Paneer,30.56,Ambient,30.56,5.56,8.0,1.33,0.8341,0
+PERISH_0395,Bakery/Pastry,33.8,Ambient,33.8,2.79,24.0,22.67,0.0553,0
+PERISH_0396,Cooked Meat/Biryani,18.46,Ambient,18.46,1.65,5.0,3.95,0.2106,0
+PERISH_0397,Fresh Produce/Cut Salad,29.46,Ambient,29.46,7.5,10.0,3.95,0.6055,0
+PERISH_0398,Cooked Meat/Biryani,35.24,Ambient,35.24,7.42,5.0,0.0,1.0,1
+PERISH_0399,Cooked Meat/Biryani,24.35,Insulated Container,18.69,7.65,5.0,0.02,0.996,0
+PERISH_0400,Dairy/Paneer,19.36,Ambient,19.36,0.69,8.0,7.64,0.0452,0
+PERISH_0401,Fresh Produce/Cut Salad,19.6,Ambient,19.6,6.33,10.0,7.38,0.2616,0
+PERISH_0402,Fresh Produce/Cut Salad,24.24,Ambient,24.24,4.3,10.0,7.55,0.2448,0
+PERISH_0403,Fresh Produce/Cut Salad,35.03,Ambient,35.03,0.5,10.0,9.42,0.0581,0
+PERISH_0404,Dairy/Paneer,31.0,Ambient,31.0,1.64,8.0,5.97,0.2542,0
+PERISH_0405,Bakery/Pastry,21.84,Ambient,21.84,2.09,24.0,23.47,0.022,0
+PERISH_0406,Dairy/Paneer,19.16,Refrigerated Carrier,4.96,5.71,8.0,7.08,0.1154,0
+PERISH_0407,Bakery/Pastry,19.49,Ambient,19.49,6.37,24.0,22.59,0.0588,0
+PERISH_0408,Fresh Produce/Cut Salad,30.36,Ambient,30.36,5.25,10.0,5.5,0.4497,0
+PERISH_0409,Cooked Meat/Biryani,30.3,Insulated Container,25.2,2.8,5.0,1.58,0.6838,0
+PERISH_0410,Dairy/Paneer,20.61,Ambient,20.61,7.15,8.0,3.89,0.5134,0
+PERISH_0411,Cooked Meat/Biryani,25.08,Ambient,25.08,4.44,5.0,0.0,1.0,1
+PERISH_0412,Cooked Meat/Biryani,25.74,Ambient,25.74,7.73,5.0,0.0,1.0,1
+PERISH_0413,Bakery/Pastry,26.37,Ambient,26.37,6.43,24.0,21.92,0.0865,0
+PERISH_0414,Dairy/Paneer,21.79,Ambient,21.79,5.14,8.0,4.77,0.404,0
+PERISH_0415,Dairy/Paneer,22.82,Insulated Container,15.99,7.82,8.0,4.87,0.3915,0
+PERISH_0416,Fresh Produce/Cut Salad,25.43,Insulated Container,20.43,2.49,10.0,8.91,0.1093,0
+PERISH_0417,Cooked Meat/Biryani,27.76,Ambient,27.76,1.63,5.0,2.47,0.5056,0
+PERISH_0418,Fresh Produce/Cut Salad,31.03,Insulated Container,24.6,6.58,10.0,6.16,0.3841,0
+PERISH_0419,Dairy/Paneer,33.7,Refrigerated Carrier,7.15,7.19,8.0,6.6,0.175,0
+PERISH_0420,Cooked Rice/Curry,36.86,Ambient,36.86,6.57,6.0,0.0,1.0,1
+PERISH_0421,Cooked Rice/Curry,34.82,Refrigerated Carrier,5.85,0.79,6.0,5.87,0.0217,0
+PERISH_0422,Bakery/Pastry,27.91,Ambient,27.91,3.4,24.0,22.81,0.0496,0
+PERISH_0423,Cooked Rice/Curry,30.28,Ambient,30.28,1.0,6.0,4.42,0.263,0
+PERISH_0424,Bakery/Pastry,20.11,Ambient,20.11,7.91,24.0,22.19,0.0756,0
+PERISH_0425,Cooked Meat/Biryani,18.76,Insulated Container,12.55,6.1,5.0,2.86,0.4275,0
+PERISH_0426,Bakery/Pastry,18.24,Insulated Container,13.83,7.67,24.0,22.77,0.0512,0
+PERISH_0427,Fresh Produce/Cut Salad,24.99,Insulated Container,21.25,6.31,10.0,7.07,0.2929,0
+PERISH_0428,Bakery/Pastry,26.24,Insulated Container,22.97,4.62,24.0,22.76,0.0517,0
+PERISH_0429,Dairy/Paneer,18.42,Refrigerated Carrier,5.18,1.12,8.0,7.82,0.023,0
+PERISH_0430,Cooked Rice/Curry,37.52,Ambient,37.52,5.51,6.0,0.0,1.0,1
+PERISH_0431,Fresh Produce/Cut Salad,30.3,Insulated Container,25.18,6.31,10.0,6.17,0.3832,0
+PERISH_0432,Dairy/Paneer,24.44,Ambient,24.44,1.44,8.0,6.9,0.1381,0
+PERISH_0433,Dairy/Paneer,30.04,Insulated Container,23.79,4.87,8.0,4.44,0.4448,0
+PERISH_0434,Fresh Produce/Cut Salad,21.13,Ambient,21.13,0.83,10.0,9.62,0.0381,0
+PERISH_0435,Dairy/Paneer,22.49,Ambient,22.49,3.29,8.0,5.82,0.2727,0
+PERISH_0436,Fresh Produce/Cut Salad,25.77,Ambient,25.77,1.73,10.0,8.91,0.1092,0
+PERISH_0437,Fresh Produce/Cut Salad,20.43,Insulated Container,14.85,1.98,10.0,9.42,0.0584,0
+PERISH_0438,Bakery/Pastry,31.43,Insulated Container,27.4,2.88,24.0,23.02,0.0409,0
+PERISH_0439,Dairy/Paneer,30.72,Refrigerated Carrier,6.99,2.16,8.0,7.59,0.0518,0
+PERISH_0440,Fresh Produce/Cut Salad,19.08,Insulated Container,15.0,2.9,10.0,9.14,0.0864,0
+PERISH_0441,Fresh Produce/Cut Salad,18.86,Ambient,18.86,1.74,10.0,9.32,0.0682,0
+PERISH_0442,Fresh Produce/Cut Salad,34.36,Ambient,34.36,2.1,10.0,7.67,0.2329,0
+PERISH_0443,Fresh Produce/Cut Salad,32.66,Ambient,32.66,4.57,10.0,5.46,0.454,0
+PERISH_0444,Bakery/Pastry,23.95,Insulated Container,17.46,4.74,24.0,23.07,0.039,0
+PERISH_0445,Cooked Rice/Curry,33.22,Ambient,33.22,1.7,6.0,2.56,0.5729,0
+PERISH_0446,Cooked Rice/Curry,32.83,Ambient,32.83,7.11,6.0,0.0,1.0,1
+PERISH_0447,Bakery/Pastry,26.03,Ambient,26.03,6.5,24.0,21.94,0.0859,0
+PERISH_0448,Dairy/Paneer,32.85,Insulated Container,27.1,6.61,8.0,1.82,0.7721,0
+PERISH_0449,Cooked Meat/Biryani,28.77,Insulated Container,22.41,4.43,5.0,0.85,0.8307,0
+PERISH_0450,Fresh Produce/Cut Salad,32.91,Refrigerated Carrier,5.47,2.02,10.0,9.71,0.0295,0
+PERISH_0451,Bakery/Pastry,33.13,Ambient,33.13,6.81,24.0,20.86,0.1307,0
+PERISH_0452,Bakery/Pastry,37.93,Ambient,37.93,3.26,24.0,22.09,0.0797,0
+PERISH_0453,Fresh Produce/Cut Salad,33.61,Ambient,33.61,2.13,10.0,7.75,0.225,0
+PERISH_0454,Cooked Meat/Biryani,18.04,Ambient,18.04,1.84,5.0,3.88,0.2245,0
+PERISH_0455,Fresh Produce/Cut Salad,21.63,Ambient,21.63,3.41,10.0,8.38,0.1623,0
+PERISH_0456,Fresh Produce/Cut Salad,28.2,Ambient,28.2,5.93,10.0,5.59,0.4405,0
+PERISH_0457,Dairy/Paneer,29.23,Insulated Container,23.52,4.7,8.0,4.63,0.4213,0
+PERISH_0458,Dairy/Paneer,30.04,Ambient,30.04,0.67,8.0,7.22,0.0972,0
+PERISH_0459,Bakery/Pastry,19.17,Insulated Container,13.34,3.01,24.0,23.53,0.0195,0
+PERISH_0460,Fresh Produce/Cut Salad,28.35,Ambient,28.35,3.8,10.0,7.15,0.2853,0
+PERISH_0461,Cooked Rice/Curry,26.68,Ambient,26.68,1.16,6.0,4.65,0.2248,0
+PERISH_0462,Bakery/Pastry,34.03,Insulated Container,29.83,6.25,24.0,21.58,0.101,0
+PERISH_0463,Cooked Rice/Curry,26.42,Insulated Container,22.95,5.27,6.0,1.6,0.7328,0
+PERISH_0464,Fresh Produce/Cut Salad,25.68,Ambient,25.68,4.79,10.0,6.99,0.3008,0
+PERISH_0465,Cooked Rice/Curry,29.31,Ambient,29.31,7.85,6.0,0.0,1.0,1
+PERISH_0466,Bakery/Pastry,18.48,Ambient,18.48,6.74,24.0,22.59,0.0587,0
+PERISH_0467,Cooked Rice/Curry,36.59,Ambient,36.59,6.37,6.0,0.0,1.0,1
+PERISH_0468,Bakery/Pastry,26.59,Insulated Container,22.85,7.05,24.0,22.12,0.0783,0
+PERISH_0469,Cooked Rice/Curry,26.7,Insulated Container,21.18,7.53,6.0,0.64,0.8929,0
+PERISH_0470,Dairy/Paneer,36.19,Ambient,36.19,6.35,8.0,0.0,1.0,1
+PERISH_0471,Cooked Rice/Curry,21.18,Ambient,21.18,5.08,6.0,2.39,0.6019,0
+PERISH_0472,Fresh Produce/Cut Salad,31.14,Ambient,31.14,7.67,10.0,3.08,0.6917,0
+PERISH_0473,Fresh Produce/Cut Salad,18.89,Ambient,18.89,0.77,10.0,9.7,0.0304,0
+PERISH_0474,Fresh Produce/Cut Salad,33.74,Ambient,33.74,7.81,10.0,1.67,0.8326,0
+PERISH_0475,Dairy/Paneer,34.9,Ambient,34.9,2.51,8.0,3.9,0.5122,0
+PERISH_0476,Fresh Produce/Cut Salad,18.67,Refrigerated Carrier,4.56,0.97,10.0,9.87,0.0132,0
+PERISH_0477,Fresh Produce/Cut Salad,24.3,Ambient,24.3,6.29,10.0,6.4,0.3599,0
+PERISH_0478,Dairy/Paneer,32.65,Ambient,32.65,4.61,8.0,1.57,0.8034,0
+PERISH_0479,Cooked Meat/Biryani,19.05,Ambient,19.05,3.64,5.0,2.54,0.4915,0
+PERISH_0480,Cooked Rice/Curry,27.89,Ambient,27.89,7.85,6.0,0.0,1.0,1
+PERISH_0481,Dairy/Paneer,21.82,Ambient,21.82,3.04,8.0,6.09,0.2392,0
+PERISH_0482,Cooked Meat/Biryani,30.17,Ambient,30.17,3.12,5.0,0.0,1.0,1
+PERISH_0483,Dairy/Paneer,32.4,Ambient,32.4,3.63,8.0,3.02,0.6221,0
+PERISH_0484,Cooked Rice/Curry,28.47,Insulated Container,22.58,1.36,6.0,4.9,0.1829,0
+PERISH_0485,Cooked Rice/Curry,33.83,Insulated Container,29.93,4.62,6.0,0.0,1.0,1
+PERISH_0486,Dairy/Paneer,27.69,Refrigerated Carrier,7.4,1.74,8.0,7.65,0.0433,0
+PERISH_0487,Dairy/Paneer,19.95,Ambient,19.95,6.96,8.0,4.2,0.4753,0
+PERISH_0488,Fresh Produce/Cut Salad,19.25,Insulated Container,14.41,4.34,10.0,8.76,0.124,0
+PERISH_0489,Bakery/Pastry,33.73,Ambient,33.73,2.01,24.0,23.05,0.0398,0
+PERISH_0490,Fresh Produce/Cut Salad,28.9,Insulated Container,25.83,6.19,10.0,6.07,0.3925,0
+PERISH_0491,Cooked Meat/Biryani,31.19,Ambient,31.19,1.71,5.0,1.35,0.73,0
+PERISH_0492,Cooked Meat/Biryani,27.02,Insulated Container,23.92,7.89,5.0,0.0,1.0,1
+PERISH_0493,Cooked Rice/Curry,19.88,Ambient,19.88,3.08,6.0,4.05,0.3245,0
+PERISH_0494,Dairy/Paneer,27.96,Insulated Container,21.67,1.29,8.0,7.2,0.1005,0
+PERISH_0495,Dairy/Paneer,19.87,Ambient,19.87,3.81,8.0,5.93,0.2582,0
+PERISH_0496,Fresh Produce/Cut Salad,28.47,Insulated Container,23.16,2.65,10.0,8.6,0.1404,0
+PERISH_0497,Cooked Meat/Biryani,24.25,Ambient,24.25,5.32,5.0,0.0,1.0,1
+PERISH_0498,Dairy/Paneer,21.16,Insulated Container,16.89,5.72,8.0,5.54,0.3076,0
+PERISH_0499,Bakery/Pastry,25.26,Ambient,25.26,7.23,24.0,21.8,0.0917,0
+PERISH_0500,Cooked Rice/Curry,29.96,Ambient,29.96,0.75,6.0,4.85,0.1921,0
+PERISH_0501,Fresh Produce/Cut Salad,34.41,Insulated Container,27.54,2.85,10.0,7.97,0.2026,0
+PERISH_0502,Bakery/Pastry,35.65,Ambient,35.65,6.53,24.0,20.58,0.1423,0
+PERISH_0503,Cooked Rice/Curry,26.36,Insulated Container,20.82,7.88,6.0,0.57,0.9044,0
+PERISH_0504,Fresh Produce/Cut Salad,37.94,Insulated Container,34.42,7.85,10.0,1.26,0.8736,0
+PERISH_0505,Cooked Meat/Biryani,29.2,Insulated Container,22.63,4.46,5.0,0.73,0.8531,0
+PERISH_0506,Cooked Meat/Biryani,37.47,Ambient,37.47,3.03,5.0,0.0,1.0,1
+PERISH_0507,Dairy/Paneer,20.21,Refrigerated Carrier,7.61,6.2,8.0,6.75,0.1567,0
+PERISH_0508,Fresh Produce/Cut Salad,27.19,Ambient,27.19,3.18,10.0,7.79,0.2212,0
+PERISH_0509,Bakery/Pastry,35.6,Ambient,35.6,4.44,24.0,21.68,0.0966,0
+PERISH_0510,Fresh Produce/Cut Salad,34.52,Ambient,34.52,1.25,10.0,8.59,0.1405,0
+PERISH_0511,Fresh Produce/Cut Salad,36.11,Ambient,36.11,6.05,10.0,2.51,0.7488,0
+PERISH_0512,Bakery/Pastry,31.02,Ambient,31.02,5.16,24.0,21.87,0.0887,0
+PERISH_0513,Cooked Meat/Biryani,34.12,Ambient,34.12,6.83,5.0,0.0,1.0,1
+PERISH_0514,Cooked Rice/Curry,20.53,Ambient,20.53,5.57,6.0,2.26,0.6227,0
+PERISH_0515,Fresh Produce/Cut Salad,31.63,Insulated Container,24.67,1.75,10.0,8.97,0.1029,0
+PERISH_0516,Bakery/Pastry,31.88,Ambient,31.88,4.34,24.0,22.12,0.0782,0
+PERISH_0517,Cooked Meat/Biryani,18.66,Insulated Container,11.91,2.78,5.0,4.09,0.1824,0
+PERISH_0518,Fresh Produce/Cut Salad,22.66,Ambient,22.66,6.56,10.0,6.65,0.3352,0
+PERISH_0519,Dairy/Paneer,31.02,Ambient,31.02,7.06,8.0,0.0,1.0,1
+PERISH_0520,Bakery/Pastry,20.22,Ambient,20.22,3.85,24.0,23.11,0.037,0
+PERISH_0521,Fresh Produce/Cut Salad,25.63,Ambient,25.63,1.47,10.0,9.08,0.0918,0
+PERISH_0522,Bakery/Pastry,26.45,Insulated Container,19.78,0.82,24.0,23.82,0.0076,0
+PERISH_0523,Cooked Rice/Curry,23.84,Insulated Container,17.62,7.33,6.0,2.23,0.6283,0
+PERISH_0524,Fresh Produce/Cut Salad,37.64,Ambient,37.64,5.16,10.0,2.97,0.703,0
+PERISH_0525,Fresh Produce/Cut Salad,34.59,Insulated Container,31.14,2.61,10.0,7.65,0.2354,0
+PERISH_0526,Cooked Meat/Biryani,28.81,Ambient,28.81,1.22,5.0,2.9,0.4197,0
+PERISH_0527,Cooked Rice/Curry,27.38,Ambient,27.38,2.76,6.0,2.6,0.5658,0
+PERISH_0528,Bakery/Pastry,22.53,Ambient,22.53,5.98,24.0,22.43,0.0653,0
+PERISH_0529,Bakery/Pastry,36.06,Insulated Container,30.69,6.89,24.0,21.2,0.1165,0
+PERISH_0530,Cooked Rice/Curry,37.78,Ambient,37.78,5.2,6.0,0.0,1.0,1
+PERISH_0531,Cooked Rice/Curry,23.71,Ambient,23.71,3.72,6.0,2.68,0.5529,0
+PERISH_0532,Dairy/Paneer,29.47,Ambient,29.47,5.44,8.0,1.96,0.755,0
+PERISH_0533,Cooked Meat/Biryani,29.98,Ambient,29.98,1.36,5.0,2.4,0.5198,0
+PERISH_0534,Cooked Meat/Biryani,18.65,Ambient,18.65,7.01,5.0,0.45,0.9108,0
+PERISH_0535,Cooked Rice/Curry,18.5,Ambient,18.5,5.71,6.0,2.82,0.5305,0
+PERISH_0536,Fresh Produce/Cut Salad,27.29,Ambient,27.29,1.53,10.0,8.93,0.1071,0
+PERISH_0537,Fresh Produce/Cut Salad,26.87,Insulated Container,21.5,5.05,10.0,7.61,0.2386,0
+PERISH_0538,Cooked Meat/Biryani,30.79,Ambient,30.79,5.57,5.0,0.0,1.0,1
+PERISH_0539,Fresh Produce/Cut Salad,25.69,Insulated Container,18.89,4.16,10.0,8.36,0.1635,0
+PERISH_0540,Dairy/Paneer,27.46,Ambient,27.46,7.88,8.0,0.44,0.9446,0
+PERISH_0541,Cooked Rice/Curry,18.06,Insulated Container,11.43,0.8,6.0,5.77,0.0381,0
+PERISH_0542,Bakery/Pastry,23.54,Ambient,23.54,7.79,24.0,21.84,0.0899,0
+PERISH_0543,Cooked Rice/Curry,30.45,Ambient,30.45,4.02,6.0,0.0,1.0,1
+PERISH_0544,Fresh Produce/Cut Salad,22.14,Ambient,22.14,4.37,10.0,7.84,0.2159,0
+PERISH_0545,Cooked Rice/Curry,22.38,Ambient,22.38,0.78,6.0,5.39,0.1024,0
+PERISH_0546,Dairy/Paneer,27.26,Ambient,27.26,3.79,8.0,4.42,0.4476,0
+PERISH_0547,Dairy/Paneer,23.87,Ambient,23.87,7.49,8.0,2.49,0.6882,0
+PERISH_0548,Cooked Meat/Biryani,23.69,Ambient,23.69,6.64,5.0,0.0,1.0,1
+PERISH_0549,Bakery/Pastry,28.15,Ambient,28.15,7.06,24.0,21.49,0.1044,0
+PERISH_0550,Bakery/Pastry,18.9,Refrigerated Carrier,4.66,3.88,24.0,23.64,0.0149,0
+PERISH_0551,Fresh Produce/Cut Salad,32.6,Insulated Container,28.56,7.12,10.0,4.58,0.5419,0
+PERISH_0552,Cooked Meat/Biryani,24.19,Refrigerated Carrier,7.28,6.68,5.0,3.65,0.2692,0
+PERISH_0553,Cooked Rice/Curry,30.73,Ambient,30.73,0.88,6.0,4.55,0.2414,0
+PERISH_0554,Cooked Rice/Curry,30.08,Ambient,30.08,5.65,6.0,0.0,1.0,1
+PERISH_0555,Cooked Rice/Curry,27.12,Ambient,27.12,3.27,6.0,2.07,0.6557,0
+PERISH_0556,Fresh Produce/Cut Salad,28.99,Ambient,28.99,7.25,10.0,4.32,0.568,0
+PERISH_0557,Bakery/Pastry,25.1,Insulated Container,19.38,7.56,24.0,22.34,0.0693,0
+PERISH_0558,Dairy/Paneer,35.76,Ambient,35.76,4.99,8.0,0.0,1.0,1
+PERISH_0559,Bakery/Pastry,36.27,Insulated Container,30.37,5.09,24.0,21.97,0.0847,0
+PERISH_0560,Bakery/Pastry,32.82,Insulated Container,25.85,4.47,24.0,22.59,0.0586,0
+PERISH_0561,Dairy/Paneer,18.23,Ambient,18.23,3.67,8.0,6.25,0.219,0
+PERISH_0562,Cooked Rice/Curry,19.69,Refrigerated Carrier,7.23,3.5,6.0,5.34,0.1106,0
+PERISH_0563,Cooked Rice/Curry,32.58,Insulated Container,26.81,5.39,6.0,0.0,1.0,1
+PERISH_0564,Dairy/Paneer,26.08,Ambient,26.08,1.08,8.0,7.06,0.1172,0
+PERISH_0565,Dairy/Paneer,29.81,Ambient,29.81,2.2,8.0,5.5,0.3124,0
+PERISH_0566,Bakery/Pastry,35.15,Ambient,35.15,7.37,24.0,20.24,0.1568,0
+PERISH_0567,Bakery/Pastry,29.64,Insulated Container,23.82,3.28,24.0,23.08,0.0385,0
+PERISH_0568,Cooked Rice/Curry,28.52,Ambient,28.52,4.34,6.0,0.11,0.9814,0
+PERISH_0569,Fresh Produce/Cut Salad,18.9,Refrigerated Carrier,5.36,6.21,10.0,9.1,0.0899,0
+PERISH_0570,Dairy/Paneer,30.92,Ambient,30.92,5.28,8.0,1.5,0.8126,0
+PERISH_0571,Bakery/Pastry,26.19,Insulated Container,20.77,2.83,24.0,23.33,0.0281,0
+PERISH_0572,Dairy/Paneer,34.83,Ambient,34.83,4.85,8.0,0.12,0.9853,0
+PERISH_0573,Fresh Produce/Cut Salad,21.35,Ambient,21.35,7.79,10.0,6.36,0.364,0
+PERISH_0574,Bakery/Pastry,28.64,Ambient,28.64,1.52,24.0,23.45,0.0231,0
+PERISH_0575,Bakery/Pastry,25.76,Ambient,25.76,1.7,24.0,23.47,0.0221,0
+PERISH_0576,Bakery/Pastry,20.94,Ambient,20.94,4.16,24.0,23.0,0.0416,0
+PERISH_0577,Dairy/Paneer,20.32,Ambient,20.32,7.67,8.0,3.69,0.5385,0
+PERISH_0578,Fresh Produce/Cut Salad,37.9,Ambient,37.9,4.59,10.0,3.64,0.6357,0
+PERISH_0579,Bakery/Pastry,37.22,Ambient,37.22,3.42,24.0,22.06,0.0807,0
+PERISH_0580,Fresh Produce/Cut Salad,37.6,Ambient,37.6,4.08,10.0,4.45,0.5553,0
+PERISH_0581,Cooked Meat/Biryani,33.24,Ambient,33.24,6.75,5.0,0.0,1.0,1
+PERISH_0582,Dairy/Paneer,34.54,Ambient,34.54,5.82,8.0,0.0,1.0,1
+PERISH_0583,Cooked Meat/Biryani,24.85,Refrigerated Carrier,6.23,2.53,5.0,4.55,0.091,0
+PERISH_0584,Bakery/Pastry,21.3,Refrigerated Carrier,4.6,4.87,24.0,23.55,0.0186,0
+PERISH_0585,Dairy/Paneer,27.78,Refrigerated Carrier,7.52,3.51,8.0,7.29,0.0882,0
+PERISH_0586,Cooked Rice/Curry,33.85,Insulated Container,30.26,3.96,6.0,0.0,1.0,1
+PERISH_0587,Cooked Meat/Biryani,27.51,Ambient,27.51,4.57,5.0,0.0,1.0,1
+PERISH_0588,Bakery/Pastry,36.19,Ambient,36.19,5.92,24.0,20.82,0.1326,0
+PERISH_0589,Fresh Produce/Cut Salad,18.76,Ambient,18.76,6.09,10.0,7.62,0.2376,0
+PERISH_0590,Cooked Meat/Biryani,33.88,Insulated Container,27.11,2.57,5.0,1.24,0.7515,0
+PERISH_0591,Cooked Rice/Curry,36.98,Ambient,36.98,4.35,6.0,0.0,1.0,1
+PERISH_0592,Fresh Produce/Cut Salad,35.27,Ambient,35.27,4.92,10.0,4.23,0.5774,0
+PERISH_0593,Bakery/Pastry,22.06,Ambient,22.06,6.21,24.0,22.41,0.0662,0
+PERISH_0594,Bakery/Pastry,36.37,Insulated Container,29.8,3.22,24.0,22.75,0.0519,0
+PERISH_0595,Bakery/Pastry,26.15,Insulated Container,20.86,6.71,24.0,22.4,0.0668,0
+PERISH_0596,Cooked Meat/Biryani,27.53,Ambient,27.53,7.97,5.0,0.0,1.0,1
+PERISH_0597,Cooked Meat/Biryani,26.78,Insulated Container,23.53,6.85,5.0,0.0,1.0,1
+PERISH_0598,Bakery/Pastry,26.97,Insulated Container,20.26,4.33,24.0,23.0,0.0417,0
+PERISH_0599,Dairy/Paneer,27.54,Insulated Container,21.77,5.66,8.0,4.45,0.4436,0
+PERISH_0600,Dairy/Paneer,30.65,Insulated Container,26.32,5.33,8.0,3.3,0.588,0
+PERISH_0601,Bakery/Pastry,22.21,Ambient,22.21,7.68,24.0,22.02,0.0825,0
+PERISH_0602,Bakery/Pastry,22.01,Ambient,22.01,7.96,24.0,21.97,0.0845,0
+PERISH_0603,Bakery/Pastry,32.76,Insulated Container,29.19,6.76,24.0,21.47,0.1056,0
+PERISH_0604,Cooked Meat/Biryani,34.44,Insulated Container,28.64,6.57,5.0,0.0,1.0,1
+PERISH_0605,Cooked Rice/Curry,32.46,Insulated Container,29.36,2.6,6.0,2.2,0.6332,0
+PERISH_0606,Bakery/Pastry,24.98,Insulated Container,18.19,1.33,24.0,23.73,0.0114,0
+PERISH_0607,Dairy/Paneer,18.12,Insulated Container,12.39,1.26,8.0,7.62,0.0472,0
+PERISH_0608,Cooked Rice/Curry,28.01,Insulated Container,24.81,6.46,6.0,0.0,1.0,1
+PERISH_0609,Dairy/Paneer,32.2,Ambient,32.2,5.5,8.0,0.57,0.9284,0
+PERISH_0610,Dairy/Paneer,23.62,Refrigerated Carrier,5.62,6.53,8.0,6.88,0.1396,0
+PERISH_0611,Bakery/Pastry,18.44,Insulated Container,13.24,4.87,24.0,23.25,0.0314,0
+PERISH_0612,Cooked Meat/Biryani,18.67,Ambient,18.67,2.11,5.0,3.63,0.2745,0
+PERISH_0613,Cooked Rice/Curry,20.46,Ambient,20.46,7.16,6.0,1.22,0.796,0
+PERISH_0614,Dairy/Paneer,29.72,Ambient,29.72,5.19,8.0,2.14,0.7327,0
+PERISH_0615,Dairy/Paneer,22.84,Insulated Container,16.62,5.85,8.0,5.53,0.3083,0
+PERISH_0616,Fresh Produce/Cut Salad,20.86,Ambient,20.86,6.32,10.0,7.15,0.2852,0
+PERISH_0617,Dairy/Paneer,20.68,Ambient,20.68,5.22,8.0,4.99,0.3767,0
+PERISH_0618,Fresh Produce/Cut Salad,26.05,Ambient,26.05,1.27,10.0,9.18,0.0818,0
+PERISH_0619,Cooked Meat/Biryani,18.94,Insulated Container,15.69,2.57,5.0,3.76,0.2483,0
+PERISH_0620,Dairy/Paneer,27.34,Refrigerated Carrier,4.33,3.05,8.0,7.53,0.0585,0
+PERISH_0621,Fresh Produce/Cut Salad,20.04,Ambient,20.04,3.2,10.0,8.63,0.1365,0
+PERISH_0622,Bakery/Pastry,35.33,Refrigerated Carrier,7.77,4.79,24.0,23.47,0.0223,0
+PERISH_0623,Bakery/Pastry,36.2,Refrigerated Carrier,4.36,3.33,24.0,23.7,0.0125,0
+PERISH_0624,Dairy/Paneer,18.85,Refrigerated Carrier,7.38,4.73,8.0,7.06,0.1175,0
+PERISH_0625,Dairy/Paneer,20.78,Insulated Container,17.05,2.41,8.0,6.95,0.1311,0
+PERISH_0626,Fresh Produce/Cut Salad,20.59,Refrigerated Carrier,5.08,5.57,10.0,9.21,0.0788,0
+PERISH_0627,Fresh Produce/Cut Salad,33.64,Ambient,33.64,5.33,10.0,4.36,0.5644,0
+PERISH_0628,Cooked Meat/Biryani,27.97,Insulated Container,23.07,3.39,5.0,1.62,0.6764,0
+PERISH_0629,Dairy/Paneer,30.69,Ambient,30.69,6.28,8.0,0.39,0.9515,0
+PERISH_0630,Cooked Rice/Curry,21.72,Ambient,21.72,4.64,6.0,2.53,0.5778,0
+PERISH_0631,Dairy/Paneer,22.24,Ambient,22.24,5.43,8.0,4.47,0.4413,0
+PERISH_0632,Cooked Rice/Curry,33.92,Ambient,33.92,6.16,6.0,0.0,1.0,1
+PERISH_0633,Cooked Rice/Curry,20.73,Insulated Container,16.47,5.39,6.0,3.51,0.4148,0
+PERISH_0634,Fresh Produce/Cut Salad,19.04,Ambient,19.04,5.62,10.0,7.77,0.2234,0
+PERISH_0635,Cooked Rice/Curry,35.8,Ambient,35.8,2.66,6.0,0.0,1.0,1
+PERISH_0636,Cooked Rice/Curry,34.47,Ambient,34.47,6.37,6.0,0.0,1.0,1
+PERISH_0637,Cooked Meat/Biryani,31.76,Refrigerated Carrier,7.35,2.31,5.0,4.53,0.094,0
+PERISH_0638,Cooked Rice/Curry,20.49,Ambient,20.49,3.6,6.0,3.59,0.4013,0
+PERISH_0639,Cooked Rice/Curry,36.12,Insulated Container,29.61,2.5,6.0,2.27,0.6212,0
+PERISH_0640,Dairy/Paneer,28.38,Ambient,28.38,5.58,8.0,2.27,0.7158,0
+PERISH_0641,Fresh Produce/Cut Salad,23.35,Ambient,23.35,2.15,10.0,8.85,0.1152,0
+PERISH_0642,Fresh Produce/Cut Salad,20.51,Insulated Container,14.28,0.63,10.0,9.82,0.0177,0
+PERISH_0643,Dairy/Paneer,21.63,Ambient,21.63,3.77,8.0,5.66,0.2924,0
+PERISH_0644,Cooked Rice/Curry,33.46,Ambient,33.46,4.38,6.0,0.0,1.0,1
+PERISH_0645,Fresh Produce/Cut Salad,18.03,Insulated Container,11.13,2.75,10.0,9.38,0.0616,0
+PERISH_0646,Bakery/Pastry,18.47,Insulated Container,12.35,7.24,24.0,22.94,0.0443,0
+PERISH_0647,Cooked Meat/Biryani,25.96,Ambient,25.96,2.77,5.0,1.36,0.7284,0
+PERISH_0648,Cooked Rice/Curry,36.75,Ambient,36.75,5.02,6.0,0.0,1.0,1
+PERISH_0649,Fresh Produce/Cut Salad,27.48,Refrigerated Carrier,7.77,0.93,10.0,9.84,0.0163,0
+PERISH_0650,Cooked Meat/Biryani,28.61,Insulated Container,23.37,5.38,5.0,0.0,1.0,1
+PERISH_0651,Cooked Rice/Curry,22.1,Insulated Container,15.52,5.94,6.0,3.49,0.4184,0
+PERISH_0652,Cooked Rice/Curry,33.63,Ambient,33.63,4.84,6.0,0.0,1.0,1
+PERISH_0653,Cooked Meat/Biryani,28.55,Ambient,28.55,7.3,5.0,0.0,1.0,1
+PERISH_0654,Bakery/Pastry,23.2,Refrigerated Carrier,5.16,3.09,24.0,23.71,0.0122,0
+PERISH_0655,Fresh Produce/Cut Salad,28.78,Insulated Container,23.02,0.95,10.0,9.5,0.05,0
+PERISH_0656,Dairy/Paneer,18.16,Ambient,18.16,5.23,8.0,5.51,0.3107,0
+PERISH_0657,Cooked Rice/Curry,37.16,Ambient,37.16,4.47,6.0,0.0,1.0,1
+PERISH_0658,Cooked Meat/Biryani,36.98,Insulated Container,30.27,7.72,5.0,0.0,1.0,1
+PERISH_0659,Dairy/Paneer,28.94,Ambient,28.94,1.85,8.0,6.02,0.2473,0
+PERISH_0660,Bakery/Pastry,21.31,Ambient,21.31,3.84,24.0,23.06,0.0392,0
+PERISH_0661,Bakery/Pastry,31.49,Refrigerated Carrier,6.11,1.53,24.0,23.85,0.0064,0
+PERISH_0662,Fresh Produce/Cut Salad,31.18,Insulated Container,26.19,1.32,10.0,9.14,0.0856,0
+PERISH_0663,Bakery/Pastry,37.62,Ambient,37.62,4.77,24.0,21.24,0.1149,0
+PERISH_0664,Cooked Rice/Curry,36.39,Ambient,36.39,1.82,6.0,1.22,0.7963,0
+PERISH_0665,Dairy/Paneer,37.62,Insulated Container,30.99,1.93,8.0,5.61,0.2982,0
+PERISH_0666,Dairy/Paneer,31.97,Refrigerated Carrier,7.87,3.46,8.0,7.28,0.0896,0
+PERISH_0667,Cooked Meat/Biryani,35.08,Ambient,35.08,6.3,5.0,0.0,1.0,1
+PERISH_0668,Cooked Rice/Curry,27.16,Refrigerated Carrier,7.05,6.36,6.0,4.81,0.1977,0
+PERISH_0669,Cooked Meat/Biryani,27.98,Ambient,27.98,0.59,5.0,4.06,0.1875,0
+PERISH_0670,Cooked Meat/Biryani,25.54,Insulated Container,22.36,4.64,5.0,0.68,0.8649,0
+PERISH_0671,Dairy/Paneer,24.43,Insulated Container,21.05,6.86,8.0,3.93,0.5094,0
+PERISH_0672,Cooked Meat/Biryani,22.92,Insulated Container,19.91,3.52,5.0,2.41,0.5176,0
+PERISH_0673,Fresh Produce/Cut Salad,23.78,Refrigerated Carrier,7.97,3.48,10.0,9.38,0.0616,0
+PERISH_0674,Cooked Rice/Curry,33.22,Ambient,33.22,3.29,6.0,0.0,1.0,1
+PERISH_0675,Cooked Meat/Biryani,18.65,Ambient,18.65,0.93,5.0,4.39,0.1211,0
+PERISH_0676,Dairy/Paneer,25.14,Ambient,25.14,6.41,8.0,2.82,0.6475,0
+PERISH_0677,Fresh Produce/Cut Salad,29.48,Insulated Container,22.87,3.62,10.0,8.12,0.1877,0
+PERISH_0678,Dairy/Paneer,36.36,Ambient,36.36,1.26,8.0,5.72,0.2854,0
+PERISH_0679,Bakery/Pastry,33.04,Refrigerated Carrier,4.59,2.22,24.0,23.8,0.0085,0
+PERISH_0680,Cooked Meat/Biryani,22.5,Insulated Container,17.24,3.74,5.0,2.89,0.4217,0
+PERISH_0681,Cooked Meat/Biryani,28.33,Ambient,28.33,6.19,5.0,0.0,1.0,1
+PERISH_0682,Fresh Produce/Cut Salad,26.6,Insulated Container,22.0,7.28,10.0,6.44,0.3557,0
+PERISH_0683,Fresh Produce/Cut Salad,34.46,Ambient,34.46,7.17,10.0,2.0,0.7998,0
+PERISH_0684,Cooked Meat/Biryani,29.82,Ambient,29.82,1.9,5.0,1.43,0.7133,0
+PERISH_0685,Fresh Produce/Cut Salad,30.72,Ambient,30.72,3.23,10.0,7.16,0.2836,0
+PERISH_0686,Bakery/Pastry,28.14,Insulated Container,21.8,3.57,24.0,23.1,0.0375,0
+PERISH_0687,Cooked Meat/Biryani,32.53,Ambient,32.53,6.3,5.0,0.0,1.0,1
+PERISH_0688,Fresh Produce/Cut Salad,21.03,Ambient,21.03,7.07,10.0,6.77,0.3231,0
+PERISH_0689,Fresh Produce/Cut Salad,26.5,Ambient,26.5,0.78,10.0,9.48,0.0519,0
+PERISH_0690,Cooked Rice/Curry,18.0,Ambient,18.0,3.62,6.0,4.07,0.3216,0
+PERISH_0691,Cooked Meat/Biryani,32.46,Ambient,32.46,2.0,5.0,0.21,0.9586,0
+PERISH_0692,Cooked Meat/Biryani,24.08,Ambient,24.08,2.23,5.0,2.55,0.4899,0
+PERISH_0693,Fresh Produce/Cut Salad,37.34,Insulated Container,31.37,2.18,10.0,8.0,0.1997,0
+PERISH_0694,Cooked Meat/Biryani,33.18,Insulated Container,26.91,5.07,5.0,0.0,1.0,1
+PERISH_0695,Bakery/Pastry,23.43,Ambient,23.43,1.44,24.0,23.6,0.0165,0
+PERISH_0696,Fresh Produce/Cut Salad,37.7,Ambient,37.7,6.16,10.0,1.58,0.842,0
+PERISH_0697,Cooked Meat/Biryani,20.99,Ambient,20.99,3.36,5.0,2.26,0.548,0
+PERISH_0698,Dairy/Paneer,32.19,Insulated Container,26.85,1.75,8.0,6.39,0.2012,0
+PERISH_0699,Bakery/Pastry,30.57,Ambient,30.57,4.11,24.0,22.34,0.0691,0
+PERISH_0700,Fresh Produce/Cut Salad,30.64,Ambient,30.64,1.47,10.0,8.71,0.1287,0
+PERISH_0701,Cooked Rice/Curry,28.28,Ambient,28.28,4.32,6.0,0.26,0.9568,0
+PERISH_0702,Cooked Rice/Curry,26.98,Ambient,26.98,1.69,6.0,3.99,0.3353,0
+PERISH_0703,Bakery/Pastry,34.07,Ambient,34.07,1.42,24.0,23.32,0.0285,0
+PERISH_0704,Cooked Meat/Biryani,35.23,Insulated Container,31.45,2.56,5.0,0.0,1.0,1
+PERISH_0705,Cooked Meat/Biryani,22.27,Ambient,22.27,5.49,5.0,0.0,1.0,1
+PERISH_0706,Cooked Rice/Curry,32.02,Ambient,32.02,5.95,6.0,0.0,1.0,1
+PERISH_0707,Cooked Rice/Curry,24.24,Ambient,24.24,4.12,6.0,2.15,0.6419,0
+PERISH_0708,Fresh Produce/Cut Salad,25.69,Insulated Container,22.64,0.69,10.0,9.65,0.0352,0
+PERISH_0709,Dairy/Paneer,30.32,Ambient,30.32,6.82,8.0,0.0,1.0,1
+PERISH_0710,Bakery/Pastry,28.02,Ambient,28.02,5.8,24.0,21.96,0.0852,0
+PERISH_0711,Bakery/Pastry,26.59,Ambient,26.59,2.82,24.0,23.08,0.0384,0
+PERISH_0712,Cooked Meat/Biryani,37.23,Refrigerated Carrier,4.91,5.86,5.0,4.09,0.1827,0
+PERISH_0713,Bakery/Pastry,35.31,Ambient,35.31,1.68,24.0,23.14,0.036,0
+PERISH_0714,Dairy/Paneer,35.43,Insulated Container,31.43,5.55,8.0,0.92,0.8856,0
+PERISH_0715,Bakery/Pastry,35.01,Insulated Container,31.02,7.86,24.0,20.75,0.1353,0
+PERISH_0716,Fresh Produce/Cut Salad,21.74,Ambient,21.74,0.65,10.0,9.69,0.0311,0
+PERISH_0717,Cooked Meat/Biryani,25.06,Ambient,25.06,5.16,5.0,0.0,1.0,1
+PERISH_0718,Cooked Rice/Curry,35.56,Ambient,35.56,5.04,6.0,0.0,1.0,1
+PERISH_0719,Cooked Rice/Curry,23.72,Insulated Container,19.39,3.75,6.0,3.74,0.3774,0
+PERISH_0720,Dairy/Paneer,22.11,Refrigerated Carrier,7.14,3.36,8.0,7.35,0.0817,0
+PERISH_0721,Bakery/Pastry,33.71,Refrigerated Carrier,5.3,5.01,24.0,23.52,0.02,0
+PERISH_0722,Dairy/Paneer,36.29,Ambient,36.29,0.59,8.0,6.95,0.1317,0
+PERISH_0723,Dairy/Paneer,21.59,Ambient,21.59,7.78,8.0,3.19,0.6017,0
+PERISH_0724,Cooked Rice/Curry,32.76,Ambient,32.76,5.78,6.0,0.0,1.0,1
+PERISH_0725,Bakery/Pastry,28.39,Insulated Container,23.33,1.06,24.0,23.71,0.012,0
+PERISH_0726,Bakery/Pastry,23.37,Insulated Container,16.5,2.66,24.0,23.5,0.0207,0
+PERISH_0727,Bakery/Pastry,29.91,Refrigerated Carrier,4.27,1.79,24.0,23.84,0.0067,0
+PERISH_0728,Cooked Rice/Curry,19.84,Insulated Container,14.25,4.99,6.0,4.13,0.312,0
+PERISH_0729,Cooked Meat/Biryani,18.3,Ambient,18.3,7.74,5.0,0.15,0.9705,0
+PERISH_0730,Dairy/Paneer,27.01,Ambient,27.01,5.54,8.0,2.86,0.643,0
+PERISH_0731,Bakery/Pastry,23.42,Insulated Container,16.63,4.98,24.0,23.06,0.0391,0
+PERISH_0732,Dairy/Paneer,26.98,Ambient,26.98,5.09,8.0,3.28,0.5895,0
+PERISH_0733,Bakery/Pastry,35.66,Ambient,35.66,2.02,24.0,22.94,0.0441,0
+PERISH_0734,Dairy/Paneer,25.47,Insulated Container,20.93,0.88,8.0,7.48,0.0646,0
+PERISH_0735,Cooked Rice/Curry,28.84,Ambient,28.84,7.55,6.0,0.0,1.0,1
+PERISH_0736,Cooked Rice/Curry,34.8,Insulated Container,27.89,1.91,6.0,3.54,0.4103,0
+PERISH_0737,Cooked Rice/Curry,27.96,Ambient,27.96,6.07,6.0,0.0,1.0,1
+PERISH_0738,Fresh Produce/Cut Salad,32.97,Ambient,32.97,7.36,10.0,2.54,0.7464,0
+PERISH_0739,Fresh Produce/Cut Salad,26.69,Ambient,26.69,5.93,10.0,6.02,0.3983,0
+PERISH_0740,Fresh Produce/Cut Salad,30.27,Ambient,30.27,5.28,10.0,5.5,0.4498,0
+PERISH_0741,Fresh Produce/Cut Salad,22.08,Insulated Container,18.88,5.4,10.0,7.87,0.2125,0
+PERISH_0742,Fresh Produce/Cut Salad,18.27,Ambient,18.27,2.36,10.0,9.11,0.089,0
+PERISH_0743,Cooked Meat/Biryani,19.54,Ambient,19.54,7.33,5.0,0.0,1.0,1
+PERISH_0744,Dairy/Paneer,32.65,Insulated Container,29.33,5.05,8.0,2.45,0.6939,0
+PERISH_0745,Dairy/Paneer,35.7,Ambient,35.7,3.37,8.0,2.18,0.7279,0
+PERISH_0746,Cooked Meat/Biryani,33.74,Ambient,33.74,3.48,5.0,0.0,1.0,1
+PERISH_0747,Bakery/Pastry,28.43,Ambient,28.43,1.01,24.0,23.63,0.0152,0
+PERISH_0748,Cooked Rice/Curry,22.12,Ambient,22.12,6.5,6.0,0.97,0.8389,0
+PERISH_0749,Fresh Produce/Cut Salad,25.37,Insulated Container,19.22,7.22,10.0,7.09,0.2905,0
+PERISH_0750,Cooked Meat/Biryani,26.23,Insulated Container,19.89,7.05,5.0,0.0,1.0,1
+PERISH_0751,Fresh Produce/Cut Salad,28.7,Insulated Container,24.02,1.58,10.0,9.11,0.0889,0
+PERISH_0752,Bakery/Pastry,29.98,Ambient,29.98,2.01,24.0,23.21,0.0327,0
+PERISH_0753,Cooked Meat/Biryani,27.39,Ambient,27.39,0.71,5.0,3.93,0.214,0
+PERISH_0754,Cooked Rice/Curry,33.29,Insulated Container,29.25,3.57,6.0,0.84,0.8606,0
+PERISH_0755,Cooked Meat/Biryani,21.21,Ambient,21.21,1.03,5.0,4.14,0.1716,0
+PERISH_0756,Cooked Meat/Biryani,32.94,Insulated Container,28.15,5.9,5.0,0.0,1.0,1
+PERISH_0757,Fresh Produce/Cut Salad,23.78,Ambient,23.78,2.82,10.0,8.44,0.156,0
+PERISH_0758,Dairy/Paneer,28.71,Ambient,28.71,3.18,8.0,4.66,0.4173,0
+PERISH_0759,Fresh Produce/Cut Salad,35.45,Ambient,35.45,6.71,10.0,2.03,0.7973,0
+PERISH_0760,Cooked Meat/Biryani,24.53,Ambient,24.53,3.16,5.0,1.37,0.7252,0
+PERISH_0761,Cooked Rice/Curry,24.37,Ambient,24.37,7.28,6.0,0.0,1.0,1
+PERISH_0762,Cooked Meat/Biryani,28.06,Insulated Container,22.35,1.95,5.0,3.18,0.3642,0
+PERISH_0763,Cooked Rice/Curry,24.9,Ambient,24.9,3.96,6.0,2.07,0.6546,0
+PERISH_0764,Cooked Rice/Curry,21.21,Ambient,21.21,5.55,6.0,2.04,0.6601,0
+PERISH_0765,Fresh Produce/Cut Salad,22.59,Ambient,22.59,1.38,10.0,9.3,0.0703,0
+PERISH_0766,Cooked Meat/Biryani,32.37,Ambient,32.37,5.99,5.0,0.0,1.0,1
+PERISH_0767,Cooked Rice/Curry,24.9,Insulated Container,18.38,3.61,6.0,4.01,0.3313,0
+PERISH_0768,Dairy/Paneer,25.09,Ambient,25.09,1.29,8.0,6.96,0.1298,0
+PERISH_0769,Cooked Rice/Curry,22.24,Ambient,22.24,2.83,6.0,3.78,0.3694,0
+PERISH_0770,Bakery/Pastry,24.71,Ambient,24.71,6.12,24.0,22.19,0.0753,0
+PERISH_0771,Bakery/Pastry,29.14,Ambient,29.14,3.62,24.0,22.65,0.0564,0
+PERISH_0772,Bakery/Pastry,31.58,Insulated Container,27.76,3.59,24.0,22.75,0.052,0
+PERISH_0773,Dairy/Paneer,26.24,Insulated Container,21.11,7.03,8.0,3.81,0.5242,0
+PERISH_0774,Cooked Meat/Biryani,31.93,Refrigerated Carrier,5.76,4.22,5.0,4.28,0.1442,0
+PERISH_0775,Dairy/Paneer,28.25,Insulated Container,22.53,1.36,8.0,7.1,0.1128,0
+PERISH_0776,Dairy/Paneer,28.16,Ambient,28.16,3.64,8.0,4.32,0.4598,0
+PERISH_0777,Cooked Rice/Curry,35.15,Ambient,35.15,5.55,6.0,0.0,1.0,1
+PERISH_0778,Cooked Meat/Biryani,30.57,Ambient,30.57,5.66,5.0,0.0,1.0,1
+PERISH_0779,Cooked Rice/Curry,32.63,Insulated Container,27.77,5.73,6.0,0.0,1.0,1
+PERISH_0780,Cooked Rice/Curry,27.7,Insulated Container,22.9,3.0,6.0,3.51,0.4153,0
+PERISH_0781,Bakery/Pastry,34.41,Ambient,34.41,3.53,24.0,22.26,0.0724,0
+PERISH_0782,Bakery/Pastry,19.51,Insulated Container,12.91,3.41,24.0,23.48,0.0215,0
+PERISH_0783,Dairy/Paneer,19.34,Ambient,19.34,7.08,8.0,4.31,0.4608,0
+PERISH_0784,Cooked Rice/Curry,32.86,Ambient,32.86,6.86,6.0,0.0,1.0,1
+PERISH_0785,Cooked Rice/Curry,19.48,Insulated Container,14.75,3.32,6.0,4.7,0.2172,0
+PERISH_0786,Cooked Meat/Biryani,29.18,Ambient,29.18,2.91,5.0,0.0,1.0,1
+PERISH_0787,Bakery/Pastry,32.13,Ambient,32.13,3.31,24.0,22.55,0.0603,0
+PERISH_0788,Bakery/Pastry,31.13,Ambient,31.13,5.82,24.0,21.58,0.1006,0
+PERISH_0789,Bakery/Pastry,34.63,Ambient,34.63,6.82,24.0,20.61,0.1412,0
+PERISH_0790,Fresh Produce/Cut Salad,19.91,Ambient,19.91,1.28,10.0,9.46,0.054,0
+PERISH_0791,Fresh Produce/Cut Salad,33.33,Insulated Container,27.32,4.88,10.0,6.58,0.3421,0
+PERISH_0792,Dairy/Paneer,33.17,Ambient,33.17,0.61,8.0,7.12,0.1102,0
+PERISH_0793,Fresh Produce/Cut Salad,32.85,Ambient,32.85,1.77,10.0,8.21,0.1785,0
+PERISH_0794,Fresh Produce/Cut Salad,25.82,Ambient,25.82,1.69,10.0,8.93,0.1071,0
+PERISH_0795,Bakery/Pastry,26.66,Insulated Container,21.5,6.31,24.0,22.44,0.0651,0
+PERISH_0796,Dairy/Paneer,24.14,Insulated Container,19.59,3.61,8.0,6.08,0.2398,0
+PERISH_0797,Bakery/Pastry,21.71,Insulated Container,15.23,5.0,24.0,23.13,0.0362,0
+PERISH_0798,Dairy/Paneer,28.14,Ambient,28.14,1.91,8.0,6.07,0.2406,0
+PERISH_0799,Dairy/Paneer,20.67,Ambient,20.67,3.83,8.0,5.79,0.2762,0
+PERISH_0800,Cooked Rice/Curry,23.44,Ambient,23.44,5.69,6.0,1.04,0.8265,0
+PERISH_0801,Bakery/Pastry,30.73,Ambient,30.73,2.93,24.0,22.81,0.0497,0
+PERISH_0802,Fresh Produce/Cut Salad,27.26,Insulated Container,20.97,2.59,10.0,8.82,0.1178,0
+PERISH_0803,Dairy/Paneer,31.24,Insulated Container,25.2,6.61,8.0,2.63,0.6709,0
+PERISH_0804,Fresh Produce/Cut Salad,33.47,Ambient,33.47,6.11,10.0,3.6,0.64,0
+PERISH_0805,Cooked Rice/Curry,27.28,Ambient,27.28,2.48,6.0,2.97,0.5043,0
+PERISH_0806,Bakery/Pastry,34.49,Insulated Container,28.35,5.23,24.0,22.12,0.0781,0
+PERISH_0807,Cooked Rice/Curry,35.96,Ambient,35.96,7.16,6.0,0.0,1.0,1
+PERISH_0808,Cooked Meat/Biryani,26.73,Ambient,26.73,5.5,5.0,0.0,1.0,1
+PERISH_0809,Bakery/Pastry,34.25,Refrigerated Carrier,7.31,5.8,24.0,23.37,0.0262,0
+PERISH_0810,Fresh Produce/Cut Salad,24.53,Insulated Container,18.1,6.11,10.0,7.73,0.2274,0
+PERISH_0811,Cooked Meat/Biryani,27.32,Ambient,27.32,4.78,5.0,0.0,1.0,1
+PERISH_0812,Cooked Meat/Biryani,20.6,Ambient,20.6,0.67,5.0,4.47,0.1051,0
+PERISH_0813,Bakery/Pastry,26.12,Ambient,26.12,0.6,24.0,23.81,0.008,0
+PERISH_0814,Cooked Meat/Biryani,22.64,Insulated Container,17.15,0.61,5.0,4.66,0.0679,0
+PERISH_0815,Fresh Produce/Cut Salad,18.78,Insulated Container,13.53,6.78,10.0,8.19,0.1814,0
+PERISH_0816,Cooked Meat/Biryani,35.29,Ambient,35.29,4.9,5.0,0.0,1.0,1
+PERISH_0817,Cooked Meat/Biryani,30.77,Insulated Container,27.21,6.0,5.0,0.0,1.0,1
+PERISH_0818,Cooked Rice/Curry,22.58,Refrigerated Carrier,7.72,4.98,6.0,5.01,0.1652,0
+PERISH_0819,Fresh Produce/Cut Salad,28.55,Refrigerated Carrier,7.92,2.09,10.0,9.63,0.0368,0
+PERISH_0820,Fresh Produce/Cut Salad,35.22,Refrigerated Carrier,6.02,3.96,10.0,9.4,0.0603,0
+PERISH_0821,Bakery/Pastry,34.66,Insulated Container,31.22,3.22,24.0,22.66,0.0559,0
+PERISH_0822,Bakery/Pastry,21.35,Insulated Container,15.56,4.25,24.0,23.25,0.0314,0
+PERISH_0823,Cooked Rice/Curry,19.4,Insulated Container,13.15,4.66,6.0,4.43,0.2625,0
+PERISH_0824,Cooked Rice/Curry,21.59,Ambient,21.59,5.79,6.0,1.73,0.7121,0
+PERISH_0825,Cooked Rice/Curry,34.75,Ambient,34.75,1.77,6.0,1.93,0.6778,0
+PERISH_0826,Cooked Rice/Curry,30.19,Insulated Container,23.98,5.75,6.0,0.75,0.8756,0
+PERISH_0827,Bakery/Pastry,30.78,Insulated Container,25.44,7.65,24.0,21.65,0.098,0
+PERISH_0828,Cooked Rice/Curry,23.54,Ambient,23.54,7.41,6.0,0.0,1.0,1
+PERISH_0829,Fresh Produce/Cut Salad,25.1,Ambient,25.1,0.89,10.0,9.46,0.0538,0
+PERISH_0830,Dairy/Paneer,19.69,Insulated Container,13.16,5.05,8.0,6.39,0.2018,0
+PERISH_0831,Bakery/Pastry,22.22,Insulated Container,18.44,6.97,24.0,22.55,0.0606,0
+PERISH_0832,Cooked Meat/Biryani,34.0,Ambient,34.0,7.13,5.0,0.0,1.0,1
+PERISH_0833,Bakery/Pastry,18.6,Insulated Container,11.71,7.23,24.0,22.98,0.0426,0
+PERISH_0834,Cooked Meat/Biryani,19.25,Ambient,19.25,3.01,5.0,2.92,0.4151,0
+PERISH_0835,Fresh Produce/Cut Salad,34.34,Refrigerated Carrier,4.34,6.89,10.0,9.08,0.0921,0
+PERISH_0836,Bakery/Pastry,33.79,Ambient,33.79,3.62,24.0,22.28,0.0719,0
+PERISH_0837,Bakery/Pastry,27.38,Ambient,27.38,2.51,24.0,23.14,0.0357,0
+PERISH_0838,Fresh Produce/Cut Salad,26.77,Refrigerated Carrier,4.66,4.47,10.0,9.39,0.0613,0
+PERISH_0839,Fresh Produce/Cut Salad,23.57,Ambient,23.57,6.49,10.0,6.47,0.3531,0
+PERISH_0840,Cooked Meat/Biryani,22.65,Ambient,22.65,1.47,5.0,3.59,0.2824,0
+PERISH_0841,Cooked Rice/Curry,25.07,Refrigerated Carrier,4.68,2.77,6.0,5.59,0.0678,0
+PERISH_0842,Fresh Produce/Cut Salad,20.94,Insulated Container,17.32,3.07,10.0,8.92,0.108,0
+PERISH_0843,Dairy/Paneer,34.59,Insulated Container,30.96,5.8,8.0,0.83,0.8961,0
+PERISH_0844,Dairy/Paneer,28.11,Insulated Container,24.02,1.58,8.0,6.83,0.1469,0
+PERISH_0845,Cooked Rice/Curry,26.83,Ambient,26.83,7.88,6.0,0.0,1.0,1
+PERISH_0846,Dairy/Paneer,23.64,Ambient,23.64,3.23,8.0,5.67,0.2916,0
+PERISH_0847,Cooked Rice/Curry,29.49,Insulated Container,23.04,5.5,6.0,1.37,0.771,0
+PERISH_0848,Cooked Meat/Biryani,37.79,Ambient,37.79,7.17,5.0,0.0,1.0,1
+PERISH_0849,Bakery/Pastry,28.46,Insulated Container,23.22,4.03,24.0,22.9,0.0457,0
+PERISH_0850,Bakery/Pastry,31.16,Insulated Container,27.67,1.38,24.0,23.52,0.0199,0
+PERISH_0851,Fresh Produce/Cut Salad,26.32,Refrigerated Carrier,7.56,4.35,10.0,9.25,0.0746,0
+PERISH_0852,Cooked Rice/Curry,21.51,Ambient,21.51,4.76,6.0,2.51,0.5813,0
+PERISH_0853,Dairy/Paneer,35.39,Refrigerated Carrier,7.73,3.52,8.0,7.28,0.09,0
+PERISH_0854,Cooked Meat/Biryani,31.23,Ambient,31.23,1.56,5.0,1.66,0.6672,0
+PERISH_0855,Fresh Produce/Cut Salad,21.31,Ambient,21.31,6.91,10.0,6.78,0.3218,0
+PERISH_0856,Dairy/Paneer,36.06,Ambient,36.06,5.03,8.0,0.0,1.0,1
+PERISH_0857,Cooked Rice/Curry,33.71,Refrigerated Carrier,7.58,2.4,6.0,5.53,0.0784,0
+PERISH_0858,Fresh Produce/Cut Salad,29.14,Insulated Container,25.44,6.84,10.0,5.77,0.4225,0
+PERISH_0859,Cooked Rice/Curry,18.5,Ambient,18.5,2.39,6.0,4.66,0.2226,0
+PERISH_0860,Fresh Produce/Cut Salad,22.99,Ambient,22.99,2.47,10.0,8.71,0.1295,0
+PERISH_0861,Dairy/Paneer,33.85,Insulated Container,30.24,5.2,8.0,1.89,0.7638,0
+PERISH_0862,Cooked Rice/Curry,29.09,Ambient,29.09,2.0,6.0,3.15,0.4743,0
+PERISH_0863,Dairy/Paneer,36.97,Insulated Container,30.27,7.58,8.0,0.0,1.0,1
+PERISH_0864,Bakery/Pastry,29.8,Insulated Container,23.99,0.55,24.0,23.84,0.0065,0
+PERISH_0865,Dairy/Paneer,33.21,Insulated Container,26.47,4.35,8.0,4.12,0.4846,0
+PERISH_0866,Dairy/Paneer,25.96,Ambient,25.96,6.71,8.0,2.24,0.72,0
+PERISH_0867,Cooked Meat/Biryani,33.26,Insulated Container,29.35,0.84,5.0,3.49,0.3029,0
+PERISH_0868,Cooked Rice/Curry,27.37,Ambient,27.37,6.3,6.0,0.0,1.0,1
+PERISH_0869,Fresh Produce/Cut Salad,23.57,Refrigerated Carrier,7.99,6.9,10.0,8.78,0.1221,0
+PERISH_0870,Fresh Produce/Cut Salad,18.5,Ambient,18.5,3.87,10.0,8.52,0.148,0
+PERISH_0871,Fresh Produce/Cut Salad,32.49,Insulated Container,28.37,1.34,10.0,9.0,0.1005,0
+PERISH_0872,Fresh Produce/Cut Salad,25.6,Ambient,25.6,6.51,10.0,5.93,0.4067,0
+PERISH_0873,Bakery/Pastry,29.37,Ambient,29.37,5.39,24.0,21.96,0.085,0
+PERISH_0874,Dairy/Paneer,31.55,Refrigerated Carrier,5.55,4.74,8.0,7.19,0.1008,0
+PERISH_0875,Dairy/Paneer,24.36,Ambient,24.36,6.12,8.0,3.33,0.5836,0
+PERISH_0876,Cooked Rice/Curry,23.66,Ambient,23.66,3.64,6.0,2.77,0.5387,0
+PERISH_0877,Cooked Meat/Biryani,37.23,Refrigerated Carrier,5.06,5.51,5.0,4.13,0.1747,0
+PERISH_0878,Cooked Rice/Curry,31.07,Ambient,31.07,1.94,6.0,2.72,0.5461,0
+PERISH_0879,Cooked Meat/Biryani,35.7,Ambient,35.7,6.04,5.0,0.0,1.0,1
+PERISH_0880,Bakery/Pastry,24.8,Insulated Container,19.62,3.92,24.0,23.13,0.0364,0
+PERISH_0881,Fresh Produce/Cut Salad,30.45,Ambient,30.45,7.93,10.0,3.17,0.6832,0
+PERISH_0882,Bakery/Pastry,20.85,Insulated Container,17.49,2.85,24.0,23.44,0.0235,0
+PERISH_0883,Cooked Rice/Curry,36.71,Ambient,36.71,1.89,6.0,0.9,0.8499,0
+PERISH_0884,Fresh Produce/Cut Salad,21.97,Ambient,21.97,1.74,10.0,9.15,0.0847,0
+PERISH_0885,Fresh Produce/Cut Salad,23.46,Ambient,23.46,3.06,10.0,8.35,0.1654,0
+PERISH_0886,Dairy/Paneer,21.79,Ambient,21.79,0.54,8.0,7.66,0.0422,0
+PERISH_0887,Cooked Rice/Curry,33.02,Ambient,33.02,6.15,6.0,0.0,1.0,1
+PERISH_0888,Bakery/Pastry,23.89,Refrigerated Carrier,7.14,1.36,24.0,23.85,0.0061,0
+PERISH_0889,Bakery/Pastry,22.25,Ambient,22.25,5.48,24.0,22.59,0.0589,0
+PERISH_0890,Dairy/Paneer,35.12,Insulated Container,30.94,3.18,8.0,4.08,0.4899,0
+PERISH_0891,Cooked Rice/Curry,26.8,Refrigerated Carrier,6.42,5.97,6.0,4.95,0.1742,0
+PERISH_0892,Fresh Produce/Cut Salad,34.62,Insulated Container,29.49,1.4,10.0,8.87,0.1133,0
+PERISH_0893,Cooked Meat/Biryani,27.86,Ambient,27.86,2.75,5.0,0.69,0.8627,0
+PERISH_0894,Cooked Rice/Curry,21.29,Ambient,21.29,1.37,6.0,5.01,0.1646,0
+PERISH_0895,Cooked Rice/Curry,18.9,Ambient,18.9,2.13,6.0,4.77,0.2058,0
+PERISH_0896,Bakery/Pastry,36.63,Ambient,36.63,6.66,24.0,20.34,0.1525,0
+PERISH_0897,Bakery/Pastry,26.22,Refrigerated Carrier,4.33,4.7,24.0,23.58,0.0177,0
+PERISH_0898,Bakery/Pastry,34.02,Ambient,34.02,1.28,24.0,23.38,0.0258,0
+PERISH_0899,Cooked Meat/Biryani,20.37,Ambient,20.37,7.85,5.0,0.0,1.0,1
+PERISH_0900,Cooked Rice/Curry,35.91,Insulated Container,30.45,6.38,6.0,0.0,1.0,1
+PERISH_0901,Bakery/Pastry,28.65,Ambient,28.65,1.27,24.0,23.54,0.0194,0
+PERISH_0902,Bakery/Pastry,32.96,Ambient,32.96,4.71,24.0,21.85,0.0896,0
+PERISH_0903,Fresh Produce/Cut Salad,37.67,Refrigerated Carrier,5.72,2.45,10.0,9.64,0.0364,0
+PERISH_0904,Dairy/Paneer,19.01,Insulated Container,14.18,0.9,8.0,7.69,0.0388,0
+PERISH_0905,Cooked Meat/Biryani,30.28,Ambient,30.28,2.4,5.0,0.3,0.9401,0
+PERISH_0906,Dairy/Paneer,34.47,Ambient,34.47,6.66,8.0,0.0,1.0,1
+PERISH_0907,Cooked Meat/Biryani,33.88,Ambient,33.88,1.69,5.0,0.42,0.9163,0
+PERISH_0908,Dairy/Paneer,21.12,Ambient,21.12,6.76,8.0,3.96,0.5045,0
+PERISH_0909,Cooked Meat/Biryani,34.82,Ambient,34.82,2.16,5.0,0.0,1.0,1
+PERISH_0910,Cooked Meat/Biryani,29.53,Insulated Container,25.43,6.21,5.0,0.0,1.0,1
+PERISH_0911,Bakery/Pastry,18.34,Ambient,18.34,5.59,24.0,22.84,0.0483,0
+PERISH_0912,Cooked Rice/Curry,30.03,Ambient,30.03,7.53,6.0,0.0,1.0,1
+PERISH_0913,Bakery/Pastry,31.13,Ambient,31.13,7.78,24.0,20.77,0.1347,0
+PERISH_0914,Cooked Meat/Biryani,22.48,Ambient,22.48,2.29,5.0,2.84,0.4327,0
+PERISH_0915,Bakery/Pastry,18.88,Insulated Container,14.95,5.7,24.0,23.03,0.0406,0
+PERISH_0916,Bakery/Pastry,26.06,Insulated Container,20.62,6.75,24.0,22.41,0.0663,0
+PERISH_0917,Cooked Rice/Curry,35.99,Ambient,35.99,7.72,6.0,0.0,1.0,1
+PERISH_0918,Fresh Produce/Cut Salad,26.26,Insulated Container,22.98,5.57,10.0,7.09,0.2912,0
+PERISH_0919,Fresh Produce/Cut Salad,29.13,Refrigerated Carrier,4.63,0.72,10.0,9.9,0.0098,0
+PERISH_0920,Dairy/Paneer,21.36,Ambient,21.36,7.09,8.0,3.68,0.5395,0
+PERISH_0921,Bakery/Pastry,23.25,Insulated Container,20.05,2.85,24.0,23.35,0.0271,0
+PERISH_0922,Fresh Produce/Cut Salad,36.33,Insulated Container,31.72,5.27,10.0,5.07,0.4927,0
+PERISH_0923,Dairy/Paneer,24.3,Insulated Container,19.7,0.82,8.0,7.56,0.0551,0
+PERISH_0924,Dairy/Paneer,34.49,Insulated Container,29.33,1.6,8.0,6.24,0.2196,0
+PERISH_0925,Dairy/Paneer,22.74,Insulated Container,17.74,1.31,8.0,7.4,0.0751,0
+PERISH_0926,Dairy/Paneer,34.88,Ambient,34.88,4.13,8.0,1.27,0.8417,0
+PERISH_0927,Cooked Meat/Biryani,36.03,Insulated Container,30.79,2.11,5.0,0.65,0.8692,0
+PERISH_0928,Dairy/Paneer,18.13,Refrigerated Carrier,5.58,7.84,8.0,6.66,0.167,0
+PERISH_0929,Cooked Rice/Curry,22.22,Insulated Container,17.46,6.93,6.0,2.49,0.5846,0
+PERISH_0930,Cooked Rice/Curry,26.0,Ambient,26.0,6.37,6.0,0.0,1.0,1
+PERISH_0931,Bakery/Pastry,33.6,Ambient,33.6,7.98,24.0,20.23,0.1569,0
+PERISH_0932,Cooked Rice/Curry,26.62,Ambient,26.62,2.78,6.0,2.79,0.5346,0
+PERISH_0933,Dairy/Paneer,30.46,Ambient,30.46,2.17,8.0,5.41,0.3233,0
+PERISH_0934,Cooked Rice/Curry,21.2,Ambient,21.2,1.78,6.0,4.73,0.2118,0
+PERISH_0935,Cooked Rice/Curry,33.94,Insulated Container,29.58,5.93,6.0,0.0,1.0,1
+PERISH_0936,Cooked Rice/Curry,19.05,Ambient,19.05,1.7,6.0,5.01,0.1658,0
+PERISH_0937,Dairy/Paneer,22.68,Insulated Container,15.78,0.68,8.0,7.73,0.0334,0
+PERISH_0938,Cooked Rice/Curry,22.63,Refrigerated Carrier,5.68,7.01,6.0,4.86,0.1899,0
+PERISH_0939,Bakery/Pastry,18.79,Ambient,18.79,4.8,24.0,22.98,0.0426,0
+PERISH_0940,Cooked Meat/Biryani,32.62,Insulated Container,28.37,7.6,5.0,0.0,1.0,1
+PERISH_0941,Dairy/Paneer,29.77,Refrigerated Carrier,6.18,3.48,8.0,7.38,0.0781,0
+PERISH_0942,Bakery/Pastry,28.71,Insulated Container,25.18,4.75,24.0,22.56,0.0599,0
+PERISH_0943,Fresh Produce/Cut Salad,26.52,Insulated Container,22.63,6.74,10.0,6.56,0.3441,0
+PERISH_0944,Fresh Produce/Cut Salad,34.35,Ambient,34.35,7.48,10.0,1.72,0.8283,0
+PERISH_0945,Fresh Produce/Cut Salad,19.01,Ambient,19.01,5.2,10.0,7.94,0.2063,0
+PERISH_0946,Dairy/Paneer,31.26,Insulated Container,25.35,7.03,8.0,2.23,0.7213,0
+PERISH_0947,Fresh Produce/Cut Salad,31.88,Ambient,31.88,4.65,10.0,5.61,0.4392,0
+PERISH_0948,Cooked Meat/Biryani,34.11,Ambient,34.11,6.2,5.0,0.0,1.0,1
+PERISH_0949,Fresh Produce/Cut Salad,32.68,Ambient,32.68,3.1,10.0,6.91,0.3086,0
+PERISH_0950,Dairy/Paneer,19.13,Ambient,19.13,0.76,8.0,7.61,0.0487,0
+PERISH_0951,Dairy/Paneer,21.87,Ambient,21.87,5.31,8.0,4.64,0.4197,0
+PERISH_0952,Fresh Produce/Cut Salad,35.91,Ambient,35.91,2.73,10.0,6.66,0.3339,0
+PERISH_0953,Bakery/Pastry,30.96,Insulated Container,27.4,7.06,24.0,21.59,0.1004,0
+PERISH_0954,Fresh Produce/Cut Salad,20.11,Insulated Container,14.97,0.84,10.0,9.75,0.025,0
+PERISH_0955,Dairy/Paneer,18.7,Ambient,18.7,7.92,8.0,4.07,0.4907,0
+PERISH_0956,Cooked Rice/Curry,21.12,Refrigerated Carrier,7.18,7.91,6.0,4.51,0.2489,0
+PERISH_0957,Bakery/Pastry,29.56,Ambient,29.56,7.0,24.0,21.32,0.1115,0
+PERISH_0958,Cooked Meat/Biryani,33.36,Ambient,33.36,3.76,5.0,0.0,1.0,1
+PERISH_0959,Dairy/Paneer,24.61,Insulated Container,20.8,4.73,8.0,5.24,0.3446,0
+PERISH_0960,Cooked Meat/Biryani,26.59,Ambient,26.59,2.59,5.0,1.39,0.7228,0
+PERISH_0961,Cooked Meat/Biryani,33.59,Insulated Container,30.43,0.62,5.0,3.76,0.2472,0
+PERISH_0962,Cooked Rice/Curry,27.84,Insulated Container,21.72,1.96,6.0,4.53,0.2444,0
+PERISH_0963,Dairy/Paneer,30.05,Ambient,30.05,4.34,8.0,2.98,0.6276,0
+PERISH_0964,Bakery/Pastry,37.58,Insulated Container,33.29,5.55,24.0,21.42,0.1074,0
+PERISH_0965,Dairy/Paneer,35.79,Insulated Container,32.77,7.58,8.0,0.0,1.0,1
+PERISH_0966,Fresh Produce/Cut Salad,23.52,Ambient,23.52,6.26,10.0,6.6,0.3398,0
+PERISH_0967,Fresh Produce/Cut Salad,36.86,Insulated Container,31.25,2.93,10.0,7.34,0.2659,0
+PERISH_0968,Cooked Meat/Biryani,31.01,Ambient,31.01,2.09,5.0,0.61,0.8773,0
+PERISH_0969,Dairy/Paneer,18.9,Ambient,18.9,6.01,8.0,4.98,0.3779,0
+PERISH_0970,Dairy/Paneer,29.88,Ambient,29.88,3.59,8.0,3.9,0.5126,0
+PERISH_0971,Dairy/Paneer,18.27,Ambient,18.27,1.11,8.0,7.47,0.0666,0
+PERISH_0972,Fresh Produce/Cut Salad,27.65,Insulated Container,21.76,6.33,10.0,6.96,0.3043,0
+PERISH_0973,Bakery/Pastry,30.67,Ambient,30.67,6.54,24.0,21.35,0.1105,0
+PERISH_0974,Fresh Produce/Cut Salad,29.84,Ambient,29.84,1.74,10.0,8.56,0.1444,0
+PERISH_0975,Cooked Meat/Biryani,19.39,Insulated Container,15.02,1.17,5.0,4.47,0.106,0
+PERISH_0976,Dairy/Paneer,26.13,Insulated Container,21.96,1.57,8.0,7.0,0.1253,0
+PERISH_0977,Cooked Meat/Biryani,36.01,Insulated Container,30.29,6.44,5.0,0.0,1.0,1
+PERISH_0978,Dairy/Paneer,29.62,Insulated Container,26.3,2.4,8.0,5.88,0.2645,0
+PERISH_0979,Cooked Meat/Biryani,31.24,Ambient,31.24,5.25,5.0,0.0,1.0,1
+PERISH_0980,Fresh Produce/Cut Salad,24.47,Ambient,24.47,5.49,10.0,6.82,0.3177,0
+PERISH_0981,Fresh Produce/Cut Salad,36.49,Ambient,36.49,3.96,10.0,4.99,0.5015,0
+PERISH_0982,Cooked Meat/Biryani,20.07,Insulated Container,13.95,3.52,5.0,3.58,0.2845,0
+PERISH_0983,Bakery/Pastry,18.0,Ambient,18.0,5.84,24.0,22.81,0.0495,0
+PERISH_0984,Bakery/Pastry,20.96,Insulated Container,14.39,1.19,24.0,23.8,0.0082,0
+PERISH_0985,Fresh Produce/Cut Salad,29.31,Ambient,29.31,4.36,10.0,6.51,0.3487,0
+PERISH_0986,Cooked Rice/Curry,25.68,Refrigerated Carrier,4.9,5.5,6.0,5.17,0.1377,0
+PERISH_0987,Cooked Rice/Curry,24.3,Ambient,24.3,1.22,6.0,4.85,0.1919,0
+PERISH_0988,Bakery/Pastry,28.64,Refrigerated Carrier,6.33,7.05,24.0,23.28,0.03,0
+PERISH_0989,Cooked Rice/Curry,24.4,Ambient,24.4,4.07,6.0,2.14,0.644,0
+PERISH_0990,Dairy/Paneer,31.45,Ambient,31.45,5.62,8.0,0.81,0.8985,0
+PERISH_0991,Bakery/Pastry,25.29,Insulated Container,21.82,6.04,24.0,22.48,0.0634,0
+PERISH_0992,Fresh Produce/Cut Salad,32.01,Insulated Container,27.01,6.15,10.0,5.77,0.4225,0
+PERISH_0993,Bakery/Pastry,30.38,Ambient,30.38,1.9,24.0,23.24,0.0316,0
+PERISH_0994,Fresh Produce/Cut Salad,26.86,Insulated Container,23.08,5.13,10.0,7.3,0.2699,0
+PERISH_0995,Fresh Produce/Cut Salad,29.02,Ambient,29.02,4.43,10.0,6.53,0.3474,0
+PERISH_0996,Bakery/Pastry,23.56,Insulated Container,17.23,6.29,24.0,22.78,0.051,0
+PERISH_0997,Bakery/Pastry,29.71,Ambient,29.71,4.58,24.0,22.23,0.0736,0
+PERISH_0998,Dairy/Paneer,23.91,Ambient,23.91,7.49,8.0,2.47,0.691,0
+PERISH_0999,Bakery/Pastry,31.79,Ambient,31.79,2.39,24.0,22.97,0.0428,0
+PERISH_1000,Dairy/Paneer,21.08,Ambient,21.08,7.83,8.0,3.34,0.5824,0
+PERISH_1001,Fresh Produce/Cut Salad,32.6,Insulated Container,27.74,3.24,10.0,7.67,0.2333,0
+PERISH_1002,Cooked Rice/Curry,32.01,Ambient,32.01,6.28,6.0,0.0,1.0,1
+PERISH_1003,Bakery/Pastry,36.23,Ambient,36.23,0.66,24.0,23.65,0.0147,0
+PERISH_1004,Cooked Rice/Curry,37.5,Ambient,37.5,6.75,6.0,0.0,1.0,1
+PERISH_1005,Fresh Produce/Cut Salad,31.51,Insulated Container,26.7,3.47,10.0,7.67,0.2333,0
+PERISH_1006,Bakery/Pastry,25.4,Insulated Container,21.13,4.63,24.0,22.88,0.0468,0
+PERISH_1007,Bakery/Pastry,37.39,Ambient,37.39,3.33,24.0,22.1,0.0793,0
+PERISH_1008,Bakery/Pastry,19.53,Ambient,19.53,1.75,24.0,23.61,0.0161,0
+PERISH_1009,Fresh Produce/Cut Salad,37.95,Ambient,37.95,3.89,10.0,4.6,0.5403,0
+PERISH_1010,Cooked Meat/Biryani,35.45,Refrigerated Carrier,4.0,3.89,5.0,4.45,0.1099,0
+PERISH_1011,Bakery/Pastry,31.19,Insulated Container,27.95,3.82,24.0,22.66,0.0559,0
+PERISH_1012,Cooked Rice/Curry,36.81,Refrigerated Carrier,4.61,5.37,6.0,5.22,0.1304,0
+PERISH_1013,Dairy/Paneer,23.25,Ambient,23.25,4.44,8.0,4.88,0.3894,0
+PERISH_1014,Bakery/Pastry,24.76,Ambient,24.76,1.45,24.0,23.57,0.0179,0
+PERISH_1015,Dairy/Paneer,18.76,Insulated Container,14.9,5.15,8.0,6.11,0.2366,0
+PERISH_1016,Dairy/Paneer,35.44,Ambient,35.44,4.83,8.0,0.0,1.0,1
+PERISH_1017,Bakery/Pastry,23.91,Insulated Container,18.54,4.47,24.0,23.06,0.0391,0
+PERISH_1018,Cooked Rice/Curry,25.93,Ambient,25.93,2.72,6.0,3.05,0.4921,0
+PERISH_1019,Bakery/Pastry,26.66,Ambient,26.66,4.97,24.0,22.37,0.0679,0
+PERISH_1020,Dairy/Paneer,27.4,Ambient,27.4,4.27,8.0,3.92,0.5096,0
+PERISH_1021,Bakery/Pastry,33.83,Ambient,33.83,7.37,24.0,20.48,0.1465,0
+PERISH_1022,Dairy/Paneer,23.54,Ambient,23.54,7.56,8.0,2.58,0.6776,0
+PERISH_1023,Dairy/Paneer,37.75,Ambient,37.75,2.94,8.0,2.15,0.7312,0
+PERISH_1024,Fresh Produce/Cut Salad,18.81,Ambient,18.81,3.54,10.0,8.62,0.1385,0
+PERISH_1025,Cooked Meat/Biryani,18.21,Ambient,18.21,7.21,5.0,0.52,0.8964,0
+PERISH_1026,Fresh Produce/Cut Salad,37.01,Refrigerated Carrier,4.34,0.67,10.0,9.91,0.0089,0
+PERISH_1027,Cooked Meat/Biryani,23.61,Ambient,23.61,1.49,5.0,3.43,0.3135,0
+PERISH_1028,Fresh Produce/Cut Salad,18.48,Ambient,18.48,1.37,10.0,9.47,0.0525,0
+PERISH_1029,Bakery/Pastry,27.19,Refrigerated Carrier,7.34,6.14,24.0,23.33,0.0278,0
+PERISH_1030,Dairy/Paneer,26.82,Ambient,26.82,2.0,8.0,6.17,0.2284,0
+PERISH_1031,Dairy/Paneer,34.0,Insulated Container,28.47,4.66,8.0,3.19,0.6015,0
+PERISH_1032,Cooked Rice/Curry,26.91,Ambient,26.91,0.61,6.0,5.28,0.12,0
+PERISH_1033,Fresh Produce/Cut Salad,26.3,Ambient,26.3,0.61,10.0,9.6,0.0398,0
+PERISH_1034,Dairy/Paneer,21.7,Insulated Container,15.64,0.95,8.0,7.63,0.0461,0
+PERISH_1035,Bakery/Pastry,22.54,Ambient,22.54,5.5,24.0,22.56,0.0601,0
+PERISH_1036,Cooked Meat/Biryani,18.25,Insulated Container,14.27,1.57,5.0,4.34,0.1315,0
+PERISH_1037,Bakery/Pastry,19.02,Ambient,19.02,3.48,24.0,23.25,0.0313,0
+PERISH_1038,Bakery/Pastry,35.67,Ambient,35.67,2.53,24.0,22.67,0.0552,0
+PERISH_1039,Fresh Produce/Cut Salad,18.15,Ambient,18.15,0.69,10.0,9.74,0.0259,0
+PERISH_1040,Cooked Meat/Biryani,37.89,Ambient,37.89,2.01,5.0,0.0,1.0,1
+PERISH_1041,Cooked Meat/Biryani,18.97,Ambient,18.97,1.24,5.0,4.17,0.1655,0
+PERISH_1042,Cooked Rice/Curry,36.06,Ambient,36.06,4.44,6.0,0.0,1.0,1
+PERISH_1043,Dairy/Paneer,36.92,Ambient,36.92,6.82,8.0,0.0,1.0,1
+PERISH_1044,Cooked Rice/Curry,36.74,Insulated Container,30.71,7.88,6.0,0.0,1.0,1
+PERISH_1045,Cooked Rice/Curry,21.32,Insulated Container,15.41,0.94,6.0,5.61,0.0657,0
+PERISH_1046,Cooked Rice/Curry,20.85,Ambient,20.85,3.37,6.0,3.68,0.3875,0
+PERISH_1047,Dairy/Paneer,31.45,Ambient,31.45,1.77,8.0,5.73,0.2838,0
+PERISH_1048,Bakery/Pastry,33.32,Insulated Container,28.0,3.6,24.0,22.73,0.0529,0
+PERISH_1049,Fresh Produce/Cut Salad,21.54,Refrigerated Carrier,6.4,1.24,10.0,9.81,0.0194,0
+PERISH_1050,Cooked Meat/Biryani,22.74,Ambient,22.74,1.23,5.0,3.81,0.2374,0
+PERISH_1051,Dairy/Paneer,31.55,Ambient,31.55,4.6,8.0,2.07,0.7415,0
+PERISH_1052,Fresh Produce/Cut Salad,19.45,Ambient,19.45,2.6,10.0,8.93,0.1066,0
+PERISH_1053,Bakery/Pastry,34.88,Insulated Container,28.03,2.94,24.0,22.96,0.0432,0
+PERISH_1054,Cooked Meat/Biryani,22.49,Ambient,22.49,3.49,5.0,1.7,0.6602,0
+PERISH_1055,Bakery/Pastry,24.68,Ambient,24.68,5.98,24.0,22.24,0.0735,0
+PERISH_1056,Bakery/Pastry,25.44,Ambient,25.44,4.41,24.0,22.64,0.0565,0
+PERISH_1057,Cooked Rice/Curry,37.14,Insulated Container,32.31,7.18,6.0,0.0,1.0,1
+PERISH_1058,Cooked Meat/Biryani,30.37,Ambient,30.37,4.76,5.0,0.0,1.0,1
+PERISH_1059,Fresh Produce/Cut Salad,31.51,Ambient,31.51,3.47,10.0,6.8,0.3204,0
+PERISH_1060,Fresh Produce/Cut Salad,32.6,Ambient,32.6,4.79,10.0,5.26,0.4744,0
+PERISH_1061,Cooked Meat/Biryani,37.83,Ambient,37.83,2.06,5.0,0.0,1.0,1
+PERISH_1062,Bakery/Pastry,32.01,Refrigerated Carrier,5.4,4.92,24.0,23.53,0.0197,0
+PERISH_1063,Cooked Rice/Curry,31.12,Ambient,31.12,1.99,6.0,2.63,0.5623,0
+PERISH_1064,Fresh Produce/Cut Salad,22.2,Ambient,22.2,6.07,10.0,6.99,0.3007,0
+PERISH_1065,Dairy/Paneer,27.46,Insulated Container,23.14,0.82,8.0,7.43,0.0718,0
+PERISH_1066,Cooked Meat/Biryani,29.35,Insulated Container,23.91,6.47,5.0,0.0,1.0,1
+PERISH_1067,Cooked Meat/Biryani,26.81,Refrigerated Carrier,4.24,2.88,5.0,4.58,0.0835,0
+PERISH_1068,Fresh Produce/Cut Salad,28.27,Ambient,28.27,2.66,10.0,8.01,0.1988,0
+PERISH_1069,Bakery/Pastry,23.71,Ambient,23.71,6.01,24.0,22.32,0.07,0
+PERISH_1070,Dairy/Paneer,36.83,Ambient,36.83,1.81,8.0,4.63,0.4216,0
+PERISH_1071,Bakery/Pastry,30.51,Ambient,30.51,4.63,24.0,22.14,0.0776,0
+PERISH_1072,Cooked Meat/Biryani,23.07,Ambient,23.07,5.32,5.0,0.0,1.0,1
+PERISH_1073,Cooked Rice/Curry,35.23,Insulated Container,29.85,4.83,6.0,0.0,1.0,1
+PERISH_1074,Bakery/Pastry,34.17,Ambient,34.17,5.09,24.0,21.53,0.1029,0
+PERISH_1075,Cooked Rice/Curry,29.44,Ambient,29.44,1.86,6.0,3.27,0.4546,0
+PERISH_1076,Fresh Produce/Cut Salad,33.81,Ambient,33.81,3.39,10.0,6.38,0.3625,0
+PERISH_1077,Cooked Meat/Biryani,29.76,Insulated Container,26.43,3.7,5.0,0.0,1.0,1
+PERISH_1078,Dairy/Paneer,33.45,Ambient,33.45,5.86,8.0,0.0,1.0,1
+PERISH_1079,Fresh Produce/Cut Salad,25.21,Ambient,25.21,5.04,10.0,6.94,0.3064,0
+PERISH_1080,Cooked Rice/Curry,24.18,Ambient,24.18,2.7,6.0,3.49,0.4187,0
+PERISH_1081,Bakery/Pastry,29.15,Insulated Container,22.92,5.8,24.0,22.45,0.0647,0
+PERISH_1082,Dairy/Paneer,34.32,Insulated Container,30.49,0.64,8.0,7.23,0.0959,0
+PERISH_1083,Cooked Rice/Curry,35.6,Ambient,35.6,0.87,6.0,3.86,0.3562,0
+PERISH_1084,Cooked Rice/Curry,20.75,Refrigerated Carrier,4.1,0.51,6.0,5.93,0.0117,0
+PERISH_1085,Fresh Produce/Cut Salad,28.0,Ambient,28.0,5.56,10.0,5.92,0.408,0
+PERISH_1086,Cooked Rice/Curry,33.2,Ambient,33.2,2.84,6.0,0.26,0.9565,0
+PERISH_1087,Cooked Meat/Biryani,36.69,Insulated Container,30.63,2.78,5.0,0.0,1.0,1
+PERISH_1088,Cooked Rice/Curry,21.04,Ambient,21.04,2.96,6.0,3.92,0.347,0
+PERISH_1089,Cooked Meat/Biryani,31.43,Ambient,31.43,5.97,5.0,0.0,1.0,1
+PERISH_1090,Dairy/Paneer,32.52,Ambient,32.52,3.25,8.0,3.51,0.5615,0
+PERISH_1091,Bakery/Pastry,30.9,Ambient,30.9,6.09,24.0,21.5,0.1041,0
+PERISH_1092,Bakery/Pastry,18.14,Refrigerated Carrier,7.25,4.43,24.0,23.52,0.0199,0
+PERISH_1093,Cooked Rice/Curry,25.4,Insulated Container,19.02,6.13,6.0,2.41,0.5978,0
+PERISH_1094,Cooked Rice/Curry,31.15,Ambient,31.15,5.31,6.0,0.0,1.0,1
+PERISH_1095,Cooked Rice/Curry,19.25,Ambient,19.25,4.15,6.0,3.52,0.4126,0
+PERISH_1096,Dairy/Paneer,24.34,Insulated Container,20.13,6.57,8.0,4.37,0.4542,0
+PERISH_1097,Cooked Meat/Biryani,35.43,Ambient,35.43,6.39,5.0,0.0,1.0,1
+PERISH_1098,Dairy/Paneer,36.9,Ambient,36.9,5.62,8.0,0.0,1.0,1
+PERISH_1099,Cooked Rice/Curry,31.39,Ambient,31.39,2.23,6.0,2.13,0.6455,0
+PERISH_1100,Dairy/Paneer,19.27,Ambient,19.27,1.83,8.0,7.05,0.1184,0
+PERISH_1101,Bakery/Pastry,37.05,Insulated Container,31.04,2.97,24.0,22.77,0.0511,0
+PERISH_1102,Bakery/Pastry,36.91,Insulated Container,33.39,2.85,24.0,22.67,0.0553,0
+PERISH_1103,Cooked Rice/Curry,29.96,Insulated Container,24.46,1.11,6.0,4.94,0.1771,0
+PERISH_1104,Bakery/Pastry,21.38,Insulated Container,16.48,0.9,24.0,23.83,0.007,0
+PERISH_1105,Fresh Produce/Cut Salad,21.89,Insulated Container,16.35,6.65,10.0,7.82,0.2185,0
+PERISH_1106,Fresh Produce/Cut Salad,29.56,Ambient,29.56,2.81,10.0,7.72,0.2283,0
+PERISH_1107,Cooked Meat/Biryani,37.62,Refrigerated Carrier,5.61,7.49,5.0,3.74,0.2522,0
+PERISH_1108,Cooked Meat/Biryani,36.44,Ambient,36.44,1.56,5.0,0.0,1.0,1
+PERISH_1109,Fresh Produce/Cut Salad,20.25,Insulated Container,17.06,3.56,10.0,8.77,0.123,0
+PERISH_1110,Bakery/Pastry,31.58,Ambient,31.58,5.24,24.0,21.77,0.0927,0
+PERISH_1111,Bakery/Pastry,30.59,Ambient,30.59,6.98,24.0,21.18,0.1174,0
+PERISH_1112,Cooked Meat/Biryani,20.79,Ambient,20.79,0.58,5.0,4.54,0.0929,0
+PERISH_1113,Cooked Rice/Curry,19.12,Ambient,19.12,2.42,6.0,4.57,0.2378,0
+PERISH_1114,Cooked Meat/Biryani,28.41,Insulated Container,23.39,3.8,5.0,1.08,0.7833,0
+PERISH_1115,Cooked Meat/Biryani,26.32,Ambient,26.32,0.97,5.0,3.68,0.2645,0
+PERISH_1116,Dairy/Paneer,19.47,Ambient,19.47,5.47,8.0,5.12,0.3598,0
+PERISH_1117,Cooked Meat/Biryani,27.36,Insulated Container,20.78,3.58,5.0,2.14,0.5728,0
+PERISH_1118,Dairy/Paneer,30.97,Ambient,30.97,3.64,8.0,3.49,0.5632,0
+PERISH_1119,Dairy/Paneer,18.92,Insulated Container,12.94,7.48,8.0,5.65,0.2935,0
+PERISH_1120,Cooked Rice/Curry,37.91,Refrigerated Carrier,5.38,3.76,6.0,5.41,0.0989,0
+PERISH_1121,Cooked Rice/Curry,29.42,Insulated Container,25.99,4.09,6.0,1.54,0.7438,0
+PERISH_1122,Bakery/Pastry,36.3,Insulated Container,32.63,6.83,24.0,20.94,0.1277,0
+PERISH_1123,Bakery/Pastry,19.35,Refrigerated Carrier,5.72,5.93,24.0,23.42,0.0243,0
+PERISH_1124,Fresh Produce/Cut Salad,28.25,Ambient,28.25,3.12,10.0,7.68,0.2324,0
+PERISH_1125,Cooked Rice/Curry,32.37,Ambient,32.37,1.33,6.0,3.5,0.4173,0
+PERISH_1126,Dairy/Paneer,19.08,Ambient,19.08,1.92,8.0,7.02,0.1227,0
+PERISH_1127,Cooked Meat/Biryani,19.62,Insulated Container,13.88,3.89,5.0,3.44,0.3127,0
+PERISH_1128,Cooked Meat/Biryani,28.18,Insulated Container,25.14,6.96,5.0,0.0,1.0,1
+PERISH_1129,Dairy/Paneer,28.7,Insulated Container,24.42,0.78,8.0,7.4,0.0749,0
+PERISH_1130,Dairy/Paneer,28.77,Insulated Container,25.38,7.94,8.0,1.47,0.8168,0
+PERISH_1131,Cooked Meat/Biryani,28.69,Ambient,28.69,6.94,5.0,0.0,1.0,1
+PERISH_1132,Dairy/Paneer,22.7,Ambient,22.7,6.64,8.0,3.53,0.5587,0
+PERISH_1133,Bakery/Pastry,18.01,Ambient,18.01,2.81,24.0,23.43,0.0238,0
+PERISH_1134,Bakery/Pastry,26.56,Ambient,26.56,0.96,24.0,23.69,0.0131,0
+PERISH_1135,Cooked Meat/Biryani,35.52,Ambient,35.52,7.29,5.0,0.0,1.0,1
+PERISH_1136,Cooked Rice/Curry,28.74,Ambient,28.74,6.8,6.0,0.0,1.0,1
+PERISH_1137,Dairy/Paneer,23.95,Ambient,23.95,2.74,8.0,5.98,0.253,0
+PERISH_1138,Cooked Rice/Curry,34.89,Insulated Container,30.75,7.37,6.0,0.0,1.0,1
+PERISH_1139,Cooked Rice/Curry,19.41,Ambient,19.41,7.32,6.0,1.56,0.7393,0
+PERISH_1140,Fresh Produce/Cut Salad,35.29,Ambient,35.29,1.39,10.0,8.37,0.1635,0
+PERISH_1141,Cooked Rice/Curry,22.94,Ambient,22.94,6.95,6.0,0.21,0.9647,0
+PERISH_1142,Cooked Meat/Biryani,27.66,Ambient,27.66,2.09,5.0,1.78,0.6444,0
+PERISH_1143,Fresh Produce/Cut Salad,36.7,Insulated Container,30.14,7.32,10.0,3.82,0.6182,0
+PERISH_1144,Fresh Produce/Cut Salad,30.12,Insulated Container,23.31,4.28,10.0,7.71,0.2288,0
+PERISH_1145,Bakery/Pastry,32.02,Ambient,32.02,1.96,24.0,23.15,0.0355,0
+PERISH_1146,Fresh Produce/Cut Salad,33.93,Insulated Container,30.31,6.05,10.0,4.84,0.5162,0
+PERISH_1147,Cooked Meat/Biryani,26.03,Ambient,26.03,6.45,5.0,0.0,1.0,1
+PERISH_1148,Cooked Rice/Curry,18.8,Refrigerated Carrier,7.81,2.55,6.0,5.49,0.0856,0
+PERISH_1149,Dairy/Paneer,32.69,Insulated Container,29.23,5.75,8.0,1.73,0.7839,0
+PERISH_1150,Cooked Meat/Biryani,20.82,Ambient,20.82,6.23,5.0,0.0,1.0,1
+PERISH_1151,Cooked Meat/Biryani,24.85,Ambient,24.85,5.21,5.0,0.0,1.0,1
+PERISH_1152,Dairy/Paneer,27.01,Insulated Container,20.7,4.48,8.0,5.41,0.3241,0
+PERISH_1153,Dairy/Paneer,36.48,Ambient,36.48,6.65,8.0,0.0,1.0,1
+PERISH_1154,Fresh Produce/Cut Salad,30.71,Ambient,30.71,3.17,10.0,7.22,0.2779,0
+PERISH_1155,Dairy/Paneer,31.78,Ambient,31.78,4.64,8.0,1.92,0.7596,0
+PERISH_1156,Cooked Rice/Curry,21.93,Ambient,21.93,2.28,6.0,4.26,0.2895,0
+PERISH_1157,Fresh Produce/Cut Salad,30.02,Ambient,30.02,5.72,10.0,5.21,0.4793,0
+PERISH_1158,Bakery/Pastry,32.25,Ambient,32.25,1.95,24.0,23.14,0.0357,0
+PERISH_1159,Dairy/Paneer,21.6,Insulated Container,17.23,1.32,8.0,7.41,0.0731,0
+PERISH_1160,Fresh Produce/Cut Salad,18.51,Ambient,18.51,5.68,10.0,7.83,0.2173,0
+PERISH_1161,Dairy/Paneer,32.51,Ambient,32.51,3.2,8.0,3.58,0.5523,0
+PERISH_1162,Cooked Rice/Curry,19.61,Ambient,19.61,1.6,6.0,5.01,0.165,0
+PERISH_1163,Cooked Rice/Curry,22.63,Ambient,22.63,6.87,6.0,0.43,0.9278,0
+PERISH_1164,Fresh Produce/Cut Salad,20.46,Refrigerated Carrier,4.65,2.81,10.0,9.62,0.0384,0
+PERISH_1165,Dairy/Paneer,32.83,Insulated Container,27.62,4.6,8.0,3.54,0.5579,0
+PERISH_1166,Cooked Meat/Biryani,35.53,Ambient,35.53,5.97,5.0,0.0,1.0,1
+PERISH_1167,Cooked Meat/Biryani,24.56,Insulated Container,20.2,3.29,5.0,2.51,0.4976,0
+PERISH_1168,Dairy/Paneer,28.04,Ambient,28.04,4.87,8.0,3.12,0.6097,0
+PERISH_1169,Fresh Produce/Cut Salad,18.99,Ambient,18.99,2.43,10.0,9.04,0.0962,0
+PERISH_1170,Cooked Meat/Biryani,35.45,Ambient,35.45,1.15,5.0,1.4,0.7204,0
+PERISH_1171,Dairy/Paneer,24.84,Ambient,24.84,7.71,8.0,1.9,0.7622,0
+PERISH_1172,Cooked Meat/Biryani,21.81,Ambient,21.81,7.38,5.0,0.0,1.0,1
+PERISH_1173,Fresh Produce/Cut Salad,33.24,Ambient,33.24,6.59,10.0,3.2,0.6802,0
+PERISH_1174,Bakery/Pastry,33.93,Refrigerated Carrier,7.17,6.75,24.0,23.27,0.0302,0
+PERISH_1175,Fresh Produce/Cut Salad,34.1,Ambient,34.1,6.84,10.0,2.54,0.7457,0
+PERISH_1176,Cooked Rice/Curry,18.4,Ambient,18.4,0.97,6.0,5.46,0.0892,0
+PERISH_1177,Cooked Meat/Biryani,27.28,Ambient,27.28,5.14,5.0,0.0,1.0,1
+PERISH_1178,Cooked Rice/Curry,22.38,Ambient,22.38,1.35,6.0,4.93,0.1779,0
+PERISH_1179,Cooked Rice/Curry,32.97,Ambient,32.97,4.12,6.0,0.0,1.0,1
+PERISH_1180,Fresh Produce/Cut Salad,28.63,Insulated Container,22.4,3.47,10.0,8.26,0.1743,0
+PERISH_1181,Cooked Rice/Curry,35.96,Insulated Container,31.95,4.44,6.0,0.0,1.0,1
+PERISH_1182,Dairy/Paneer,31.33,Ambient,31.33,4.33,8.0,2.5,0.6874,0
+PERISH_1183,Dairy/Paneer,18.44,Ambient,18.44,3.18,8.0,6.45,0.1933,0
+PERISH_1184,Cooked Rice/Curry,34.78,Ambient,34.78,4.63,6.0,0.0,1.0,1
+PERISH_1185,Bakery/Pastry,36.77,Insulated Container,30.35,4.19,24.0,22.33,0.0697,0
+PERISH_1186,Bakery/Pastry,24.83,Ambient,24.83,5.36,24.0,22.41,0.0664,0
+PERISH_1187,Fresh Produce/Cut Salad,20.39,Insulated Container,15.0,2.96,10.0,9.12,0.0881,0
+PERISH_1188,Bakery/Pastry,21.83,Ambient,21.83,4.67,24.0,22.82,0.0491,0
+PERISH_1189,Fresh Produce/Cut Salad,35.39,Insulated Container,29.0,1.16,10.0,9.09,0.091,0
+PERISH_1190,Bakery/Pastry,23.48,Insulated Container,17.33,6.71,24.0,22.69,0.0547,0
+PERISH_1191,Cooked Rice/Curry,30.71,Ambient,30.71,1.97,6.0,2.77,0.5383,0
+PERISH_1192,Cooked Meat/Biryani,32.96,Insulated Container,26.25,6.77,5.0,0.0,1.0,1
+PERISH_1193,Cooked Meat/Biryani,26.71,Insulated Container,19.99,7.65,5.0,0.0,1.0,1
+PERISH_1194,Fresh Produce/Cut Salad,19.85,Insulated Container,16.45,4.49,10.0,8.51,0.1486,0
+PERISH_1195,Bakery/Pastry,24.06,Ambient,24.06,4.49,24.0,22.72,0.0534,0
+PERISH_1196,Fresh Produce/Cut Salad,21.49,Insulated Container,14.9,5.81,10.0,8.28,0.1717,0
+PERISH_1197,Dairy/Paneer,32.55,Insulated Container,27.19,7.42,8.0,1.02,0.872,0
+PERISH_1198,Cooked Meat/Biryani,31.33,Insulated Container,26.37,5.18,5.0,0.0,1.0,1
+PERISH_1199,Dairy/Paneer,24.69,Ambient,24.69,4.39,8.0,4.56,0.4294,0
+PERISH_1200,Fresh Produce/Cut Salad,23.15,Ambient,23.15,6.31,10.0,6.66,0.3337,0
+PERISH_1201,Cooked Meat/Biryani,31.17,Ambient,31.17,3.78,5.0,0.0,1.0,1
+PERISH_1202,Cooked Meat/Biryani,20.74,Insulated Container,16.19,1.02,5.0,4.48,0.1039,0
+PERISH_1203,Cooked Rice/Curry,24.56,Ambient,24.56,6.03,6.0,0.2,0.9664,0
+PERISH_1204,Fresh Produce/Cut Salad,24.32,Ambient,24.32,6.89,10.0,6.05,0.3949,0
+PERISH_1205,Cooked Rice/Curry,30.47,Ambient,30.47,0.97,6.0,4.44,0.2602,0
+PERISH_1206,Cooked Meat/Biryani,28.36,Ambient,28.36,5.11,5.0,0.0,1.0,1
+PERISH_1207,Cooked Rice/Curry,26.58,Ambient,26.58,1.06,6.0,4.78,0.2032,0
+PERISH_1208,Fresh Produce/Cut Salad,22.8,Ambient,22.8,1.96,10.0,8.99,0.1013,0
+PERISH_1209,Fresh Produce/Cut Salad,25.56,Ambient,25.56,7.86,10.0,5.1,0.4897,0
+PERISH_1210,Dairy/Paneer,26.05,Ambient,26.05,3.69,8.0,4.81,0.3985,0
+PERISH_1211,Cooked Rice/Curry,34.88,Ambient,34.88,2.47,6.0,0.28,0.9538,0
+PERISH_1212,Dairy/Paneer,30.33,Ambient,30.33,6.96,8.0,0.0,1.0,1
+PERISH_1213,Dairy/Paneer,24.65,Ambient,24.65,2.87,8.0,5.77,0.2792,0
+PERISH_1214,Fresh Produce/Cut Salad,22.63,Refrigerated Carrier,7.47,3.53,10.0,9.4,0.0601,0
+PERISH_1215,Dairy/Paneer,35.3,Insulated Container,31.16,5.01,8.0,1.72,0.7844,0
+PERISH_1216,Bakery/Pastry,31.7,Ambient,31.7,2.68,24.0,22.86,0.0477,0
+PERISH_1217,Bakery/Pastry,23.64,Refrigerated Carrier,4.22,2.89,24.0,23.74,0.0108,0
+PERISH_1218,Dairy/Paneer,36.26,Ambient,36.26,5.08,8.0,0.0,1.0,1
+PERISH_1219,Cooked Meat/Biryani,24.35,Ambient,24.35,2.15,5.0,2.57,0.4856,0
+PERISH_1220,Dairy/Paneer,28.29,Ambient,28.29,1.25,8.0,6.73,0.1589,0
+PERISH_1221,Fresh Produce/Cut Salad,28.66,Insulated Container,25.61,6.96,10.0,5.65,0.435,0
+PERISH_1222,Dairy/Paneer,35.02,Ambient,35.02,3.09,8.0,2.91,0.6365,0
+PERISH_1223,Fresh Produce/Cut Salad,34.04,Ambient,34.04,1.7,10.0,8.15,0.1852,0
+PERISH_1224,Bakery/Pastry,35.98,Ambient,35.98,5.18,24.0,21.24,0.1148,0
+PERISH_1225,Dairy/Paneer,34.9,Insulated Container,30.29,4.07,8.0,3.2,0.5996,0
+PERISH_1226,Bakery/Pastry,24.02,Insulated Container,19.12,1.88,24.0,23.59,0.017,0
+PERISH_1227,Bakery/Pastry,31.92,Refrigerated Carrier,5.8,7.58,24.0,23.25,0.0312,0
+PERISH_1228,Cooked Meat/Biryani,20.96,Ambient,20.96,7.88,5.0,0.0,1.0,1
+PERISH_1229,Bakery/Pastry,22.07,Ambient,22.07,6.27,24.0,22.4,0.0668,0
+PERISH_1230,Cooked Meat/Biryani,24.36,Ambient,24.36,0.57,5.0,4.36,0.1278,0
+PERISH_1231,Cooked Rice/Curry,19.73,Refrigerated Carrier,5.55,4.54,6.0,5.27,0.1213,0
+PERISH_1232,Bakery/Pastry,20.67,Insulated Container,13.91,7.52,24.0,22.79,0.0504,0
+PERISH_1233,Dairy/Paneer,25.27,Ambient,25.27,7.54,8.0,1.85,0.7688,0
+PERISH_1234,Cooked Rice/Curry,22.3,Refrigerated Carrier,7.99,5.21,6.0,4.93,0.1776,0
+PERISH_1235,Bakery/Pastry,33.96,Ambient,33.96,6.04,24.0,21.1,0.1209,0
+PERISH_1236,Bakery/Pastry,22.85,Refrigerated Carrier,7.67,2.03,24.0,23.78,0.0094,0
+PERISH_1237,Fresh Produce/Cut Salad,37.53,Insulated Container,32.79,3.33,10.0,6.66,0.3339,0
+PERISH_1238,Cooked Meat/Biryani,35.01,Ambient,35.01,6.06,5.0,0.0,1.0,1
+PERISH_1239,Cooked Rice/Curry,24.52,Ambient,24.52,6.17,6.0,0.08,0.9864,0
+PERISH_1240,Cooked Rice/Curry,20.67,Ambient,20.67,2.32,6.0,4.42,0.2626,0
+PERISH_1241,Fresh Produce/Cut Salad,22.61,Ambient,22.61,2.67,10.0,8.64,0.136,0
+PERISH_1242,Dairy/Paneer,20.36,Insulated Container,15.06,7.65,8.0,5.15,0.356,0
+PERISH_1243,Dairy/Paneer,29.96,Ambient,29.96,5.49,8.0,1.69,0.7885,0
+PERISH_1244,Cooked Rice/Curry,23.65,Ambient,23.65,4.89,6.0,1.66,0.7231,0
+PERISH_1245,Cooked Rice/Curry,31.83,Ambient,31.83,5.46,6.0,0.0,1.0,1
+PERISH_1246,Bakery/Pastry,28.29,Ambient,28.29,6.93,24.0,21.52,0.1033,0
+PERISH_1247,Dairy/Paneer,29.64,Insulated Container,24.81,6.48,8.0,2.88,0.6394,0
+PERISH_1248,Fresh Produce/Cut Salad,27.51,Insulated Container,21.05,6.18,10.0,7.17,0.2828,0
+PERISH_1249,Dairy/Paneer,27.61,Ambient,27.61,1.02,8.0,7.01,0.1231,0
+PERISH_1250,Fresh Produce/Cut Salad,35.55,Insulated Container,30.32,2.03,10.0,8.26,0.1735,0
+PERISH_1251,Fresh Produce/Cut Salad,24.23,Ambient,24.23,3.51,10.0,8.0,0.2,0
+PERISH_1252,Cooked Meat/Biryani,35.16,Ambient,35.16,2.79,5.0,0.0,1.0,1
+PERISH_1253,Fresh Produce/Cut Salad,23.96,Ambient,23.96,6.35,10.0,6.45,0.355,0
+PERISH_1254,Cooked Rice/Curry,21.32,Refrigerated Carrier,5.37,3.0,6.0,5.53,0.0787,0
+PERISH_1255,Dairy/Paneer,27.13,Ambient,27.13,2.97,8.0,5.22,0.3477,0
+PERISH_1256,Dairy/Paneer,27.21,Refrigerated Carrier,4.2,5.82,8.0,7.12,0.1103,0
+PERISH_1257,Cooked Rice/Curry,32.41,Ambient,32.41,2.61,6.0,1.06,0.8227,0
+PERISH_1258,Cooked Meat/Biryani,19.58,Ambient,19.58,0.85,5.0,4.39,0.1214,0
+PERISH_1259,Fresh Produce/Cut Salad,30.12,Ambient,30.12,3.71,10.0,6.87,0.3131,0
+PERISH_1260,Fresh Produce/Cut Salad,29.24,Insulated Container,23.96,1.34,10.0,9.25,0.0749,0
+PERISH_1261,Bakery/Pastry,28.71,Ambient,28.71,4.08,24.0,22.51,0.0622,0
+PERISH_1262,Cooked Rice/Curry,35.88,Insulated Container,29.17,3.02,6.0,1.67,0.7224,0
+PERISH_1263,Fresh Produce/Cut Salad,27.06,Refrigerated Carrier,4.57,2.59,10.0,9.65,0.0352,0
+PERISH_1264,Dairy/Paneer,24.49,Insulated Container,18.65,7.64,8.0,4.23,0.4715,0
+PERISH_1265,Cooked Meat/Biryani,19.1,Ambient,19.1,4.84,5.0,1.72,0.6567,0
+PERISH_1266,Bakery/Pastry,32.6,Ambient,32.6,3.18,24.0,22.57,0.0594,0
+PERISH_1267,Fresh Produce/Cut Salad,24.33,Ambient,24.33,1.15,10.0,9.34,0.0661,0
+PERISH_1268,Bakery/Pastry,23.17,Insulated Container,17.67,3.1,24.0,23.38,0.0258,0
+PERISH_1269,Bakery/Pastry,36.97,Ambient,36.97,1.18,24.0,23.34,0.0276,0
+PERISH_1270,Dairy/Paneer,36.85,Ambient,36.85,6.41,8.0,0.0,1.0,1
+PERISH_1271,Dairy/Paneer,27.0,Insulated Container,20.02,5.7,8.0,4.87,0.3907,0
+PERISH_1272,Cooked Meat/Biryani,37.12,Insulated Container,33.73,2.28,5.0,0.0,1.0,1
+PERISH_1273,Fresh Produce/Cut Salad,37.55,Ambient,37.55,6.9,10.0,0.65,0.935,0
+PERISH_1274,Cooked Meat/Biryani,22.55,Insulated Container,17.48,4.58,5.0,2.35,0.5294,0
+PERISH_1275,Cooked Rice/Curry,31.36,Insulated Container,25.09,1.5,6.0,4.49,0.252,0
+PERISH_1276,Cooked Rice/Curry,35.91,Ambient,35.91,0.72,6.0,4.19,0.3017,0
+PERISH_1277,Fresh Produce/Cut Salad,27.68,Ambient,27.68,6.46,10.0,5.36,0.4637,0
+PERISH_1278,Bakery/Pastry,24.76,Ambient,24.76,5.79,24.0,22.29,0.0715,0
+PERISH_1279,Cooked Meat/Biryani,28.09,Ambient,28.09,2.46,5.0,1.06,0.7876,0
+PERISH_1280,Fresh Produce/Cut Salad,28.26,Ambient,28.26,6.84,10.0,4.9,0.5101,0
+PERISH_1281,Fresh Produce/Cut Salad,35.27,Ambient,35.27,1.55,10.0,8.18,0.1815,0
+PERISH_1282,Fresh Produce/Cut Salad,27.0,Insulated Container,22.45,7.44,10.0,6.25,0.3752,0
+PERISH_1283,Fresh Produce/Cut Salad,27.16,Insulated Container,23.18,3.46,10.0,8.17,0.1834,0
+PERISH_1284,Bakery/Pastry,37.16,Ambient,37.16,2.36,24.0,22.67,0.0555,0
+PERISH_1285,Fresh Produce/Cut Salad,34.75,Insulated Container,31.11,2.92,10.0,7.37,0.2629,0
+PERISH_1286,Fresh Produce/Cut Salad,22.61,Insulated Container,19.05,1.3,10.0,9.48,0.0517,0
+PERISH_1287,Cooked Rice/Curry,18.96,Insulated Container,15.93,7.61,6.0,2.66,0.5574,0
+PERISH_1288,Fresh Produce/Cut Salad,37.5,Ambient,37.5,3.58,10.0,5.16,0.484,0
+PERISH_1289,Fresh Produce/Cut Salad,37.67,Insulated Container,31.8,2.31,10.0,7.82,0.2176,0
+PERISH_1290,Fresh Produce/Cut Salad,25.62,Ambient,25.62,4.22,10.0,7.36,0.264,0
+PERISH_1291,Dairy/Paneer,29.92,Ambient,29.92,6.05,8.0,1.06,0.8671,0
+PERISH_1292,Fresh Produce/Cut Salad,31.74,Ambient,31.74,6.61,10.0,3.8,0.6197,0
+PERISH_1293,Bakery/Pastry,36.76,Ambient,36.76,5.58,24.0,20.91,0.1286,0
+PERISH_1294,Cooked Meat/Biryani,21.98,Insulated Container,16.8,3.11,5.0,3.32,0.3358,0
+PERISH_1295,Fresh Produce/Cut Salad,19.79,Ambient,19.79,5.87,10.0,7.54,0.2459,0
+PERISH_1296,Bakery/Pastry,26.22,Ambient,26.22,5.78,24.0,22.15,0.0772,0
+PERISH_1297,Bakery/Pastry,20.79,Insulated Container,16.11,7.0,24.0,22.72,0.0533,0
+PERISH_1298,Fresh Produce/Cut Salad,22.83,Ambient,22.83,1.01,10.0,9.48,0.0523,0
+PERISH_1299,Fresh Produce/Cut Salad,26.64,Insulated Container,23.59,1.19,10.0,9.35,0.0647,0
+PERISH_1300,Cooked Rice/Curry,21.66,Insulated Container,14.69,2.24,6.0,5.12,0.1461,0
+PERISH_1301,Cooked Meat/Biryani,26.18,Insulated Container,20.12,2.97,5.0,2.77,0.4455,0
+PERISH_1302,Bakery/Pastry,34.23,Ambient,34.23,2.7,24.0,22.68,0.0549,0
+PERISH_1303,Cooked Meat/Biryani,31.86,Ambient,31.86,7.91,5.0,0.0,1.0,1
+PERISH_1304,Cooked Meat/Biryani,29.38,Ambient,29.38,4.49,5.0,0.0,1.0,1
+PERISH_1305,Cooked Rice/Curry,33.04,Ambient,33.04,4.76,6.0,0.0,1.0,1
+PERISH_1306,Bakery/Pastry,23.21,Insulated Container,19.52,4.39,24.0,23.03,0.0405,0
+PERISH_1307,Dairy/Paneer,30.63,Ambient,30.63,4.39,8.0,2.7,0.6626,0
+PERISH_1308,Bakery/Pastry,26.99,Refrigerated Carrier,4.5,2.72,24.0,23.75,0.0103,0
+PERISH_1309,Fresh Produce/Cut Salad,24.46,Ambient,24.46,2.44,10.0,8.59,0.1409,0
+PERISH_1310,Cooked Rice/Curry,27.1,Ambient,27.1,1.73,6.0,3.93,0.3457,0
+PERISH_1311,Dairy/Paneer,35.99,Ambient,35.99,5.21,8.0,0.0,1.0,1
+PERISH_1312,Cooked Rice/Curry,34.69,Insulated Container,29.85,4.83,6.0,0.0,1.0,1
+PERISH_1313,Cooked Meat/Biryani,18.69,Ambient,18.69,5.29,5.0,1.55,0.6896,0
+PERISH_1314,Bakery/Pastry,23.85,Ambient,23.85,4.59,24.0,22.71,0.0539,0
+PERISH_1315,Fresh Produce/Cut Salad,33.9,Ambient,33.9,1.73,10.0,8.14,0.1857,0
+PERISH_1316,Bakery/Pastry,27.77,Insulated Container,23.7,4.43,24.0,22.76,0.0516,0
+PERISH_1317,Cooked Meat/Biryani,30.99,Insulated Container,25.49,7.01,5.0,0.0,1.0,1
+PERISH_1318,Bakery/Pastry,24.31,Ambient,24.31,5.16,24.0,22.51,0.0622,0
+PERISH_1319,Dairy/Paneer,35.99,Ambient,35.99,1.5,8.0,5.36,0.3304,0
+PERISH_1320,Fresh Produce/Cut Salad,30.21,Insulated Container,26.76,6.76,10.0,5.43,0.4566,0
+PERISH_1321,Cooked Rice/Curry,36.65,Ambient,36.65,6.94,6.0,0.0,1.0,1
+PERISH_1322,Fresh Produce/Cut Salad,27.28,Insulated Container,21.66,6.42,10.0,6.94,0.3065,0
+PERISH_1323,Dairy/Paneer,19.5,Ambient,19.5,2.17,8.0,6.85,0.1432,0
+PERISH_1324,Dairy/Paneer,19.31,Insulated Container,13.72,6.66,8.0,5.77,0.2784,0
+PERISH_1325,Bakery/Pastry,28.78,Insulated Container,22.78,2.41,24.0,23.36,0.0267,0
+PERISH_1326,Fresh Produce/Cut Salad,18.8,Insulated Container,12.99,3.22,10.0,9.17,0.0828,0
+PERISH_1327,Dairy/Paneer,19.1,Ambient,19.1,3.7,8.0,6.11,0.2366,0
+PERISH_1328,Cooked Meat/Biryani,36.94,Ambient,36.94,2.56,5.0,0.0,1.0,1
+PERISH_1329,Cooked Meat/Biryani,19.32,Ambient,19.32,7.79,5.0,0.0,1.0,1
+PERISH_1330,Dairy/Paneer,31.24,Insulated Container,25.44,6.63,8.0,2.52,0.6846,0
+PERISH_1331,Fresh Produce/Cut Salad,19.14,Insulated Container,15.73,3.07,10.0,9.03,0.0965,0
+PERISH_1332,Cooked Meat/Biryani,20.79,Refrigerated Carrier,7.93,5.87,5.0,3.73,0.2535,0
+PERISH_1333,Bakery/Pastry,19.54,Insulated Container,15.56,5.53,24.0,23.02,0.0408,0
+PERISH_1334,Bakery/Pastry,20.74,Ambient,20.74,7.53,24.0,22.21,0.0745,0
+PERISH_1335,Cooked Rice/Curry,29.01,Ambient,29.01,1.94,6.0,3.25,0.4588,0
+PERISH_1336,Bakery/Pastry,30.62,Insulated Container,25.56,0.69,24.0,23.79,0.0089,0
+PERISH_1337,Dairy/Paneer,24.85,Ambient,24.85,4.6,8.0,4.36,0.4547,0
+PERISH_1338,Dairy/Paneer,33.06,Insulated Container,29.3,5.96,8.0,1.47,0.8168,0
+PERISH_1339,Cooked Meat/Biryani,19.14,Insulated Container,16.07,4.91,5.0,2.54,0.4926,0
+PERISH_1340,Fresh Produce/Cut Salad,20.19,Refrigerated Carrier,6.17,2.02,10.0,9.69,0.0311,0
+PERISH_1341,Cooked Rice/Curry,29.93,Ambient,29.93,2.56,6.0,2.08,0.6526,0
+PERISH_1342,Bakery/Pastry,23.21,Insulated Container,17.46,6.79,24.0,22.66,0.0558,0
+PERISH_1343,Dairy/Paneer,22.12,Ambient,22.12,3.14,8.0,5.97,0.2531,0
+PERISH_1344,Dairy/Paneer,31.52,Refrigerated Carrier,6.51,6.94,8.0,6.72,0.1601,0
+PERISH_1345,Fresh Produce/Cut Salad,24.87,Insulated Container,20.58,2.96,10.0,8.69,0.1313,0
+PERISH_1346,Cooked Meat/Biryani,33.63,Insulated Container,30.4,5.77,5.0,0.0,1.0,1
+PERISH_1347,Cooked Meat/Biryani,27.94,Ambient,27.94,7.63,5.0,0.0,1.0,1
+PERISH_1348,Cooked Rice/Curry,24.28,Ambient,24.28,7.68,6.0,0.0,1.0,1
+PERISH_1349,Cooked Rice/Curry,21.33,Ambient,21.33,5.84,6.0,1.79,0.7022,0
+PERISH_1350,Fresh Produce/Cut Salad,18.96,Ambient,18.96,4.13,10.0,8.37,0.1632,0
+PERISH_1351,Dairy/Paneer,33.18,Refrigerated Carrier,4.59,4.25,8.0,7.33,0.0833,0
+PERISH_1352,Cooked Rice/Curry,23.07,Ambient,23.07,7.21,6.0,0.0,1.0,1
+PERISH_1353,Dairy/Paneer,29.87,Ambient,29.87,6.16,8.0,0.96,0.8803,0
+PERISH_1354,Bakery/Pastry,36.56,Ambient,36.56,1.74,24.0,23.05,0.0397,0
+PERISH_1355,Dairy/Paneer,23.9,Ambient,23.9,3.16,8.0,5.67,0.2909,0
+PERISH_1356,Bakery/Pastry,27.16,Insulated Container,23.37,2.44,24.0,23.33,0.0279,0
+PERISH_1357,Dairy/Paneer,36.14,Refrigerated Carrier,5.81,1.77,8.0,7.69,0.0384,0
+PERISH_1358,Fresh Produce/Cut Salad,21.8,Ambient,21.8,4.41,10.0,7.88,0.2125,0
+PERISH_1359,Bakery/Pastry,24.07,Ambient,24.07,1.2,24.0,23.66,0.0142,0
+PERISH_1360,Cooked Rice/Curry,28.3,Ambient,28.3,4.35,6.0,0.21,0.9656,0
+PERISH_1361,Bakery/Pastry,20.61,Ambient,20.61,5.33,24.0,22.74,0.0523,0
+PERISH_1362,Cooked Meat/Biryani,28.9,Ambient,28.9,1.15,5.0,3.01,0.3977,0
+PERISH_1363,Dairy/Paneer,25.08,Ambient,25.08,5.42,8.0,3.64,0.5452,0
+PERISH_1364,Cooked Meat/Biryani,22.37,Ambient,22.37,0.91,5.0,4.15,0.1698,0
+PERISH_1365,Cooked Meat/Biryani,18.78,Insulated Container,13.5,3.92,5.0,3.49,0.3028,0
+PERISH_1366,Cooked Rice/Curry,26.5,Ambient,26.5,3.06,6.0,2.51,0.5819,0
+PERISH_1367,Bakery/Pastry,31.71,Ambient,31.71,2.2,24.0,23.06,0.0392,0
+PERISH_1368,Bakery/Pastry,33.97,Insulated Container,27.33,1.3,24.0,23.56,0.0185,0
+PERISH_1369,Fresh Produce/Cut Salad,30.61,Ambient,30.61,3.73,10.0,6.75,0.3245,0
+PERISH_1370,Bakery/Pastry,29.47,Ambient,29.47,1.24,24.0,23.53,0.0196,0
+PERISH_1371,Bakery/Pastry,21.5,Insulated Container,17.48,7.06,24.0,22.6,0.0581,0
+PERISH_1372,Fresh Produce/Cut Salad,35.51,Ambient,35.51,2.54,10.0,6.98,0.3024,0
+PERISH_1373,Dairy/Paneer,32.42,Insulated Container,29.31,2.43,8.0,5.33,0.3331,0
+PERISH_1374,Cooked Meat/Biryani,23.99,Ambient,23.99,3.93,5.0,0.71,0.8576,0
+PERISH_1375,Bakery/Pastry,31.05,Ambient,31.05,3.54,24.0,22.54,0.061,0
+PERISH_1376,Cooked Meat/Biryani,29.59,Ambient,29.59,7.34,5.0,0.0,1.0,1
+PERISH_1377,Cooked Rice/Curry,34.11,Ambient,34.11,1.08,6.0,3.66,0.3902,0
+PERISH_1378,Cooked Rice/Curry,37.31,Ambient,37.31,7.37,6.0,0.0,1.0,1
+PERISH_1379,Fresh Produce/Cut Salad,30.6,Ambient,30.6,7.91,10.0,3.11,0.6889,0
+PERISH_1380,Dairy/Paneer,21.27,Ambient,21.27,2.75,8.0,6.34,0.2074,0
+PERISH_1381,Fresh Produce/Cut Salad,33.63,Ambient,33.63,2.03,10.0,7.85,0.2147,0
+PERISH_1382,Cooked Rice/Curry,24.84,Insulated Container,20.18,7.86,6.0,0.89,0.8514,0
+PERISH_1383,Cooked Meat/Biryani,36.12,Ambient,36.12,1.53,5.0,0.0,1.0,1
+PERISH_1384,Dairy/Paneer,19.4,Ambient,19.4,0.92,8.0,7.52,0.0605,0
+PERISH_1385,Fresh Produce/Cut Salad,33.73,Ambient,33.73,2.33,10.0,7.52,0.2479,0
+PERISH_1386,Cooked Meat/Biryani,26.92,Insulated Container,23.22,5.81,5.0,0.0,1.0,1
+PERISH_1387,Cooked Rice/Curry,33.06,Ambient,33.06,4.25,6.0,0.0,1.0,1
+PERISH_1388,Bakery/Pastry,37.92,Insulated Container,33.2,4.06,24.0,22.12,0.0781,0
+PERISH_1389,Bakery/Pastry,25.81,Insulated Container,19.95,7.18,24.0,22.37,0.068,0
+PERISH_1390,Bakery/Pastry,30.6,Ambient,30.6,3.63,24.0,22.53,0.0611,0
+PERISH_1391,Fresh Produce/Cut Salad,18.33,Ambient,18.33,7.05,10.0,7.33,0.2667,0
+PERISH_1392,Dairy/Paneer,24.91,Insulated Container,18.38,1.8,8.0,7.13,0.1085,0
+PERISH_1393,Cooked Rice/Curry,21.85,Insulated Container,17.47,5.88,6.0,3.02,0.497,0
+PERISH_1394,Bakery/Pastry,18.17,Ambient,18.17,0.65,24.0,23.87,0.0056,0
+PERISH_1395,Bakery/Pastry,28.36,Ambient,28.36,0.56,24.0,23.8,0.0083,0
+PERISH_1396,Cooked Rice/Curry,20.91,Ambient,20.91,7.08,6.0,1.08,0.82,0
+PERISH_1397,Dairy/Paneer,21.56,Ambient,21.56,3.14,8.0,6.06,0.2422,0
+PERISH_1398,Cooked Meat/Biryani,34.6,Ambient,34.6,3.62,5.0,0.0,1.0,1
+PERISH_1399,Cooked Meat/Biryani,18.58,Ambient,18.58,4.56,5.0,2.06,0.588,0
+PERISH_1400,Dairy/Paneer,22.09,Ambient,22.09,5.2,8.0,4.66,0.4178,0
+PERISH_1401,Cooked Rice/Curry,27.6,Ambient,27.6,4.14,6.0,0.8,0.8667,0
+PERISH_1402,Cooked Rice/Curry,35.38,Ambient,35.38,7.28,6.0,0.0,1.0,1
+PERISH_1403,Dairy/Paneer,29.72,Ambient,29.72,4.19,8.0,3.26,0.5927,0
+PERISH_1404,Cooked Meat/Biryani,23.01,Ambient,23.01,6.74,5.0,0.0,1.0,1
+PERISH_1405,Dairy/Paneer,28.66,Ambient,28.66,5.24,8.0,2.52,0.6854,0
+PERISH_1406,Dairy/Paneer,36.6,Ambient,36.6,3.94,8.0,0.76,0.9044,0
+PERISH_1407,Bakery/Pastry,19.02,Insulated Container,12.28,4.01,24.0,23.41,0.0244,0
+PERISH_1408,Dairy/Paneer,26.38,Ambient,26.38,4.38,8.0,4.12,0.485,0
+PERISH_1409,Bakery/Pastry,31.33,Ambient,31.33,2.64,24.0,22.89,0.0462,0
+PERISH_1410,Bakery/Pastry,26.6,Refrigerated Carrier,7.86,2.8,24.0,23.69,0.0131,0
+PERISH_1411,Cooked Rice/Curry,32.35,Insulated Container,26.89,6.33,6.0,0.0,1.0,1
+PERISH_1412,Dairy/Paneer,20.01,Ambient,20.01,4.32,8.0,5.63,0.296,0
+PERISH_1413,Bakery/Pastry,28.67,Insulated Container,22.28,7.97,24.0,21.94,0.0859,0
+PERISH_1414,Fresh Produce/Cut Salad,22.14,Ambient,22.14,7.44,10.0,6.33,0.367,0
+PERISH_1415,Cooked Rice/Curry,37.31,Ambient,37.31,3.06,6.0,0.0,1.0,1
+PERISH_1416,Dairy/Paneer,31.61,Ambient,31.61,6.69,8.0,0.0,1.0,1
+PERISH_1417,Bakery/Pastry,31.0,Ambient,31.0,6.07,24.0,21.5,0.1042,0
+PERISH_1418,Cooked Meat/Biryani,30.45,Ambient,30.45,2.82,5.0,0.0,1.0,1
+PERISH_1419,Cooked Meat/Biryani,34.22,Refrigerated Carrier,5.63,3.5,5.0,4.41,0.1181,0
+PERISH_1420,Fresh Produce/Cut Salad,27.68,Refrigerated Carrier,4.35,7.23,10.0,9.03,0.0967,0
+PERISH_1421,Fresh Produce/Cut Salad,22.31,Ambient,22.31,6.6,10.0,6.7,0.3298,0
+PERISH_1422,Cooked Meat/Biryani,23.78,Ambient,23.78,7.64,5.0,0.0,1.0,1
+PERISH_1423,Cooked Rice/Curry,25.54,Ambient,25.54,7.74,6.0,0.0,1.0,1
+PERISH_1424,Cooked Meat/Biryani,37.66,Ambient,37.66,4.52,5.0,0.0,1.0,1
+PERISH_1425,Cooked Rice/Curry,18.28,Refrigerated Carrier,6.66,4.75,6.0,5.15,0.142,0
+PERISH_1426,Cooked Meat/Biryani,24.83,Refrigerated Carrier,6.85,7.65,5.0,3.53,0.2945,0
+PERISH_1427,Cooked Meat/Biryani,19.44,Ambient,19.44,5.63,5.0,1.05,0.7909,0
+PERISH_1428,Dairy/Paneer,27.71,Insulated Container,24.02,1.62,8.0,6.8,0.1506,0
+PERISH_1429,Cooked Meat/Biryani,22.26,Ambient,22.26,5.06,5.0,0.33,0.9343,0
+PERISH_1430,Bakery/Pastry,28.37,Insulated Container,24.35,1.05,24.0,23.7,0.0126,0
+PERISH_1431,Bakery/Pastry,30.45,Ambient,30.45,7.51,24.0,20.99,0.1254,0
+PERISH_1432,Cooked Rice/Curry,20.65,Ambient,20.65,4.6,6.0,2.88,0.5202,0
+PERISH_1433,Dairy/Paneer,23.21,Ambient,23.21,2.73,8.0,6.09,0.2385,0
+PERISH_1434,Cooked Rice/Curry,19.98,Ambient,19.98,1.18,6.0,5.25,0.1256,0
+PERISH_1435,Fresh Produce/Cut Salad,20.58,Ambient,20.58,5.9,10.0,7.39,0.2613,0
+PERISH_1436,Cooked Meat/Biryani,37.22,Insulated Container,33.83,7.27,5.0,0.0,1.0,1
+PERISH_1437,Cooked Meat/Biryani,22.71,Insulated Container,19.21,5.85,5.0,0.99,0.8026,0
+PERISH_1438,Fresh Produce/Cut Salad,29.87,Ambient,29.87,1.45,10.0,8.79,0.1206,0
+PERISH_1439,Dairy/Paneer,32.01,Ambient,32.01,6.19,8.0,0.0,1.0,1
+PERISH_1440,Cooked Rice/Curry,19.58,Ambient,19.58,1.94,6.0,4.81,0.1987,0
+PERISH_1441,Bakery/Pastry,37.01,Ambient,37.01,4.52,24.0,21.47,0.1055,0
+PERISH_1442,Bakery/Pastry,33.94,Insulated Container,29.58,3.06,24.0,22.83,0.0488,0
+PERISH_1443,Cooked Rice/Curry,34.64,Ambient,34.64,3.53,6.0,0.0,1.0,1
+PERISH_1444,Cooked Meat/Biryani,32.52,Refrigerated Carrier,6.42,7.38,5.0,3.64,0.2712,0
+PERISH_1445,Dairy/Paneer,24.68,Ambient,24.68,1.3,8.0,6.98,0.1271,0
+PERISH_1446,Cooked Meat/Biryani,20.13,Ambient,20.13,6.34,5.0,0.24,0.9513,0
+PERISH_1447,Cooked Rice/Curry,18.7,Ambient,18.7,2.92,6.0,4.34,0.2767,0
+PERISH_1448,Fresh Produce/Cut Salad,23.97,Ambient,23.97,5.54,10.0,6.9,0.3101,0
+PERISH_1449,Cooked Rice/Curry,21.69,Ambient,21.69,4.23,6.0,2.85,0.5253,0
+PERISH_1450,Cooked Rice/Curry,22.12,Ambient,22.12,5.82,6.0,1.49,0.751,0
+PERISH_1451,Bakery/Pastry,27.79,Insulated Container,21.0,2.65,24.0,23.36,0.0266,0
+PERISH_1452,Cooked Meat/Biryani,32.84,Insulated Container,29.05,0.89,5.0,3.44,0.3125,0
+PERISH_1453,Dairy/Paneer,26.58,Ambient,26.58,1.92,8.0,6.28,0.2155,0
+PERISH_1454,Cooked Rice/Curry,28.38,Ambient,28.38,2.26,6.0,2.97,0.5051,0
+PERISH_1455,Cooked Meat/Biryani,29.67,Ambient,29.67,6.01,5.0,0.0,1.0,1
+PERISH_1456,Fresh Produce/Cut Salad,28.9,Insulated Container,23.26,2.52,10.0,8.66,0.1345,0
+PERISH_1457,Fresh Produce/Cut Salad,32.57,Ambient,32.57,4.46,10.0,5.59,0.4411,0
+PERISH_1458,Fresh Produce/Cut Salad,18.08,Insulated Container,11.93,8.0,10.0,8.1,0.1903,0
+PERISH_1459,Fresh Produce/Cut Salad,32.55,Ambient,32.55,1.36,10.0,8.65,0.1347,0
+PERISH_1460,Bakery/Pastry,25.52,Ambient,25.52,6.17,24.0,22.1,0.0793,0
+PERISH_1461,Dairy/Paneer,24.27,Insulated Container,18.47,5.15,8.0,5.49,0.3137,0
+PERISH_1462,Bakery/Pastry,34.04,Ambient,34.04,4.0,24.0,22.07,0.0803,0
+PERISH_1463,Bakery/Pastry,32.81,Insulated Container,29.43,1.39,24.0,23.47,0.0219,0
+PERISH_1464,Dairy/Paneer,30.5,Ambient,30.5,7.6,8.0,0.0,1.0,1
+PERISH_1465,Fresh Produce/Cut Salad,21.47,Ambient,21.47,5.94,10.0,7.2,0.2797,0
+PERISH_1466,Bakery/Pastry,18.65,Insulated Container,15.11,6.08,24.0,22.95,0.0436,0
+PERISH_1467,Cooked Meat/Biryani,21.1,Ambient,21.1,2.76,5.0,2.72,0.4552,0
+PERISH_1468,Cooked Meat/Biryani,35.77,Ambient,35.77,0.96,5.0,1.91,0.6186,0
+PERISH_1469,Cooked Rice/Curry,37.73,Ambient,37.73,0.92,6.0,3.31,0.4485,0
+PERISH_1470,Cooked Rice/Curry,27.2,Ambient,27.2,2.6,6.0,2.86,0.5241,0
+PERISH_1471,Dairy/Paneer,35.71,Insulated Container,30.42,0.58,8.0,7.32,0.0855,0
+PERISH_1472,Dairy/Paneer,24.38,Ambient,24.38,4.95,8.0,4.22,0.4726,0
+PERISH_1473,Fresh Produce/Cut Salad,25.79,Ambient,25.79,2.31,10.0,8.54,0.1461,0
+PERISH_1474,Bakery/Pastry,19.8,Ambient,19.8,2.43,24.0,23.45,0.0228,0
+PERISH_1475,Dairy/Paneer,38.0,Insulated Container,34.43,0.52,8.0,7.18,0.102,0
+PERISH_1476,Dairy/Paneer,34.84,Ambient,34.84,2.07,8.0,4.63,0.4206,0
+PERISH_1477,Fresh Produce/Cut Salad,18.03,Ambient,18.03,7.21,10.0,7.33,0.2667,0
+PERISH_1478,Dairy/Paneer,19.81,Ambient,19.81,7.61,8.0,3.89,0.5135,0
+PERISH_1479,Dairy/Paneer,24.31,Insulated Container,17.76,6.42,8.0,5.05,0.3693,0
+PERISH_1480,Cooked Meat/Biryani,26.02,Insulated Container,19.81,3.13,5.0,2.72,0.4554,0
+PERISH_1481,Dairy/Paneer,21.03,Insulated Container,17.27,6.49,8.0,5.13,0.3594,0
+PERISH_1482,Fresh Produce/Cut Salad,18.94,Refrigerated Carrier,4.28,1.82,10.0,9.76,0.0243,0
+PERISH_1483,Fresh Produce/Cut Salad,25.8,Refrigerated Carrier,6.22,4.84,10.0,9.25,0.0748,0
+PERISH_1484,Dairy/Paneer,37.44,Ambient,37.44,1.69,8.0,4.7,0.4119,0
+PERISH_1485,Bakery/Pastry,25.81,Ambient,25.81,5.49,24.0,22.28,0.0718,0
+PERISH_1486,Dairy/Paneer,28.88,Insulated Container,23.46,6.05,8.0,3.69,0.5393,0
+PERISH_1487,Cooked Meat/Biryani,33.95,Ambient,33.95,5.9,5.0,0.0,1.0,1
+PERISH_1488,Bakery/Pastry,35.84,Ambient,35.84,2.65,24.0,22.6,0.0584,0
+PERISH_1489,Dairy/Paneer,26.01,Insulated Container,20.35,4.62,8.0,5.4,0.3254,0
+PERISH_1490,Cooked Rice/Curry,35.66,Ambient,35.66,4.05,6.0,0.0,1.0,1
+PERISH_1491,Cooked Meat/Biryani,37.5,Ambient,37.5,6.82,5.0,0.0,1.0,1
+PERISH_1492,Bakery/Pastry,24.82,Refrigerated Carrier,6.68,7.25,24.0,23.24,0.0315,0
+PERISH_1493,Dairy/Paneer,27.06,Refrigerated Carrier,7.1,6.77,8.0,6.69,0.164,0
+PERISH_1494,Fresh Produce/Cut Salad,30.14,Ambient,30.14,6.87,10.0,4.2,0.5801,0
+PERISH_1495,Cooked Meat/Biryani,29.25,Insulated Container,25.42,6.22,5.0,0.0,1.0,1
+PERISH_1496,Cooked Meat/Biryani,20.05,Ambient,20.05,4.52,5.0,1.64,0.6728,0
+PERISH_1497,Cooked Rice/Curry,20.86,Refrigerated Carrier,5.28,3.42,6.0,5.47,0.089,0
+PERISH_1498,Fresh Produce/Cut Salad,31.97,Insulated Container,26.16,2.7,10.0,8.25,0.1754,0
+PERISH_1499,Dairy/Paneer,24.23,Ambient,24.23,6.37,8.0,3.19,0.6016,0
+PERISH_1500,Bakery/Pastry,30.62,Ambient,30.62,1.73,24.0,23.3,0.0291,0
+PERISH_1501,Cooked Meat/Biryani,25.52,Ambient,25.52,3.26,5.0,0.9,0.8209,0
+PERISH_1502,Fresh Produce/Cut Salad,34.97,Ambient,34.97,7.16,10.0,1.74,0.8258,0
+PERISH_1503,Cooked Meat/Biryani,23.55,Insulated Container,18.24,7.5,5.0,0.32,0.9351,0
+PERISH_1504,Cooked Meat/Biryani,19.69,Insulated Container,15.25,5.64,5.0,2.4,0.5207,0
+PERISH_1505,Fresh Produce/Cut Salad,25.19,Ambient,25.19,1.11,10.0,9.32,0.0675,0
+PERISH_1506,Cooked Rice/Curry,24.31,Insulated Container,20.36,5.62,6.0,2.29,0.6187,0
+PERISH_1507,Cooked Rice/Curry,32.34,Ambient,32.34,4.54,6.0,0.0,1.0,1
+PERISH_1508,Dairy/Paneer,19.89,Ambient,19.89,1.44,8.0,7.22,0.098,0
+PERISH_1509,Fresh Produce/Cut Salad,36.01,Ambient,36.01,5.49,10.0,3.25,0.675,0
+PERISH_1510,Fresh Produce/Cut Salad,31.02,Ambient,31.02,6.68,10.0,4.02,0.5978,0
+PERISH_1511,Cooked Meat/Biryani,37.6,Insulated Container,34.57,4.97,5.0,0.0,1.0,1
+PERISH_1512,Fresh Produce/Cut Salad,18.2,Insulated Container,13.42,1.62,10.0,9.57,0.0429,0
+PERISH_1513,Dairy/Paneer,28.81,Refrigerated Carrier,6.69,3.94,8.0,7.26,0.0922,0
+PERISH_1514,Fresh Produce/Cut Salad,34.97,Ambient,34.97,7.3,10.0,1.59,0.8407,0
+PERISH_1515,Cooked Meat/Biryani,23.14,Insulated Container,18.12,6.51,5.0,0.99,0.8017,0
+PERISH_1516,Cooked Rice/Curry,34.6,Ambient,34.6,5.48,6.0,0.0,1.0,1
+PERISH_1517,Bakery/Pastry,28.52,Ambient,28.52,5.89,24.0,21.87,0.0888,0
+PERISH_1518,Cooked Meat/Biryani,37.36,Insulated Container,32.24,7.17,5.0,0.0,1.0,1
+PERISH_1519,Cooked Rice/Curry,30.91,Insulated Container,25.88,7.19,6.0,0.0,1.0,1
+PERISH_1520,Cooked Meat/Biryani,23.32,Ambient,23.32,6.75,5.0,0.0,1.0,1
+PERISH_1521,Cooked Rice/Curry,32.55,Ambient,32.55,5.25,6.0,0.0,1.0,1
+PERISH_1522,Fresh Produce/Cut Salad,23.56,Ambient,23.56,4.24,10.0,7.7,0.2304,0
+PERISH_1523,Fresh Produce/Cut Salad,35.14,Insulated Container,31.32,5.63,10.0,4.86,0.5138,0
+PERISH_1524,Fresh Produce/Cut Salad,37.2,Ambient,37.2,5.45,10.0,2.77,0.7232,0
+PERISH_1525,Cooked Meat/Biryani,23.98,Ambient,23.98,6.11,5.0,0.0,1.0,1
+PERISH_1526,Fresh Produce/Cut Salad,35.13,Ambient,35.13,3.47,10.0,5.96,0.404,0
+PERISH_1527,Dairy/Paneer,35.72,Insulated Container,29.53,6.31,8.0,0.96,0.8797,0
+PERISH_1528,Dairy/Paneer,35.75,Ambient,35.75,1.53,8.0,5.35,0.3311,0
+PERISH_1529,Cooked Rice/Curry,21.14,Insulated Container,17.06,7.61,6.0,2.29,0.619,0
+PERISH_1530,Dairy/Paneer,21.62,Ambient,21.62,6.01,8.0,4.27,0.466,0
+PERISH_1531,Cooked Rice/Curry,28.3,Ambient,28.3,6.31,6.0,0.0,1.0,1
+PERISH_1532,Cooked Meat/Biryani,25.57,Insulated Container,19.74,7.66,5.0,0.0,1.0,1
+PERISH_1533,Bakery/Pastry,31.14,Ambient,31.14,1.99,24.0,23.17,0.0344,0
+PERISH_1534,Dairy/Paneer,37.38,Ambient,37.38,4.13,8.0,0.0,1.0,1
+PERISH_1535,Fresh Produce/Cut Salad,34.82,Ambient,34.82,7.98,10.0,0.89,0.9106,0
+PERISH_1536,Cooked Rice/Curry,32.42,Insulated Container,25.5,2.23,6.0,3.67,0.3879,0
+PERISH_1537,Fresh Produce/Cut Salad,35.66,Ambient,35.66,7.61,10.0,0.84,0.9165,0
+PERISH_1538,Dairy/Paneer,35.04,Ambient,35.04,3.17,8.0,2.77,0.654,0
+PERISH_1539,Cooked Rice/Curry,33.33,Insulated Container,27.74,5.43,6.0,0.0,1.0,1
+PERISH_1540,Bakery/Pastry,28.94,Insulated Container,23.45,5.37,24.0,22.52,0.0618,0
+PERISH_1541,Fresh Produce/Cut Salad,20.54,Ambient,20.54,4.94,10.0,7.82,0.2183,0
+PERISH_1542,Bakery/Pastry,26.12,Ambient,26.12,7.78,24.0,21.52,0.1033,0
+PERISH_1543,Dairy/Paneer,27.85,Ambient,27.85,6.78,8.0,1.31,0.8358,0
+PERISH_1544,Cooked Rice/Curry,30.08,Ambient,30.08,2.74,6.0,1.75,0.7088,0
+PERISH_1545,Cooked Rice/Curry,25.77,Insulated Container,21.13,3.83,6.0,3.29,0.4518,0
+PERISH_1546,Dairy/Paneer,33.61,Ambient,33.61,2.01,8.0,5.0,0.3744,0
+PERISH_1547,Dairy/Paneer,34.82,Insulated Container,30.68,0.77,8.0,7.07,0.1165,0
+PERISH_1548,Fresh Produce/Cut Salad,36.3,Insulated Container,33.09,6.91,10.0,2.94,0.7064,0
+PERISH_1549,Cooked Rice/Curry,34.91,Ambient,34.91,6.49,6.0,0.0,1.0,1
+PERISH_1550,Cooked Meat/Biryani,32.94,Ambient,32.94,2.07,5.0,0.0,1.0,1
+PERISH_1551,Dairy/Paneer,22.51,Insulated Container,18.77,2.09,8.0,6.96,0.13,0
+PERISH_1552,Cooked Meat/Biryani,36.16,Insulated Container,32.83,5.97,5.0,0.0,1.0,1
+PERISH_1553,Cooked Meat/Biryani,35.17,Ambient,35.17,2.24,5.0,0.0,1.0,1
+PERISH_1554,Cooked Meat/Biryani,22.41,Insulated Container,17.41,7.44,5.0,0.73,0.8539,0
+PERISH_1555,Bakery/Pastry,27.2,Ambient,27.2,5.05,24.0,22.29,0.0711,0
+PERISH_1556,Cooked Rice/Curry,29.18,Ambient,29.18,3.02,6.0,1.66,0.7239,0
+PERISH_1557,Cooked Rice/Curry,19.72,Ambient,19.72,4.69,6.0,3.07,0.4877,0
+PERISH_1558,Dairy/Paneer,32.87,Ambient,32.87,6.13,8.0,0.0,1.0,1
+PERISH_1559,Cooked Meat/Biryani,29.71,Insulated Container,23.86,0.56,5.0,4.39,0.1214,0
+PERISH_1560,Bakery/Pastry,29.08,Ambient,29.08,0.51,24.0,23.81,0.008,0
+PERISH_1561,Dairy/Paneer,22.8,Ambient,22.8,2.93,8.0,6.01,0.2482,0
+PERISH_1562,Cooked Meat/Biryani,21.8,Ambient,21.8,6.64,5.0,0.0,1.0,1
+PERISH_1563,Cooked Meat/Biryani,24.82,Ambient,24.82,6.11,5.0,0.0,1.0,1
+PERISH_1564,Cooked Rice/Curry,19.57,Ambient,19.57,7.11,6.0,1.63,0.7285,0
+PERISH_1565,Fresh Produce/Cut Salad,25.52,Ambient,25.52,7.44,10.0,5.37,0.4626,0
+PERISH_1566,Bakery/Pastry,36.84,Ambient,36.84,6.05,24.0,20.64,0.14,0
+PERISH_1567,Dairy/Paneer,26.75,Insulated Container,22.6,3.05,8.0,5.96,0.2546,0
+PERISH_1568,Cooked Meat/Biryani,33.81,Ambient,33.81,3.9,5.0,0.0,1.0,1
+PERISH_1569,Bakery/Pastry,35.09,Ambient,35.09,6.12,24.0,20.89,0.1297,0
+PERISH_1570,Fresh Produce/Cut Salad,23.04,Ambient,23.04,7.41,10.0,6.11,0.3888,0
+PERISH_1571,Cooked Rice/Curry,29.01,Ambient,29.01,7.58,6.0,0.0,1.0,1
+PERISH_1572,Cooked Rice/Curry,28.47,Ambient,28.47,1.38,6.0,4.14,0.3099,0
+PERISH_1573,Fresh Produce/Cut Salad,36.73,Insulated Container,30.68,2.81,10.0,7.54,0.246,0
+PERISH_1574,Cooked Meat/Biryani,19.14,Ambient,19.14,5.55,5.0,1.22,0.7558,0
+PERISH_1575,Cooked Rice/Curry,21.99,Ambient,21.99,3.28,6.0,3.49,0.4191,0
+PERISH_1576,Bakery/Pastry,24.11,Insulated Container,18.0,4.43,24.0,23.1,0.0376,0
+PERISH_1577,Cooked Rice/Curry,34.37,Insulated Container,28.6,1.79,6.0,3.56,0.4072,0
+PERISH_1578,Dairy/Paneer,32.87,Insulated Container,27.67,3.79,8.0,4.31,0.4609,0
+PERISH_1579,Cooked Meat/Biryani,28.49,Ambient,28.49,5.3,5.0,0.0,1.0,1
+PERISH_1580,Cooked Meat/Biryani,19.71,Insulated Container,13.53,3.87,5.0,3.5,0.3004,0
+PERISH_1581,Bakery/Pastry,19.81,Ambient,19.81,4.23,24.0,23.05,0.0397,0
+PERISH_1582,Fresh Produce/Cut Salad,35.93,Insulated Container,32.57,5.64,10.0,4.42,0.5579,0
+PERISH_1583,Dairy/Paneer,26.76,Ambient,26.76,3.57,8.0,4.75,0.4062,0
+PERISH_1584,Fresh Produce/Cut Salad,26.36,Ambient,26.36,2.38,10.0,8.43,0.1567,0
+PERISH_1585,Dairy/Paneer,32.59,Ambient,32.59,4.7,8.0,1.48,0.8148,0
+PERISH_1586,Bakery/Pastry,24.93,Insulated Container,18.91,6.1,24.0,22.69,0.0544,0
+PERISH_1587,Fresh Produce/Cut Salad,32.89,Ambient,32.89,1.64,10.0,8.35,0.1655,0
+PERISH_1588,Cooked Rice/Curry,30.93,Ambient,30.93,7.05,6.0,0.0,1.0,1
+PERISH_1589,Fresh Produce/Cut Salad,20.63,Insulated Container,16.62,6.94,10.0,7.68,0.2324,0
+PERISH_1590,Dairy/Paneer,18.87,Insulated Container,12.86,2.46,8.0,7.23,0.0958,0
+PERISH_1591,Bakery/Pastry,24.19,Ambient,24.19,5.71,24.0,22.36,0.0682,0
+PERISH_1592,Dairy/Paneer,25.03,Ambient,25.03,4.58,8.0,4.33,0.4588,0
+PERISH_1593,Bakery/Pastry,34.06,Ambient,34.06,3.61,24.0,22.25,0.0727,0
+PERISH_1594,Dairy/Paneer,32.82,Ambient,32.82,5.46,8.0,0.29,0.9632,0
+PERISH_1595,Dairy/Paneer,25.65,Ambient,25.65,2.78,8.0,5.66,0.2922,0
+PERISH_1596,Fresh Produce/Cut Salad,22.54,Insulated Container,16.35,3.55,10.0,8.83,0.1165,0
+PERISH_1597,Fresh Produce/Cut Salad,28.9,Refrigerated Carrier,4.39,5.46,10.0,9.27,0.0733,0
+PERISH_1598,Cooked Rice/Curry,26.77,Ambient,26.77,2.14,6.0,3.5,0.4159,0
+PERISH_1599,Cooked Rice/Curry,21.08,Ambient,21.08,5.79,6.0,1.92,0.6804,0
+PERISH_1600,Cooked Meat/Biryani,29.83,Insulated Container,23.84,7.15,5.0,0.0,1.0,1
+PERISH_1601,Cooked Meat/Biryani,29.92,Ambient,29.92,1.17,5.0,2.77,0.4451,0
+PERISH_1602,Cooked Meat/Biryani,28.99,Ambient,28.99,6.93,5.0,0.0,1.0,1
+PERISH_1603,Fresh Produce/Cut Salad,22.47,Ambient,22.47,7.5,10.0,6.21,0.3788,0
+PERISH_1604,Fresh Produce/Cut Salad,31.29,Ambient,31.29,5.82,10.0,4.71,0.5293,0
+PERISH_1605,Cooked Meat/Biryani,22.76,Ambient,22.76,7.54,5.0,0.0,1.0,1
+PERISH_1606,Bakery/Pastry,33.8,Insulated Container,27.85,5.29,24.0,22.15,0.0771,0
+PERISH_1607,Dairy/Paneer,31.58,Refrigerated Carrier,5.63,1.06,8.0,7.82,0.0226,0
+PERISH_1608,Cooked Rice/Curry,20.28,Ambient,20.28,4.39,6.0,3.12,0.4797,0
+PERISH_1609,Fresh Produce/Cut Salad,26.99,Ambient,26.99,6.78,10.0,5.35,0.4648,0
+PERISH_1610,Cooked Rice/Curry,23.74,Ambient,23.74,2.6,6.0,3.67,0.3881,0
+PERISH_1611,Cooked Meat/Biryani,23.7,Refrigerated Carrier,7.9,6.45,5.0,3.61,0.2776,0
+PERISH_1612,Fresh Produce/Cut Salad,30.21,Ambient,30.21,2.48,10.0,7.89,0.2107,0
+PERISH_1613,Cooked Meat/Biryani,35.4,Ambient,35.4,5.27,5.0,0.0,1.0,1
+PERISH_1614,Bakery/Pastry,23.75,Ambient,23.75,6.03,24.0,22.31,0.0704,0
+PERISH_1615,Dairy/Paneer,29.76,Ambient,29.76,1.54,8.0,6.26,0.2179,0
+PERISH_1616,Cooked Meat/Biryani,28.06,Insulated Container,21.56,2.87,5.0,2.52,0.4955,0
+PERISH_1617,Cooked Rice/Curry,36.82,Ambient,36.82,6.96,6.0,0.0,1.0,1
+PERISH_1618,Cooked Meat/Biryani,24.66,Ambient,24.66,1.44,5.0,3.33,0.334,0
+PERISH_1619,Cooked Meat/Biryani,27.35,Refrigerated Carrier,5.25,2.64,5.0,4.57,0.0855,0
+PERISH_1620,Bakery/Pastry,20.96,Ambient,20.96,1.24,24.0,23.7,0.0124,0
+PERISH_1621,Fresh Produce/Cut Salad,22.39,Ambient,22.39,3.98,10.0,8.0,0.1999,0
+PERISH_1622,Cooked Rice/Curry,32.79,Ambient,32.79,3.7,6.0,0.0,1.0,1
+PERISH_1623,Bakery/Pastry,21.59,Ambient,21.59,1.25,24.0,23.69,0.0129,0
+PERISH_1624,Bakery/Pastry,33.91,Ambient,33.91,4.08,24.0,22.05,0.0814,0
+PERISH_1625,Fresh Produce/Cut Salad,28.71,Ambient,28.71,7.52,10.0,4.22,0.578,0
+PERISH_1626,Fresh Produce/Cut Salad,28.41,Refrigerated Carrier,4.86,7.81,10.0,8.91,0.1088,0
+PERISH_1627,Dairy/Paneer,19.2,Ambient,19.2,4.38,8.0,5.74,0.2821,0
+PERISH_1628,Cooked Rice/Curry,26.1,Ambient,26.1,7.49,6.0,0.0,1.0,1
+PERISH_1629,Cooked Meat/Biryani,24.46,Ambient,24.46,7.51,5.0,0.0,1.0,1
+PERISH_1630,Bakery/Pastry,25.33,Ambient,25.33,5.14,24.0,22.43,0.0655,0
+PERISH_1631,Fresh Produce/Cut Salad,29.71,Insulated Container,23.73,4.94,10.0,7.28,0.2716,0
+PERISH_1632,Cooked Rice/Curry,24.62,Ambient,24.62,6.78,6.0,0.0,1.0,1
+PERISH_1633,Cooked Meat/Biryani,29.98,Ambient,29.98,1.04,5.0,3.02,0.3962,0
+PERISH_1634,Cooked Rice/Curry,31.8,Ambient,31.8,5.02,6.0,0.0,1.0,1
+PERISH_1635,Cooked Meat/Biryani,30.56,Refrigerated Carrier,6.54,2.56,5.0,4.52,0.0954,0
+PERISH_1636,Dairy/Paneer,22.52,Insulated Container,18.59,7.05,8.0,4.54,0.4327,0
+PERISH_1637,Fresh Produce/Cut Salad,24.07,Ambient,24.07,3.45,10.0,8.06,0.1941,0
+PERISH_1638,Cooked Rice/Curry,37.16,Ambient,37.16,4.27,6.0,0.0,1.0,1
+PERISH_1639,Cooked Meat/Biryani,24.73,Ambient,24.73,2.96,5.0,1.53,0.6933,0
+PERISH_1640,Dairy/Paneer,21.61,Insulated Container,18.49,4.14,8.0,5.98,0.2525,0
+PERISH_1641,Cooked Rice/Curry,22.12,Ambient,22.12,2.91,6.0,3.75,0.3758,0
+PERISH_1642,Dairy/Paneer,18.1,Ambient,18.1,7.52,8.0,4.44,0.4448,0
+PERISH_1643,Cooked Rice/Curry,20.99,Ambient,20.99,4.32,6.0,2.98,0.5041,0
+PERISH_1644,Bakery/Pastry,27.54,Insulated Container,22.61,6.76,24.0,22.22,0.0742,0
+PERISH_1645,Dairy/Paneer,20.31,Ambient,20.31,6.51,8.0,4.35,0.4567,0
+PERISH_1646,Cooked Rice/Curry,22.59,Ambient,22.59,2.0,6.0,4.39,0.2689,0
+PERISH_1647,Bakery/Pastry,23.25,Ambient,23.25,0.89,24.0,23.76,0.0101,0
+PERISH_1648,Cooked Rice/Curry,34.02,Refrigerated Carrier,4.28,3.33,6.0,5.53,0.0783,0
+PERISH_1649,Bakery/Pastry,36.54,Ambient,36.54,5.36,24.0,21.06,0.1223,0
+PERISH_1650,Fresh Produce/Cut Salad,25.59,Insulated Container,20.94,7.33,10.0,6.67,0.333,0
+PERISH_1651,Fresh Produce/Cut Salad,35.32,Insulated Container,28.81,1.79,10.0,8.61,0.1386,0
+PERISH_1652,Bakery/Pastry,18.79,Insulated Container,13.0,3.52,24.0,23.46,0.0224,0
+PERISH_1653,Dairy/Paneer,24.41,Ambient,24.41,1.2,8.0,7.08,0.115,0
+PERISH_1654,Bakery/Pastry,19.07,Ambient,19.07,3.84,24.0,23.17,0.0346,0
+PERISH_1655,Fresh Produce/Cut Salad,33.33,Ambient,33.33,4.23,10.0,5.61,0.4395,0
+PERISH_1656,Dairy/Paneer,29.86,Ambient,29.86,4.53,8.0,2.82,0.647,0
+PERISH_1657,Cooked Rice/Curry,33.27,Ambient,33.27,1.52,6.0,2.91,0.5152,0
+PERISH_1658,Bakery/Pastry,37.47,Ambient,37.47,6.43,24.0,20.31,0.1536,0
+PERISH_1659,Bakery/Pastry,26.94,Insulated Container,22.5,0.55,24.0,23.86,0.006,0
+PERISH_1660,Bakery/Pastry,31.55,Refrigerated Carrier,6.13,5.77,24.0,23.42,0.0242,0
+PERISH_1661,Cooked Rice/Curry,37.38,Insulated Container,32.69,7.5,6.0,0.0,1.0,1
+PERISH_1662,Cooked Rice/Curry,35.01,Ambient,35.01,3.61,6.0,0.0,1.0,1
+PERISH_1663,Dairy/Paneer,30.03,Ambient,30.03,0.96,8.0,6.9,0.1381,0
+PERISH_1664,Fresh Produce/Cut Salad,26.72,Insulated Container,20.64,6.12,10.0,7.28,0.2719,0
+PERISH_1665,Cooked Rice/Curry,31.45,Insulated Container,27.03,4.32,6.0,0.85,0.8591,0
+PERISH_1666,Cooked Rice/Curry,34.85,Ambient,34.85,2.77,6.0,0.0,1.0,1
+PERISH_1667,Cooked Rice/Curry,34.1,Insulated Container,27.89,3.27,6.0,1.8,0.7003,0
+PERISH_1668,Cooked Rice/Curry,22.8,Refrigerated Carrier,6.32,1.13,6.0,5.8,0.0325,0
+PERISH_1669,Cooked Rice/Curry,27.11,Insulated Container,23.17,5.79,6.0,1.07,0.821,0
+PERISH_1670,Cooked Rice/Curry,21.74,Insulated Container,17.33,6.73,6.0,2.63,0.5618,0
+PERISH_1671,Cooked Meat/Biryani,24.92,Ambient,24.92,6.77,5.0,0.0,1.0,1
+PERISH_1672,Fresh Produce/Cut Salad,22.97,Ambient,22.97,0.62,10.0,9.68,0.0322,0
+PERISH_1673,Dairy/Paneer,21.83,Insulated Container,17.87,4.28,8.0,6.01,0.2485,0
+PERISH_1674,Fresh Produce/Cut Salad,19.47,Ambient,19.47,7.21,10.0,7.05,0.2953,0
+PERISH_1675,Fresh Produce/Cut Salad,34.34,Insulated Container,28.92,7.7,10.0,4.0,0.6,0
+PERISH_1676,Cooked Meat/Biryani,19.53,Insulated Container,16.51,6.0,5.0,1.85,0.6291,0
+PERISH_1677,Bakery/Pastry,31.33,Ambient,31.33,2.63,24.0,22.9,0.046,0
+PERISH_1678,Cooked Rice/Curry,27.08,Refrigerated Carrier,7.99,6.98,6.0,4.57,0.2378,0
+PERISH_1679,Cooked Meat/Biryani,35.26,Ambient,35.26,2.5,5.0,0.0,1.0,1
+PERISH_1680,Bakery/Pastry,30.92,Refrigerated Carrier,5.53,1.63,24.0,23.84,0.0066,0
+PERISH_1681,Fresh Produce/Cut Salad,33.7,Ambient,33.7,6.46,10.0,3.13,0.6872,0
+PERISH_1682,Bakery/Pastry,35.57,Refrigerated Carrier,5.94,4.45,24.0,23.56,0.0185,0
+PERISH_1683,Dairy/Paneer,35.76,Ambient,35.76,3.91,8.0,1.22,0.8474,0
+PERISH_1684,Dairy/Paneer,36.22,Ambient,36.22,7.57,8.0,0.0,1.0,1
+PERISH_1685,Fresh Produce/Cut Salad,26.73,Ambient,26.73,5.25,10.0,6.46,0.3541,0
+PERISH_1686,Bakery/Pastry,25.76,Refrigerated Carrier,6.09,2.32,24.0,23.77,0.0097,0
+PERISH_1687,Fresh Produce/Cut Salad,18.39,Ambient,18.39,7.8,10.0,7.04,0.2961,0
+PERISH_1688,Cooked Meat/Biryani,21.65,Insulated Container,16.43,4.8,5.0,2.5,0.4997,0
+PERISH_1689,Cooked Rice/Curry,18.18,Ambient,18.18,2.43,6.0,4.68,0.2195,0
+PERISH_1690,Cooked Meat/Biryani,27.68,Ambient,27.68,5.36,5.0,0.0,1.0,1
+PERISH_1691,Bakery/Pastry,30.37,Ambient,30.37,2.82,24.0,22.87,0.047,0
+PERISH_1692,Fresh Produce/Cut Salad,27.64,Ambient,27.64,6.17,10.0,5.58,0.4419,0
+PERISH_1693,Fresh Produce/Cut Salad,24.19,Insulated Container,18.58,2.9,10.0,8.88,0.1116,0
+PERISH_1694,Cooked Rice/Curry,37.35,Refrigerated Carrier,7.98,2.91,6.0,5.4,0.0992,0
+PERISH_1695,Fresh Produce/Cut Salad,24.25,Insulated Container,19.14,4.15,10.0,8.34,0.166,0
+PERISH_1696,Cooked Meat/Biryani,26.32,Refrigerated Carrier,5.63,5.9,5.0,4.0,0.1992,0
+PERISH_1697,Cooked Meat/Biryani,28.34,Insulated Container,25.08,7.31,5.0,0.0,1.0,1
+PERISH_1698,Dairy/Paneer,32.02,Insulated Container,27.05,1.35,8.0,6.74,0.1571,0
+PERISH_1699,Bakery/Pastry,26.2,Ambient,26.2,4.11,24.0,22.68,0.0549,0
+PERISH_1700,Cooked Rice/Curry,27.57,Insulated Container,20.93,1.79,6.0,4.75,0.2078,0
+PERISH_1701,Dairy/Paneer,36.36,Refrigerated Carrier,6.95,1.98,8.0,7.62,0.0474,0
+PERISH_1702,Dairy/Paneer,36.92,Insulated Container,32.86,1.49,8.0,5.89,0.2641,0
+PERISH_1703,Cooked Rice/Curry,32.4,Ambient,32.4,6.15,6.0,0.0,1.0,1
+PERISH_1704,Cooked Meat/Biryani,19.54,Insulated Container,15.59,2.8,5.0,3.66,0.2673,0
+PERISH_1705,Cooked Meat/Biryani,35.8,Insulated Container,30.73,2.53,5.0,0.0,1.0,1
+PERISH_1706,Fresh Produce/Cut Salad,23.75,Ambient,23.75,6.03,10.0,6.68,0.3323,0
+PERISH_1707,Dairy/Paneer,30.58,Insulated Container,27.38,5.74,8.0,2.52,0.6847,0
+PERISH_1708,Bakery/Pastry,27.17,Ambient,27.17,2.47,24.0,23.17,0.0347,0
+PERISH_1709,Cooked Meat/Biryani,34.36,Insulated Container,29.93,3.1,5.0,0.0,1.0,1
+PERISH_1710,Dairy/Paneer,37.24,Ambient,37.24,5.39,8.0,0.0,1.0,1
+PERISH_1711,Fresh Produce/Cut Salad,28.03,Ambient,28.03,2.25,10.0,8.34,0.1655,0
+PERISH_1712,Cooked Meat/Biryani,24.3,Ambient,24.3,4.14,5.0,0.35,0.9296,0
+PERISH_1713,Bakery/Pastry,29.85,Ambient,29.85,3.35,24.0,22.7,0.0542,0
+PERISH_1714,Dairy/Paneer,36.29,Insulated Container,30.26,1.35,8.0,6.42,0.198,0
+PERISH_1715,Bakery/Pastry,28.84,Insulated Container,22.11,1.48,24.0,23.62,0.0158,0
+PERISH_1716,Dairy/Paneer,32.69,Insulated Container,29.36,5.27,8.0,2.2,0.7253,0
+PERISH_1717,Cooked Rice/Curry,36.68,Ambient,36.68,1.88,6.0,0.96,0.8406,0
+PERISH_1718,Bakery/Pastry,25.66,Ambient,25.66,6.46,24.0,21.99,0.0837,0
+PERISH_1719,Cooked Rice/Curry,35.44,Insulated Container,29.32,1.03,6.0,4.5,0.2507,0
+PERISH_1720,Bakery/Pastry,29.31,Refrigerated Carrier,7.65,5.86,24.0,23.35,0.027,0
+PERISH_1721,Cooked Rice/Curry,37.47,Ambient,37.47,3.79,6.0,0.0,1.0,1
+PERISH_1722,Dairy/Paneer,35.9,Insulated Container,32.46,7.79,8.0,0.0,1.0,1
+PERISH_1723,Dairy/Paneer,29.23,Insulated Container,25.09,1.05,8.0,7.16,0.1056,0
+PERISH_1724,Bakery/Pastry,24.77,Insulated Container,18.3,4.05,24.0,23.16,0.0349,0
+PERISH_1725,Dairy/Paneer,33.07,Insulated Container,29.98,7.76,8.0,0.0,1.0,1
+PERISH_1726,Fresh Produce/Cut Salad,28.64,Ambient,28.64,2.63,10.0,7.98,0.2015,0
+PERISH_1727,Bakery/Pastry,27.6,Ambient,27.6,4.52,24.0,22.44,0.0649,0
+PERISH_1728,Fresh Produce/Cut Salad,35.07,Ambient,35.07,7.36,10.0,1.47,0.8532,0
+PERISH_1729,Bakery/Pastry,24.41,Ambient,24.41,4.64,24.0,22.65,0.0562,0
+PERISH_1730,Dairy/Paneer,32.41,Ambient,32.41,3.83,8.0,2.75,0.6565,0
+PERISH_1731,Cooked Rice/Curry,31.4,Insulated Container,28.08,0.5,6.0,5.34,0.1096,0
+PERISH_1732,Bakery/Pastry,25.72,Ambient,25.72,4.14,24.0,22.71,0.0538,0
+PERISH_1733,Cooked Meat/Biryani,20.52,Ambient,20.52,1.42,5.0,3.89,0.2223,0
+PERISH_1734,Dairy/Paneer,26.6,Ambient,26.6,7.06,8.0,1.64,0.7953,0
+PERISH_1735,Fresh Produce/Cut Salad,33.27,Insulated Container,30.07,7.94,10.0,3.32,0.6679,0
+PERISH_1736,Cooked Meat/Biryani,20.81,Ambient,20.81,5.17,5.0,0.85,0.8295,0
+PERISH_1737,Cooked Rice/Curry,28.9,Refrigerated Carrier,7.37,2.63,6.0,5.49,0.0842,0
+PERISH_1738,Cooked Meat/Biryani,37.24,Ambient,37.24,4.61,5.0,0.0,1.0,1
+PERISH_1739,Cooked Rice/Curry,21.21,Ambient,21.21,7.84,6.0,0.41,0.9323,0
+PERISH_1740,Fresh Produce/Cut Salad,24.98,Insulated Container,19.46,7.75,10.0,6.83,0.3172,0
+PERISH_1741,Fresh Produce/Cut Salad,25.47,Ambient,25.47,5.52,10.0,6.58,0.3422,0
+PERISH_1742,Dairy/Paneer,34.66,Insulated Container,31.54,2.73,8.0,4.48,0.4397,0
+PERISH_1743,Dairy/Paneer,28.53,Ambient,28.53,2.77,8.0,5.12,0.3598,0
+PERISH_1744,Cooked Meat/Biryani,37.45,Ambient,37.45,5.05,5.0,0.0,1.0,1
+PERISH_1745,Cooked Rice/Curry,22.92,Ambient,22.92,4.49,6.0,2.26,0.6225,0
+PERISH_1746,Cooked Meat/Biryani,22.16,Insulated Container,16.51,6.6,5.0,1.54,0.6924,0
+PERISH_1747,Bakery/Pastry,19.96,Ambient,19.96,4.82,24.0,22.9,0.0457,0
+PERISH_1748,Bakery/Pastry,36.84,Ambient,36.84,4.39,24.0,21.56,0.1016,0
+PERISH_1749,Dairy/Paneer,33.67,Ambient,33.67,7.41,8.0,0.0,1.0,1
+PERISH_1750,Cooked Rice/Curry,28.67,Ambient,28.67,7.58,6.0,0.0,1.0,1
+PERISH_1751,Cooked Rice/Curry,28.25,Ambient,28.25,2.51,6.0,2.67,0.5547,0
+PERISH_1752,Cooked Meat/Biryani,32.13,Ambient,32.13,7.55,5.0,0.0,1.0,1
+PERISH_1753,Cooked Rice/Curry,18.27,Refrigerated Carrier,4.3,1.72,6.0,5.76,0.0405,0
+PERISH_1754,Bakery/Pastry,37.7,Ambient,37.7,7.59,24.0,19.6,0.1835,0
+PERISH_1755,Dairy/Paneer,22.68,Insulated Container,18.12,2.52,8.0,6.8,0.1494,0
+PERISH_1756,Dairy/Paneer,27.6,Ambient,27.6,3.3,8.0,4.8,0.3997,0
+PERISH_1757,Cooked Meat/Biryani,28.29,Insulated Container,23.22,1.29,5.0,3.69,0.2618,0
+PERISH_1758,Bakery/Pastry,26.45,Ambient,26.45,2.74,24.0,23.11,0.037,0
+PERISH_1759,Bakery/Pastry,25.26,Insulated Container,19.52,2.38,24.0,23.47,0.022,0
+PERISH_1760,Dairy/Paneer,34.83,Insulated Container,30.7,4.85,8.0,2.12,0.7349,0
+PERISH_1761,Bakery/Pastry,23.73,Insulated Container,20.63,3.68,24.0,23.13,0.0362,0
+PERISH_1762,Fresh Produce/Cut Salad,32.78,Ambient,32.78,6.59,10.0,3.39,0.6608,0
+PERISH_1763,Dairy/Paneer,31.72,Ambient,31.72,2.37,8.0,4.9,0.3872,0
+PERISH_1764,Fresh Produce/Cut Salad,29.45,Ambient,29.45,3.53,10.0,7.15,0.2852,0
+PERISH_1765,Fresh Produce/Cut Salad,28.26,Ambient,28.26,4.22,10.0,6.85,0.3148,0
+PERISH_1766,Cooked Rice/Curry,29.94,Ambient,29.94,3.68,6.0,0.35,0.9409,0
+PERISH_1767,Fresh Produce/Cut Salad,28.32,Insulated Container,21.87,2.79,10.0,8.65,0.1349,0
+PERISH_1768,Bakery/Pastry,21.64,Insulated Container,17.85,1.14,24.0,23.77,0.0096,0
+PERISH_1769,Cooked Meat/Biryani,21.76,Ambient,21.76,5.4,5.0,0.25,0.9501,0
+PERISH_1770,Cooked Meat/Biryani,25.35,Ambient,25.35,1.25,5.0,3.44,0.3114,0
+PERISH_1771,Dairy/Paneer,31.32,Ambient,31.32,2.65,8.0,4.65,0.4194,0
+PERISH_1772,Cooked Meat/Biryani,26.63,Insulated Container,21.55,6.63,5.0,0.0,1.0,1
+PERISH_1773,Bakery/Pastry,22.55,Ambient,22.55,2.6,24.0,23.32,0.0284,0
+PERISH_1774,Dairy/Paneer,33.51,Insulated Container,26.68,3.88,8.0,4.48,0.4395,0
+PERISH_1775,Bakery/Pastry,34.85,Ambient,34.85,6.2,24.0,20.88,0.1299,0
+PERISH_1776,Cooked Meat/Biryani,20.33,Ambient,20.33,4.52,5.0,1.54,0.6923,0
+PERISH_1777,Bakery/Pastry,31.54,Ambient,31.54,4.23,24.0,22.21,0.0747,0
+PERISH_1778,Fresh Produce/Cut Salad,37.67,Ambient,37.67,7.71,10.0,0.0,1.0,1
+PERISH_1779,Cooked Rice/Curry,34.91,Ambient,34.91,5.08,6.0,0.0,1.0,1
+PERISH_1780,Fresh Produce/Cut Salad,25.47,Insulated Container,19.87,3.38,10.0,8.58,0.1423,0
+PERISH_1781,Cooked Rice/Curry,23.83,Ambient,23.83,3.02,6.0,3.28,0.454,0
+PERISH_1782,Cooked Rice/Curry,29.65,Insulated Container,26.09,5.74,6.0,0.0,1.0,1
+PERISH_1783,Cooked Rice/Curry,35.43,Ambient,35.43,3.85,6.0,0.0,1.0,1
+PERISH_1784,Dairy/Paneer,32.51,Insulated Container,28.51,1.11,8.0,6.85,0.1434,0
+PERISH_1785,Dairy/Paneer,26.42,Ambient,26.42,7.71,8.0,1.15,0.8564,0
+PERISH_1786,Fresh Produce/Cut Salad,36.67,Insulated Container,32.99,6.94,10.0,2.95,0.7048,0
+PERISH_1787,Fresh Produce/Cut Salad,35.22,Ambient,35.22,1.09,10.0,8.73,0.1273,0
+PERISH_1788,Cooked Meat/Biryani,35.34,Ambient,35.34,7.65,5.0,0.0,1.0,1
+PERISH_1789,Fresh Produce/Cut Salad,34.66,Ambient,34.66,1.44,10.0,8.38,0.1625,0
+PERISH_1790,Dairy/Paneer,22.5,Ambient,22.5,5.61,8.0,4.28,0.4653,0
+PERISH_1791,Dairy/Paneer,29.23,Ambient,29.23,1.89,8.0,5.93,0.2584,0
+PERISH_1792,Cooked Meat/Biryani,18.45,Insulated Container,12.17,1.35,5.0,4.55,0.0908,0
+PERISH_1793,Fresh Produce/Cut Salad,28.99,Insulated Container,24.69,6.11,10.0,6.41,0.3591,0
+PERISH_1794,Dairy/Paneer,28.12,Insulated Container,23.7,4.7,8.0,4.59,0.4266,0
+PERISH_1795,Bakery/Pastry,32.47,Insulated Container,27.76,2.56,24.0,23.11,0.037,0
+PERISH_1796,Cooked Meat/Biryani,20.39,Ambient,20.39,2.18,5.0,3.32,0.3363,0
+PERISH_1797,Cooked Meat/Biryani,33.78,Ambient,33.78,3.13,5.0,0.0,1.0,1
+PERISH_1798,Cooked Rice/Curry,23.85,Insulated Container,19.18,7.06,6.0,1.81,0.6981,0
+PERISH_1799,Cooked Rice/Curry,21.34,Insulated Container,17.33,0.85,6.0,5.57,0.0709,0
+PERISH_1800,Fresh Produce/Cut Salad,32.08,Ambient,32.08,7.59,10.0,2.73,0.7273,0
+PERISH_1801,Fresh Produce/Cut Salad,35.11,Ambient,35.11,4.48,10.0,4.79,0.521,0
+PERISH_1802,Cooked Rice/Curry,21.77,Ambient,21.77,4.31,6.0,2.77,0.539,0
+PERISH_1803,Dairy/Paneer,34.43,Insulated Container,30.03,0.71,8.0,7.17,0.1032,0
+PERISH_1804,Cooked Meat/Biryani,35.88,Ambient,35.88,7.4,5.0,0.0,1.0,1
+PERISH_1805,Fresh Produce/Cut Salad,18.75,Ambient,18.75,3.25,10.0,8.73,0.1268,0
+PERISH_1806,Cooked Rice/Curry,32.93,Ambient,32.93,0.56,6.0,4.89,0.1849,0
+PERISH_1807,Bakery/Pastry,36.65,Insulated Container,30.71,4.16,24.0,22.31,0.0704,0
+PERISH_1808,Bakery/Pastry,25.89,Ambient,25.89,0.51,24.0,23.84,0.0067,0
+PERISH_1809,Cooked Rice/Curry,27.78,Ambient,27.78,3.37,6.0,1.7,0.7163,0
+PERISH_1810,Cooked Meat/Biryani,28.44,Ambient,28.44,1.06,5.0,3.25,0.3498,0
+PERISH_1811,Cooked Meat/Biryani,32.5,Ambient,32.5,7.21,5.0,0.0,1.0,1
+PERISH_1812,Bakery/Pastry,34.21,Ambient,34.21,3.31,24.0,22.39,0.067,0
+PERISH_1813,Dairy/Paneer,23.62,Ambient,23.62,5.51,8.0,4.02,0.4971,0
+PERISH_1814,Cooked Meat/Biryani,24.25,Insulated Container,17.86,7.36,5.0,0.58,0.8833,0
+PERISH_1815,Cooked Rice/Curry,22.22,Ambient,22.22,2.85,6.0,3.77,0.3711,0
+PERISH_1816,Cooked Rice/Curry,34.81,Ambient,34.81,4.05,6.0,0.0,1.0,1
+PERISH_1817,Cooked Meat/Biryani,24.41,Refrigerated Carrier,5.75,6.08,5.0,3.96,0.2079,0
+PERISH_1818,Cooked Meat/Biryani,19.85,Ambient,19.85,5.97,5.0,0.64,0.872,0
+PERISH_1819,Dairy/Paneer,25.46,Ambient,25.46,1.59,8.0,6.68,0.1647,0
+PERISH_1820,Cooked Meat/Biryani,33.01,Insulated Container,28.71,4.16,5.0,0.0,1.0,1
+PERISH_1821,Bakery/Pastry,34.76,Refrigerated Carrier,4.42,7.12,24.0,23.35,0.0269,0
+PERISH_1822,Cooked Meat/Biryani,19.13,Ambient,19.13,0.68,5.0,4.54,0.0924,0
+PERISH_1823,Cooked Rice/Curry,26.77,Ambient,26.77,2.47,6.0,3.12,0.4804,0
+PERISH_1824,Cooked Rice/Curry,28.29,Ambient,28.29,2.0,6.0,3.34,0.4441,0
+PERISH_1825,Dairy/Paneer,33.58,Insulated Container,28.3,0.65,8.0,7.34,0.0829,0
+PERISH_1826,Bakery/Pastry,34.16,Ambient,34.16,1.92,24.0,23.07,0.0389,0
+PERISH_1827,Cooked Meat/Biryani,21.13,Insulated Container,14.76,6.87,5.0,1.98,0.6044,0
+PERISH_1828,Cooked Meat/Biryani,28.01,Ambient,28.01,3.18,5.0,0.0,1.0,1
+PERISH_1829,Cooked Meat/Biryani,31.86,Ambient,31.86,7.03,5.0,0.0,1.0,1
+PERISH_1830,Cooked Meat/Biryani,21.49,Refrigerated Carrier,7.95,2.92,5.0,4.37,0.1262,0
+PERISH_1831,Fresh Produce/Cut Salad,29.56,Refrigerated Carrier,4.29,6.12,10.0,9.19,0.0815,0
+PERISH_1832,Bakery/Pastry,21.45,Ambient,21.45,4.85,24.0,22.8,0.0499,0
+PERISH_1833,Bakery/Pastry,19.87,Insulated Container,15.63,6.26,24.0,22.89,0.0463,0
+PERISH_1834,Cooked Rice/Curry,29.39,Ambient,29.39,6.04,6.0,0.0,1.0,1
+PERISH_1835,Bakery/Pastry,29.86,Insulated Container,25.2,7.52,24.0,21.72,0.095,0
+PERISH_1836,Dairy/Paneer,35.95,Insulated Container,32.55,2.48,8.0,4.56,0.4299,0
+PERISH_1837,Bakery/Pastry,29.21,Insulated Container,24.85,5.71,24.0,22.3,0.0708,0
+PERISH_1838,Fresh Produce/Cut Salad,27.59,Ambient,27.59,0.62,10.0,9.56,0.0442,0
+PERISH_1839,Cooked Meat/Biryani,25.34,Ambient,25.34,2.28,5.0,2.18,0.5643,0
+PERISH_1840,Cooked Meat/Biryani,20.89,Ambient,20.89,5.71,5.0,0.38,0.9243,0
+PERISH_1841,Cooked Meat/Biryani,37.71,Refrigerated Carrier,4.02,4.66,5.0,4.34,0.1318,0
+PERISH_1842,Cooked Meat/Biryani,36.57,Ambient,36.57,0.91,5.0,1.86,0.6276,0
+PERISH_1843,Cooked Rice/Curry,36.67,Ambient,36.67,4.57,6.0,0.0,1.0,1
+PERISH_1844,Fresh Produce/Cut Salad,37.19,Ambient,37.19,3.39,10.0,5.51,0.4491,0
+PERISH_1845,Cooked Meat/Biryani,36.29,Insulated Container,32.98,2.06,5.0,0.0,1.0,1
+PERISH_1846,Fresh Produce/Cut Salad,21.28,Ambient,21.28,6.02,10.0,7.2,0.2799,0
+PERISH_1847,Dairy/Paneer,29.99,Insulated Container,25.78,1.78,8.0,6.49,0.1891,0
+PERISH_1848,Cooked Rice/Curry,20.57,Insulated Container,14.02,3.84,6.0,4.59,0.2349,0
+PERISH_1849,Cooked Rice/Curry,29.3,Refrigerated Carrier,6.41,5.52,6.0,5.03,0.161,0
+PERISH_1850,Dairy/Paneer,21.93,Ambient,21.93,5.1,8.0,4.76,0.4051,0
+PERISH_1851,Bakery/Pastry,32.27,Insulated Container,28.14,5.45,24.0,22.07,0.0805,0
+PERISH_1852,Bakery/Pastry,20.06,Ambient,20.06,5.89,24.0,22.65,0.0561,0
+PERISH_1853,Cooked Meat/Biryani,35.16,Refrigerated Carrier,4.92,2.74,5.0,4.57,0.0855,0
+PERISH_1854,Dairy/Paneer,24.82,Insulated Container,19.75,6.52,8.0,4.49,0.4383,0
+PERISH_1855,Dairy/Paneer,30.65,Insulated Container,26.5,2.66,8.0,5.62,0.2975,0
+PERISH_1856,Bakery/Pastry,35.05,Insulated Container,30.48,4.25,24.0,22.29,0.0711,0
+PERISH_1857,Cooked Meat/Biryani,22.39,Insulated Container,16.48,3.72,5.0,3.06,0.3886,0
+PERISH_1858,Bakery/Pastry,20.94,Insulated Container,17.19,6.92,24.0,22.66,0.056,0
+PERISH_1859,Cooked Rice/Curry,18.76,Refrigerated Carrier,5.26,1.42,6.0,5.78,0.0369,0
+PERISH_1860,Fresh Produce/Cut Salad,25.62,Ambient,25.62,7.93,10.0,5.04,0.4963,0
+PERISH_1861,Dairy/Paneer,23.14,Ambient,23.14,0.66,8.0,7.54,0.0571,0
+PERISH_1862,Cooked Rice/Curry,30.3,Ambient,30.3,4.11,6.0,0.0,1.0,1
+PERISH_1863,Cooked Meat/Biryani,29.73,Insulated Container,26.45,5.18,5.0,0.0,1.0,1
+PERISH_1864,Dairy/Paneer,25.62,Insulated Container,20.82,3.59,8.0,5.91,0.2617,0
+PERISH_1865,Fresh Produce/Cut Salad,36.88,Ambient,36.88,3.02,10.0,6.08,0.3925,0
+PERISH_1866,Cooked Rice/Curry,26.1,Insulated Container,22.96,1.44,6.0,4.8,0.2006,0
+PERISH_1867,Cooked Meat/Biryani,21.17,Insulated Container,15.4,3.92,5.0,3.16,0.3674,0
+PERISH_1868,Cooked Rice/Curry,27.42,Ambient,27.42,3.58,6.0,1.57,0.7378,0
+PERISH_1869,Cooked Meat/Biryani,19.34,Insulated Container,13.89,3.99,5.0,3.4,0.3205,0
+PERISH_1870,Bakery/Pastry,35.33,Refrigerated Carrier,4.47,0.75,24.0,23.93,0.0028,0
+PERISH_1871,Dairy/Paneer,31.96,Ambient,31.96,6.43,8.0,0.0,1.0,1
+PERISH_1872,Bakery/Pastry,20.7,Ambient,20.7,4.78,24.0,22.87,0.0472,0
+PERISH_1873,Cooked Rice/Curry,35.64,Ambient,35.64,3.57,6.0,0.0,1.0,1
+PERISH_1874,Dairy/Paneer,18.18,Ambient,18.18,5.2,8.0,5.52,0.3097,0
+PERISH_1875,Fresh Produce/Cut Salad,21.87,Ambient,21.87,3.09,10.0,8.5,0.1499,0
+PERISH_1876,Dairy/Paneer,34.78,Refrigerated Carrier,7.57,0.74,8.0,7.85,0.0187,0
+PERISH_1877,Dairy/Paneer,35.43,Ambient,35.43,0.62,8.0,6.96,0.1303,0
+PERISH_1878,Fresh Produce/Cut Salad,25.77,Insulated Container,22.4,3.62,10.0,8.18,0.1818,0
+PERISH_1879,Fresh Produce/Cut Salad,29.28,Insulated Container,24.75,4.21,10.0,7.52,0.2481,0
+PERISH_1880,Dairy/Paneer,24.33,Ambient,24.33,3.5,8.0,5.34,0.3331,0
+PERISH_1881,Cooked Rice/Curry,23.5,Insulated Container,18.57,1.06,6.0,5.4,0.0995,0
+PERISH_1882,Cooked Meat/Biryani,37.65,Ambient,37.65,3.49,5.0,0.0,1.0,1
+PERISH_1883,Bakery/Pastry,29.54,Ambient,29.54,2.16,24.0,23.18,0.0344,0
+PERISH_1884,Cooked Meat/Biryani,27.57,Ambient,27.57,0.83,5.0,3.72,0.2552,0
+PERISH_1885,Cooked Rice/Curry,34.22,Insulated Container,28.55,1.16,6.0,4.43,0.2624,0
+PERISH_1886,Bakery/Pastry,28.75,Ambient,28.75,0.87,24.0,23.68,0.0133,0
+PERISH_1887,Cooked Rice/Curry,31.61,Ambient,31.61,1.41,6.0,3.51,0.4149,0
+PERISH_1888,Fresh Produce/Cut Salad,20.16,Refrigerated Carrier,4.15,3.77,10.0,9.5,0.0497,0
+PERISH_1889,Bakery/Pastry,24.28,Ambient,24.28,5.25,24.0,22.48,0.0631,0
+PERISH_1890,Cooked Meat/Biryani,33.45,Insulated Container,27.37,1.77,5.0,2.35,0.5298,0
+PERISH_1891,Cooked Meat/Biryani,37.55,Ambient,37.55,0.78,5.0,2.07,0.5857,0
+PERISH_1892,Bakery/Pastry,28.2,Ambient,28.2,4.89,24.0,22.26,0.0725,0
+PERISH_1893,Dairy/Paneer,30.96,Ambient,30.96,2.07,8.0,5.44,0.3199,0
+PERISH_1894,Fresh Produce/Cut Salad,37.38,Insulated Container,31.72,7.94,10.0,2.57,0.7432,0
+PERISH_1895,Dairy/Paneer,37.0,Insulated Container,33.78,0.97,8.0,6.53,0.1838,0
+PERISH_1896,Bakery/Pastry,34.53,Insulated Container,27.53,7.35,24.0,21.47,0.1053,0
+PERISH_1897,Bakery/Pastry,18.77,Ambient,18.77,7.09,24.0,22.49,0.0628,0
+PERISH_1898,Fresh Produce/Cut Salad,37.64,Ambient,37.64,7.23,10.0,0.14,0.9858,0
+PERISH_1899,Cooked Meat/Biryani,31.77,Refrigerated Carrier,4.94,5.03,5.0,4.21,0.1574,0
+PERISH_1900,Bakery/Pastry,23.18,Ambient,23.18,0.64,24.0,23.83,0.0073,0
+PERISH_1901,Cooked Meat/Biryani,25.04,Ambient,25.04,3.58,5.0,0.69,0.8627,0
+PERISH_1902,Cooked Meat/Biryani,32.18,Ambient,32.18,2.0,5.0,0.33,0.934,0
+PERISH_1903,Bakery/Pastry,26.94,Ambient,26.94,2.82,24.0,23.06,0.0392,0
+PERISH_1904,Cooked Meat/Biryani,33.68,Insulated Container,27.32,3.9,5.0,0.0,1.0,1
+PERISH_1905,Cooked Rice/Curry,31.74,Insulated Container,26.5,7.35,6.0,0.0,1.0,1
+PERISH_1906,Dairy/Paneer,23.46,Ambient,23.46,2.07,8.0,6.52,0.1846,0
+PERISH_1907,Cooked Rice/Curry,32.11,Ambient,32.11,6.02,6.0,0.0,1.0,1
+PERISH_1908,Bakery/Pastry,19.92,Ambient,19.92,7.42,24.0,22.32,0.0701,0
+PERISH_1909,Fresh Produce/Cut Salad,33.13,Insulated Container,29.97,2.43,10.0,7.97,0.203,0
+PERISH_1910,Cooked Rice/Curry,31.46,Ambient,31.46,6.82,6.0,0.0,1.0,1
+PERISH_1911,Fresh Produce/Cut Salad,31.54,Ambient,31.54,6.29,10.0,4.18,0.5821,0
+PERISH_1912,Dairy/Paneer,32.46,Ambient,32.46,2.05,8.0,5.19,0.3517,0
+PERISH_1913,Fresh Produce/Cut Salad,29.78,Insulated Container,25.93,3.91,10.0,7.5,0.2496,0
+PERISH_1914,Fresh Produce/Cut Salad,22.55,Insulated Container,18.14,4.43,10.0,8.35,0.1654,0
+PERISH_1915,Dairy/Paneer,25.56,Insulated Container,19.16,6.45,8.0,4.69,0.4143,0
+PERISH_1916,Bakery/Pastry,23.43,Ambient,23.43,6.91,24.0,22.1,0.0793,0
+PERISH_1917,Fresh Produce/Cut Salad,19.06,Refrigerated Carrier,7.55,3.93,10.0,9.33,0.0672,0
+PERISH_1918,Bakery/Pastry,27.02,Insulated Container,23.9,1.26,24.0,23.65,0.0148,0
+PERISH_1919,Fresh Produce/Cut Salad,20.77,Ambient,20.77,1.45,10.0,9.35,0.0653,0
+PERISH_1920,Fresh Produce/Cut Salad,31.05,Ambient,31.05,6.3,10.0,4.35,0.5649,0
+PERISH_1921,Fresh Produce/Cut Salad,30.86,Insulated Container,27.36,2.96,10.0,7.92,0.208,0
+PERISH_1922,Fresh Produce/Cut Salad,36.97,Refrigerated Carrier,4.06,1.77,10.0,9.77,0.0232,0
+PERISH_1923,Bakery/Pastry,22.76,Ambient,22.76,6.65,24.0,22.23,0.0736,0
+PERISH_1924,Dairy/Paneer,20.6,Ambient,20.6,5.87,8.0,4.63,0.4207,0
+PERISH_1925,Cooked Rice/Curry,23.0,Ambient,23.0,5.07,6.0,1.75,0.708,0
+PERISH_1926,Dairy/Paneer,27.72,Ambient,27.72,2.85,8.0,5.21,0.3487,0
+PERISH_1927,Cooked Rice/Curry,32.78,Ambient,32.78,7.2,6.0,0.0,1.0,1
+PERISH_1928,Bakery/Pastry,37.01,Ambient,37.01,5.97,24.0,20.65,0.1395,0
+PERISH_1929,Fresh Produce/Cut Salad,22.79,Ambient,22.79,3.29,10.0,8.3,0.1701,0
+PERISH_1930,Cooked Meat/Biryani,37.52,Refrigerated Carrier,4.33,4.49,5.0,4.34,0.1316,0
+PERISH_1931,Cooked Meat/Biryani,32.96,Ambient,32.96,1.35,5.0,1.62,0.676,0
+PERISH_1932,Dairy/Paneer,37.77,Ambient,37.77,3.42,8.0,1.2,0.8496,0
+PERISH_1933,Fresh Produce/Cut Salad,36.21,Ambient,36.21,7.72,10.0,0.38,0.9619,0
+PERISH_1934,Fresh Produce/Cut Salad,32.85,Ambient,32.85,6.28,10.0,3.68,0.6318,0
+PERISH_1935,Bakery/Pastry,18.36,Ambient,18.36,4.12,24.0,23.14,0.0357,0
+PERISH_1936,Dairy/Paneer,32.62,Ambient,32.62,2.32,8.0,4.78,0.4027,0
+PERISH_1937,Cooked Rice/Curry,33.88,Insulated Container,26.94,7.92,6.0,0.0,1.0,1
+PERISH_1938,Fresh Produce/Cut Salad,23.67,Ambient,23.67,0.5,10.0,9.73,0.0275,0
+PERISH_1939,Dairy/Paneer,34.78,Ambient,34.78,0.74,8.0,6.8,0.1502,0
+PERISH_1940,Fresh Produce/Cut Salad,30.17,Ambient,30.17,7.78,10.0,3.41,0.6585,0
+PERISH_1941,Cooked Meat/Biryani,24.21,Insulated Container,19.59,5.12,5.0,1.35,0.7292,0
+PERISH_1942,Dairy/Paneer,26.31,Ambient,26.31,3.52,8.0,4.9,0.388,0
+PERISH_1943,Cooked Rice/Curry,32.17,Ambient,32.17,1.36,6.0,3.48,0.4192,0
+PERISH_1944,Bakery/Pastry,24.42,Ambient,24.42,2.39,24.0,23.3,0.029,0
+PERISH_1945,Cooked Meat/Biryani,21.94,Ambient,21.94,7.22,5.0,0.0,1.0,1
+PERISH_1946,Bakery/Pastry,21.63,Ambient,21.63,5.84,24.0,22.54,0.0607,0
+PERISH_1947,Bakery/Pastry,31.56,Ambient,31.56,4.79,24.0,21.97,0.0847,0
+PERISH_1948,Cooked Rice/Curry,26.41,Ambient,26.41,4.11,6.0,1.35,0.7746,0
+PERISH_1949,Bakery/Pastry,20.16,Insulated Container,14.56,7.9,24.0,22.68,0.055,0
+PERISH_1950,Dairy/Paneer,27.73,Insulated Container,23.58,2.74,8.0,6.03,0.2462,0
+PERISH_1951,Cooked Rice/Curry,32.61,Ambient,32.61,0.8,6.0,4.46,0.2569,0
+PERISH_1952,Cooked Rice/Curry,18.04,Ambient,18.04,2.18,6.0,4.84,0.1939,0
+PERISH_1953,Fresh Produce/Cut Salad,20.99,Refrigerated Carrier,6.08,2.31,10.0,9.65,0.0353,0
+PERISH_1954,Dairy/Paneer,18.39,Insulated Container,14.91,1.51,8.0,7.44,0.0696,0
+PERISH_1955,Dairy/Paneer,25.56,Insulated Container,21.4,2.88,8.0,6.25,0.2192,0
+PERISH_1956,Bakery/Pastry,31.67,Refrigerated Carrier,4.44,0.52,24.0,23.95,0.002,0
+PERISH_1957,Dairy/Paneer,31.28,Ambient,31.28,2.41,8.0,4.95,0.3814,0
+PERISH_1958,Cooked Rice/Curry,24.11,Ambient,24.11,1.68,6.0,4.44,0.2592,0
+PERISH_1959,Cooked Meat/Biryani,35.96,Ambient,35.96,5.99,5.0,0.0,1.0,1
+PERISH_1960,Dairy/Paneer,29.26,Ambient,29.26,2.85,8.0,4.88,0.3895,0
+PERISH_1961,Dairy/Paneer,36.57,Ambient,36.57,6.53,8.0,0.0,1.0,1
+PERISH_1962,Cooked Meat/Biryani,35.96,Ambient,35.96,3.12,5.0,0.0,1.0,1
+PERISH_1963,Dairy/Paneer,37.51,Ambient,37.51,6.21,8.0,0.0,1.0,1
+PERISH_1964,Fresh Produce/Cut Salad,22.06,Insulated Container,16.7,3.89,10.0,8.69,0.1309,0
+PERISH_1965,Cooked Meat/Biryani,32.05,Insulated Container,28.44,6.45,5.0,0.0,1.0,1
+PERISH_1966,Cooked Rice/Curry,24.56,Insulated Container,19.75,5.45,6.0,2.59,0.5679,0
+PERISH_1967,Cooked Meat/Biryani,25.2,Ambient,25.2,5.51,5.0,0.0,1.0,1
+PERISH_1968,Bakery/Pastry,33.96,Refrigerated Carrier,4.04,7.41,24.0,23.34,0.0273,0
+PERISH_1969,Fresh Produce/Cut Salad,22.94,Ambient,22.94,7.97,10.0,5.84,0.4157,0
+PERISH_1970,Cooked Rice/Curry,37.62,Insulated Container,34.28,5.1,6.0,0.0,1.0,1
+PERISH_1971,Bakery/Pastry,33.17,Insulated Container,30.11,0.66,24.0,23.74,0.0109,0
+PERISH_1972,Fresh Produce/Cut Salad,25.3,Insulated Container,20.93,5.09,10.0,7.69,0.2309,0
+PERISH_1973,Bakery/Pastry,19.39,Ambient,19.39,4.92,24.0,22.92,0.0451,0
+PERISH_1974,Dairy/Paneer,28.19,Ambient,28.19,3.67,8.0,4.29,0.4641,0
+PERISH_1975,Cooked Rice/Curry,21.59,Ambient,21.59,2.19,6.0,4.38,0.2698,0
+PERISH_1976,Bakery/Pastry,24.59,Insulated Container,19.82,4.91,24.0,22.89,0.0461,0
+PERISH_1977,Dairy/Paneer,31.45,Ambient,31.45,7.23,8.0,0.0,1.0,1
+PERISH_1978,Fresh Produce/Cut Salad,31.86,Ambient,31.86,1.03,10.0,9.03,0.0975,0
+PERISH_1979,Cooked Meat/Biryani,34.73,Refrigerated Carrier,6.79,6.73,5.0,3.71,0.2573,0
+PERISH_1980,Dairy/Paneer,34.57,Ambient,34.57,6.41,8.0,0.0,1.0,1
+PERISH_1981,Cooked Meat/Biryani,18.81,Ambient,18.81,2.01,5.0,3.68,0.2648,0
+PERISH_1982,Bakery/Pastry,33.17,Insulated Container,26.22,6.45,24.0,21.93,0.0861,0
+PERISH_1983,Dairy/Paneer,18.58,Ambient,18.58,5.04,8.0,5.53,0.3093,0
+PERISH_1984,Bakery/Pastry,35.34,Insulated Container,30.36,6.1,24.0,21.57,0.1014,0
+PERISH_1985,Cooked Rice/Curry,31.92,Ambient,31.92,2.05,6.0,2.29,0.6182,0
+PERISH_1986,Cooked Meat/Biryani,34.51,Refrigerated Carrier,7.46,1.44,5.0,4.7,0.0593,0
+PERISH_1987,Cooked Meat/Biryani,34.06,Insulated Container,29.21,3.74,5.0,0.0,1.0,1
+PERISH_1988,Bakery/Pastry,24.71,Ambient,24.71,5.06,24.0,22.51,0.0622,0
+PERISH_1989,Fresh Produce/Cut Salad,20.5,Ambient,20.5,0.7,10.0,9.69,0.0308,0
+PERISH_1990,Cooked Rice/Curry,33.06,Ambient,33.06,6.58,6.0,0.0,1.0,1
+PERISH_1991,Dairy/Paneer,30.93,Ambient,30.93,6.73,8.0,0.0,1.0,1
+PERISH_1992,Cooked Rice/Curry,27.79,Insulated Container,23.4,6.22,6.0,0.6,0.9,0
+PERISH_1993,Cooked Rice/Curry,28.62,Ambient,28.62,0.89,6.0,4.78,0.2026,0
+PERISH_1994,Cooked Rice/Curry,25.24,Insulated Container,19.42,0.58,6.0,5.65,0.0584,0
+PERISH_1995,Fresh Produce/Cut Salad,26.95,Insulated Container,23.49,6.42,10.0,6.52,0.3479,0
+PERISH_1996,Cooked Rice/Curry,27.52,Insulated Container,22.37,5.67,6.0,1.51,0.7481,0
+PERISH_1997,Dairy/Paneer,25.76,Ambient,25.76,1.78,8.0,6.49,0.1884,0
+PERISH_1998,Bakery/Pastry,21.21,Ambient,21.21,3.06,24.0,23.26,0.031,0
+PERISH_1999,Bakery/Pastry,19.33,Ambient,19.33,6.72,24.0,22.52,0.0615,0
+PERISH_2000,Fresh Produce/Cut Salad,32.06,Ambient,32.06,2.69,10.0,7.43,0.257,0
+PERISH_2001,Cooked Meat/Biryani,19.79,Insulated Container,13.64,7.69,5.0,1.98,0.6034,0
+PERISH_2002,Bakery/Pastry,29.55,Ambient,29.55,3.18,24.0,22.78,0.0507,0
+PERISH_2003,Cooked Meat/Biryani,27.98,Ambient,27.98,7.49,5.0,0.0,1.0,1
+PERISH_2004,Dairy/Paneer,25.13,Insulated Container,20.43,6.74,8.0,4.18,0.4775,0
+PERISH_2005,Dairy/Paneer,28.19,Ambient,28.19,3.35,8.0,4.61,0.4238,0
+PERISH_2006,Bakery/Pastry,37.94,Insulated Container,31.12,6.29,24.0,21.39,0.1088,0
+PERISH_2007,Fresh Produce/Cut Salad,24.36,Insulated Container,19.85,1.74,10.0,9.27,0.0734,0
+PERISH_2008,Fresh Produce/Cut Salad,23.07,Ambient,23.07,2.21,10.0,8.84,0.1163,0
+PERISH_2009,Bakery/Pastry,33.67,Insulated Container,30.66,2.51,24.0,22.98,0.0424,0
+PERISH_2010,Cooked Rice/Curry,18.61,Ambient,18.61,5.85,6.0,2.71,0.5485,0
+PERISH_2011,Cooked Rice/Curry,35.25,Ambient,35.25,7.71,6.0,0.0,1.0,1
+PERISH_2012,Bakery/Pastry,24.68,Insulated Container,21.39,5.96,24.0,22.53,0.0611,0
+PERISH_2013,Bakery/Pastry,22.14,Ambient,22.14,5.41,24.0,22.61,0.0578,0
+PERISH_2014,Cooked Meat/Biryani,29.75,Refrigerated Carrier,5.24,2.46,5.0,4.6,0.0795,0
+PERISH_2015,Cooked Rice/Curry,33.71,Ambient,33.71,5.55,6.0,0.0,1.0,1
+PERISH_2016,Bakery/Pastry,26.83,Ambient,26.83,7.59,24.0,21.49,0.1047,0
+PERISH_2017,Cooked Rice/Curry,21.96,Ambient,21.96,6.83,6.0,0.79,0.868,0
+PERISH_2018,Cooked Meat/Biryani,37.24,Ambient,37.24,7.26,5.0,0.0,1.0,1
+PERISH_2019,Bakery/Pastry,37.07,Ambient,37.07,1.26,24.0,23.29,0.0295,0
+PERISH_2020,Bakery/Pastry,18.31,Ambient,18.31,2.15,24.0,23.55,0.0186,0
+PERISH_2021,Fresh Produce/Cut Salad,19.05,Insulated Container,13.34,7.31,10.0,8.07,0.1929,0
+PERISH_2022,Cooked Rice/Curry,33.64,Ambient,33.64,1.67,6.0,2.51,0.5815,0
+PERISH_2023,Cooked Meat/Biryani,22.96,Refrigerated Carrier,6.88,7.46,5.0,3.56,0.288,0
+PERISH_2024,Fresh Produce/Cut Salad,20.73,Ambient,20.73,6.23,10.0,7.21,0.2789,0
+PERISH_2025,Dairy/Paneer,21.62,Ambient,21.62,6.58,8.0,3.92,0.5101,0
+PERISH_2026,Cooked Meat/Biryani,36.77,Refrigerated Carrier,7.98,1.89,5.0,4.59,0.0822,0
+PERISH_2027,Cooked Meat/Biryani,20.79,Insulated Container,15.57,0.67,5.0,4.68,0.0636,0
+PERISH_2028,Dairy/Paneer,31.3,Insulated Container,27.84,5.68,8.0,2.4,0.7003,0
+PERISH_2029,Fresh Produce/Cut Salad,36.32,Ambient,36.32,2.66,10.0,6.66,0.3337,0
+PERISH_2030,Dairy/Paneer,27.04,Ambient,27.04,6.93,8.0,1.55,0.8058,0
+PERISH_2031,Fresh Produce/Cut Salad,23.04,Refrigerated Carrier,5.83,7.67,10.0,8.85,0.1151,0
+PERISH_2032,Cooked Meat/Biryani,21.26,Insulated Container,15.61,4.17,5.0,3.0,0.3994,0
+PERISH_2033,Dairy/Paneer,27.75,Ambient,27.75,5.73,8.0,2.38,0.7022,0
+PERISH_2034,Cooked Meat/Biryani,31.6,Refrigerated Carrier,4.07,5.26,5.0,4.25,0.1499,0
+PERISH_2035,Cooked Rice/Curry,26.13,Ambient,26.13,4.83,6.0,0.67,0.8884,0
+PERISH_2036,Fresh Produce/Cut Salad,20.73,Ambient,20.73,7.16,10.0,6.8,0.3202,0
+PERISH_2037,Fresh Produce/Cut Salad,31.23,Ambient,31.23,6.63,10.0,3.99,0.601,0
+PERISH_2038,Bakery/Pastry,29.9,Insulated Container,23.69,3.01,24.0,23.16,0.0351,0
+PERISH_2039,Fresh Produce/Cut Salad,20.31,Refrigerated Carrier,5.43,7.77,10.0,8.87,0.113,0
+PERISH_2040,Cooked Rice/Curry,26.26,Insulated Container,23.0,3.54,6.0,3.03,0.4943,0
+PERISH_2041,Fresh Produce/Cut Salad,33.44,Ambient,33.44,6.71,10.0,2.98,0.7017,0
+PERISH_2042,Cooked Rice/Curry,31.12,Ambient,31.12,7.11,6.0,0.0,1.0,1
+PERISH_2043,Cooked Meat/Biryani,36.38,Ambient,36.38,7.25,5.0,0.0,1.0,1
+PERISH_2044,Cooked Rice/Curry,37.05,Ambient,37.05,3.83,6.0,0.0,1.0,1
+PERISH_2045,Dairy/Paneer,23.61,Ambient,23.61,7.99,8.0,2.23,0.7208,0
+PERISH_2046,Cooked Meat/Biryani,21.46,Ambient,21.46,3.08,5.0,2.37,0.527,0
+PERISH_2047,Dairy/Paneer,21.17,Ambient,21.17,2.85,8.0,6.29,0.2132,0
+PERISH_2048,Cooked Rice/Curry,34.09,Insulated Container,27.9,1.53,6.0,4.02,0.3293,0
+PERISH_2049,Bakery/Pastry,34.95,Ambient,34.95,0.57,24.0,23.71,0.012,0
+PERISH_2050,Cooked Meat/Biryani,32.81,Ambient,32.81,4.57,5.0,0.0,1.0,1
+PERISH_2051,Cooked Rice/Curry,25.34,Ambient,25.34,3.52,6.0,2.37,0.6043,0
+PERISH_2052,Cooked Meat/Biryani,32.28,Ambient,32.28,6.96,5.0,0.0,1.0,1
+PERISH_2053,Fresh Produce/Cut Salad,27.75,Ambient,27.75,5.23,10.0,6.23,0.3774,0
+PERISH_2054,Cooked Rice/Curry,21.1,Ambient,21.1,3.27,6.0,3.69,0.3851,0
+PERISH_2055,Cooked Meat/Biryani,37.86,Ambient,37.86,1.3,5.0,0.0,0.9999,0
+PERISH_2056,Fresh Produce/Cut Salad,33.18,Insulated Container,29.77,4.34,10.0,6.43,0.3575,0
+PERISH_2057,Fresh Produce/Cut Salad,21.6,Insulated Container,18.52,4.27,10.0,8.36,0.1636,0
+PERISH_2058,Dairy/Paneer,34.0,Ambient,34.0,3.09,8.0,3.26,0.592,0
+PERISH_2059,Bakery/Pastry,27.34,Insulated Container,22.17,2.3,24.0,23.41,0.0246,0
+PERISH_2060,Cooked Meat/Biryani,23.78,Insulated Container,18.96,6.57,5.0,0.61,0.8787,0
+PERISH_2061,Bakery/Pastry,30.09,Ambient,30.09,6.7,24.0,21.36,0.1098,0
+PERISH_2062,Cooked Meat/Biryani,28.93,Ambient,28.93,4.65,5.0,0.0,1.0,1
+PERISH_2063,Cooked Meat/Biryani,36.54,Ambient,36.54,4.91,5.0,0.0,1.0,1
+PERISH_2064,Cooked Meat/Biryani,21.94,Ambient,21.94,3.6,5.0,1.78,0.6438,0
+PERISH_2065,Dairy/Paneer,25.43,Ambient,25.43,3.87,8.0,4.81,0.3992,0
+PERISH_2066,Dairy/Paneer,21.12,Ambient,21.12,7.1,8.0,3.76,0.5299,0
+PERISH_2067,Bakery/Pastry,18.71,Ambient,18.71,4.23,24.0,23.1,0.0374,0
+PERISH_2068,Dairy/Paneer,18.26,Insulated Container,15.16,1.79,8.0,7.33,0.0838,0
+PERISH_2069,Bakery/Pastry,36.94,Ambient,36.94,1.52,24.0,23.15,0.0354,0
+PERISH_2070,Dairy/Paneer,18.69,Ambient,18.69,1.78,8.0,7.12,0.11,0
+PERISH_2071,Bakery/Pastry,32.2,Ambient,32.2,4.5,24.0,22.02,0.0823,0
+PERISH_2072,Fresh Produce/Cut Salad,37.98,Insulated Container,33.4,7.9,10.0,1.76,0.8242,0
+PERISH_2073,Dairy/Paneer,29.71,Ambient,29.71,2.87,8.0,4.76,0.4049,0
+PERISH_2074,Cooked Meat/Biryani,30.12,Ambient,30.12,4.43,5.0,0.0,1.0,1
+PERISH_2075,Cooked Rice/Curry,23.28,Ambient,23.28,0.59,6.0,5.49,0.0845,0
+PERISH_2076,Cooked Rice/Curry,25.52,Refrigerated Carrier,5.66,0.97,6.0,5.84,0.0263,0
+PERISH_2077,Cooked Rice/Curry,36.56,Ambient,36.56,6.71,6.0,0.0,1.0,1
+PERISH_2078,Cooked Rice/Curry,30.96,Refrigerated Carrier,7.45,6.11,6.0,4.81,0.1977,0
+PERISH_2079,Bakery/Pastry,32.47,Ambient,32.47,6.54,24.0,21.09,0.1214,0
+PERISH_2080,Dairy/Paneer,34.66,Insulated Container,31.4,6.07,8.0,0.26,0.9679,0
+PERISH_2081,Fresh Produce/Cut Salad,31.83,Ambient,31.83,7.13,10.0,3.28,0.6716,0
+PERISH_2082,Cooked Rice/Curry,31.65,Insulated Container,24.88,5.76,6.0,0.3,0.9496,0
+PERISH_2083,Fresh Produce/Cut Salad,32.49,Ambient,32.49,3.53,10.0,6.53,0.347,0
+PERISH_2084,Dairy/Paneer,23.68,Insulated Container,19.67,1.82,8.0,7.03,0.1216,0
+PERISH_2085,Fresh Produce/Cut Salad,25.72,Ambient,25.72,7.87,10.0,5.05,0.4953,0
+PERISH_2086,Cooked Rice/Curry,20.42,Ambient,20.42,3.7,6.0,3.55,0.409,0
+PERISH_2087,Bakery/Pastry,26.38,Ambient,26.38,3.74,24.0,22.79,0.0503,0
+PERISH_2088,Bakery/Pastry,18.62,Insulated Container,13.69,5.13,24.0,23.19,0.034,0
+PERISH_2089,Cooked Rice/Curry,20.02,Ambient,20.02,5.07,6.0,2.75,0.5416,0
+PERISH_2090,Cooked Rice/Curry,21.47,Insulated Container,17.55,7.68,6.0,2.08,0.654,0
+PERISH_2091,Cooked Rice/Curry,26.35,Ambient,26.35,6.02,6.0,0.0,1.0,1
+PERISH_2092,Fresh Produce/Cut Salad,23.06,Ambient,23.06,2.37,10.0,8.76,0.1245,0
+PERISH_2093,Cooked Meat/Biryani,33.84,Ambient,33.84,1.45,5.0,1.07,0.7868,0
+PERISH_2094,Cooked Rice/Curry,36.15,Ambient,36.15,6.85,6.0,0.0,1.0,1
+PERISH_2095,Fresh Produce/Cut Salad,28.71,Ambient,28.71,5.79,10.0,5.55,0.4447,0
+PERISH_2096,Cooked Meat/Biryani,22.61,Ambient,22.61,6.3,5.0,0.0,1.0,1
+PERISH_2097,Dairy/Paneer,34.24,Ambient,34.24,2.9,8.0,3.49,0.5643,0
+PERISH_2098,Cooked Meat/Biryani,29.33,Ambient,29.33,4.04,5.0,0.0,1.0,1
+PERISH_2099,Bakery/Pastry,21.7,Ambient,21.7,1.35,24.0,23.66,0.0141,0
+PERISH_2100,Cooked Rice/Curry,28.18,Ambient,28.18,5.21,6.0,0.0,1.0,1
+PERISH_2101,Fresh Produce/Cut Salad,26.07,Ambient,26.07,1.53,10.0,9.02,0.0985,0
+PERISH_2102,Cooked Rice/Curry,21.16,Ambient,21.16,6.23,6.0,1.57,0.7375,0
+PERISH_2103,Fresh Produce/Cut Salad,20.94,Insulated Container,16.81,4.64,10.0,8.42,0.1575,0
+PERISH_2104,Cooked Meat/Biryani,28.44,Insulated Container,23.02,1.67,5.0,3.35,0.3308,0
+PERISH_2105,Bakery/Pastry,18.73,Ambient,18.73,5.15,24.0,22.91,0.0455,0
+PERISH_2106,Fresh Produce/Cut Salad,29.72,Ambient,29.72,3.18,10.0,7.39,0.2613,0
+PERISH_2107,Bakery/Pastry,22.74,Ambient,22.74,5.2,24.0,22.62,0.0575,0
+PERISH_2108,Dairy/Paneer,26.33,Ambient,26.33,3.39,8.0,5.01,0.3743,0
+PERISH_2109,Cooked Rice/Curry,29.67,Insulated Container,26.64,0.96,6.0,4.89,0.1849,0
+PERISH_2110,Dairy/Paneer,36.87,Ambient,36.87,0.81,8.0,6.48,0.1904,0
+PERISH_2111,Cooked Meat/Biryani,33.97,Ambient,33.97,6.38,5.0,0.0,1.0,1
+PERISH_2112,Cooked Meat/Biryani,35.07,Insulated Container,32.0,2.31,5.0,0.0,1.0,1
+PERISH_2113,Dairy/Paneer,21.71,Refrigerated Carrier,6.61,4.34,8.0,7.19,0.1009,0
+PERISH_2114,Dairy/Paneer,36.4,Ambient,36.4,4.03,8.0,0.7,0.9119,0
+PERISH_2115,Cooked Rice/Curry,36.41,Refrigerated Carrier,5.68,3.81,6.0,5.38,0.1031,0
+PERISH_2116,Fresh Produce/Cut Salad,20.1,Ambient,20.1,3.91,10.0,8.33,0.1673,0
+PERISH_2117,Dairy/Paneer,35.22,Ambient,35.22,5.12,8.0,0.0,1.0,1
+PERISH_2118,Cooked Meat/Biryani,26.36,Insulated Container,21.96,4.74,5.0,0.75,0.8507,0
+PERISH_2119,Bakery/Pastry,32.33,Ambient,32.33,2.18,24.0,23.04,0.0402,0
+PERISH_2120,Bakery/Pastry,29.2,Insulated Container,22.54,1.65,24.0,23.57,0.0181,0
+PERISH_2121,Cooked Meat/Biryani,34.35,Refrigerated Carrier,7.66,7.5,5.0,3.43,0.3146,0
+PERISH_2122,Fresh Produce/Cut Salad,31.79,Insulated Container,27.55,5.94,10.0,5.77,0.4226,0
+PERISH_2123,Fresh Produce/Cut Salad,25.91,Insulated Container,21.72,1.81,10.0,9.13,0.0867,0
+PERISH_2124,Fresh Produce/Cut Salad,20.8,Ambient,20.8,2.92,10.0,8.69,0.1311,0
+PERISH_2125,Cooked Meat/Biryani,36.87,Refrigerated Carrier,7.12,3.24,5.0,4.36,0.1283,0
+PERISH_2126,Fresh Produce/Cut Salad,25.27,Insulated Container,19.52,4.49,10.0,8.15,0.1845,0
+PERISH_2127,Fresh Produce/Cut Salad,29.07,Insulated Container,22.97,7.9,10.0,5.87,0.4126,0
+PERISH_2128,Dairy/Paneer,18.39,Ambient,18.39,6.73,8.0,4.74,0.407,0
+PERISH_2129,Cooked Meat/Biryani,34.58,Ambient,34.58,3.83,5.0,0.0,1.0,1
+PERISH_2130,Cooked Rice/Curry,18.76,Insulated Container,15.13,5.11,6.0,3.92,0.3474,0
+PERISH_2131,Cooked Rice/Curry,18.12,Insulated Container,13.69,4.94,6.0,4.24,0.293,0
+PERISH_2132,Bakery/Pastry,25.87,Ambient,25.87,2.21,24.0,23.31,0.0289,0
+PERISH_2133,Dairy/Paneer,30.87,Insulated Container,26.31,1.16,8.0,6.98,0.1279,0
+PERISH_2134,Dairy/Paneer,33.12,Ambient,33.12,7.73,8.0,0.0,1.0,1
+PERISH_2135,Cooked Meat/Biryani,35.28,Refrigerated Carrier,4.98,6.36,5.0,4.0,0.2,0
+PERISH_2136,Fresh Produce/Cut Salad,23.56,Ambient,23.56,3.49,10.0,8.1,0.1898,0
+PERISH_2137,Dairy/Paneer,29.3,Ambient,29.3,3.04,8.0,4.66,0.4172,0
+PERISH_2138,Dairy/Paneer,29.24,Ambient,29.24,2.11,8.0,5.7,0.2876,0
+PERISH_2139,Fresh Produce/Cut Salad,21.84,Insulated Container,15.02,5.29,10.0,8.42,0.1578,0
+PERISH_2140,Cooked Rice/Curry,31.23,Insulated Container,25.95,4.94,6.0,0.63,0.8943,0
+PERISH_2141,Bakery/Pastry,28.99,Insulated Container,24.41,5.59,24.0,22.38,0.0677,0
+PERISH_2142,Cooked Meat/Biryani,26.59,Ambient,26.59,4.66,5.0,0.0,1.0,1
+PERISH_2143,Cooked Meat/Biryani,30.88,Insulated Container,25.28,3.0,5.0,1.31,0.7384,0
+PERISH_2144,Dairy/Paneer,29.07,Insulated Container,24.56,0.59,8.0,7.55,0.0567,0
+PERISH_2145,Fresh Produce/Cut Salad,31.76,Ambient,31.76,4.34,10.0,5.92,0.4078,0
+PERISH_2146,Cooked Meat/Biryani,22.07,Ambient,22.07,3.05,5.0,2.23,0.5538,0
+PERISH_2147,Fresh Produce/Cut Salad,37.04,Ambient,37.04,6.43,10.0,1.56,0.8439,0
+PERISH_2148,Fresh Produce/Cut Salad,36.64,Ambient,36.64,7.35,10.0,0.59,0.9412,0
+PERISH_2149,Cooked Meat/Biryani,31.79,Ambient,31.79,6.89,5.0,0.0,1.0,1
+PERISH_2150,Cooked Rice/Curry,26.05,Ambient,26.05,1.71,6.0,4.12,0.3127,0
+PERISH_2151,Cooked Rice/Curry,23.73,Ambient,23.73,3.25,6.0,3.09,0.4847,0
+PERISH_2152,Cooked Rice/Curry,36.29,Insulated Container,30.82,1.18,6.0,4.06,0.3238,0
+PERISH_2153,Bakery/Pastry,31.18,Insulated Container,26.24,2.54,24.0,23.18,0.034,0
+PERISH_2154,Fresh Produce/Cut Salad,20.03,Ambient,20.03,7.04,10.0,7.0,0.3002,0
+PERISH_2155,Cooked Meat/Biryani,18.83,Ambient,18.83,2.61,5.0,3.27,0.3451,0
+PERISH_2156,Bakery/Pastry,34.67,Insulated Container,31.24,3.91,24.0,22.37,0.068,0
+PERISH_2157,Cooked Rice/Curry,32.05,Refrigerated Carrier,4.55,5.26,6.0,5.24,0.1271,0
+PERISH_2158,Cooked Meat/Biryani,37.52,Ambient,37.52,2.43,5.0,0.0,1.0,1
+PERISH_2159,Bakery/Pastry,27.8,Ambient,27.8,4.38,24.0,22.47,0.0636,0
+PERISH_2160,Dairy/Paneer,28.33,Ambient,28.33,6.64,8.0,1.21,0.8491,0
+PERISH_2161,Dairy/Paneer,34.8,Ambient,34.8,7.98,8.0,0.0,1.0,1
+PERISH_2162,Cooked Meat/Biryani,35.18,Ambient,35.18,2.21,5.0,0.0,1.0,1
+PERISH_2163,Bakery/Pastry,36.45,Insulated Container,31.88,6.89,24.0,21.02,0.124,0
+PERISH_2164,Dairy/Paneer,23.52,Ambient,23.52,7.48,8.0,2.64,0.6695,0
+PERISH_2165,Dairy/Paneer,23.32,Ambient,23.32,4.36,8.0,4.92,0.3845,0
+PERISH_2166,Bakery/Pastry,25.4,Insulated Container,19.35,6.06,24.0,22.67,0.0554,0
+PERISH_2167,Cooked Rice/Curry,22.09,Ambient,22.09,3.03,6.0,3.66,0.3906,0
+PERISH_2168,Dairy/Paneer,32.95,Insulated Container,27.45,3.81,8.0,4.35,0.4565,0
+PERISH_2169,Cooked Meat/Biryani,34.05,Ambient,34.05,0.81,5.0,2.77,0.4468,0
+PERISH_2170,Fresh Produce/Cut Salad,19.42,Insulated Container,14.37,4.16,10.0,8.82,0.1184,0
+PERISH_2171,Cooked Rice/Curry,27.02,Insulated Container,21.94,7.33,6.0,0.41,0.9313,0
+PERISH_2172,Dairy/Paneer,29.53,Ambient,29.53,6.44,8.0,0.82,0.8975,0
+PERISH_2173,Dairy/Paneer,21.77,Refrigerated Carrier,7.2,3.13,8.0,7.39,0.0766,0
+PERISH_2174,Cooked Meat/Biryani,27.86,Insulated Container,21.65,2.49,5.0,2.83,0.4339,0
+PERISH_2175,Bakery/Pastry,18.84,Ambient,18.84,5.18,24.0,22.89,0.0461,0
+PERISH_2176,Fresh Produce/Cut Salad,37.72,Insulated Container,31.16,7.53,10.0,3.2,0.6801,0
+PERISH_2177,Cooked Rice/Curry,35.6,Insulated Container,29.73,7.71,6.0,0.0,1.0,1
+PERISH_2178,Bakery/Pastry,31.79,Ambient,31.79,7.54,24.0,20.76,0.135,0
+PERISH_2179,Fresh Produce/Cut Salad,32.92,Ambient,32.92,4.41,10.0,5.54,0.4456,0
+PERISH_2180,Fresh Produce/Cut Salad,29.04,Ambient,29.04,5.46,10.0,5.71,0.4289,0
+PERISH_2181,Cooked Meat/Biryani,25.2,Ambient,25.2,7.54,5.0,0.0,1.0,1
+PERISH_2182,Dairy/Paneer,37.23,Insulated Container,32.59,4.34,8.0,1.98,0.7521,0
+PERISH_2183,Cooked Rice/Curry,19.26,Insulated Container,15.52,6.76,6.0,3.14,0.4758,0
+PERISH_2184,Dairy/Paneer,20.7,Ambient,20.7,4.22,8.0,5.56,0.3049,0
+PERISH_2185,Bakery/Pastry,31.12,Ambient,31.12,2.08,24.0,23.14,0.0359,0
+PERISH_2186,Fresh Produce/Cut Salad,26.04,Insulated Container,19.96,7.32,10.0,6.9,0.3103,0
+PERISH_2187,Cooked Rice/Curry,37.2,Insulated Container,33.51,6.65,6.0,0.0,1.0,1
+PERISH_2188,Cooked Rice/Curry,20.64,Ambient,20.64,2.49,6.0,4.31,0.2817,0
+PERISH_2189,Fresh Produce/Cut Salad,33.41,Insulated Container,28.23,5.16,10.0,6.15,0.3846,0
+PERISH_2190,Bakery/Pastry,36.69,Ambient,36.69,0.56,24.0,23.69,0.013,0
+PERISH_2191,Cooked Rice/Curry,26.16,Insulated Container,20.35,1.35,6.0,5.11,0.149,0
+PERISH_2192,Bakery/Pastry,22.54,Refrigerated Carrier,7.33,2.83,24.0,23.69,0.0128,0
+PERISH_2193,Fresh Produce/Cut Salad,18.31,Insulated Container,11.96,7.5,10.0,8.21,0.179,0
+PERISH_2194,Bakery/Pastry,34.57,Ambient,34.57,4.53,24.0,21.75,0.0936,0
+PERISH_2195,Cooked Rice/Curry,26.26,Ambient,26.26,7.08,6.0,0.0,1.0,1
+PERISH_2196,Bakery/Pastry,26.09,Insulated Container,19.38,1.71,24.0,23.62,0.0157,0
+PERISH_2197,Bakery/Pastry,29.66,Refrigerated Carrier,4.26,7.32,24.0,23.34,0.0274,0
+PERISH_2198,Bakery/Pastry,30.63,Ambient,30.63,4.97,24.0,21.99,0.0838,0
+PERISH_2199,Bakery/Pastry,36.22,Ambient,36.22,6.85,24.0,20.31,0.1537,0
+PERISH_2200,Dairy/Paneer,29.79,Ambient,29.79,4.49,8.0,2.9,0.6376,0
+PERISH_2201,Bakery/Pastry,36.55,Insulated Container,32.01,3.52,24.0,22.47,0.0637,0
+PERISH_2202,Cooked Rice/Curry,20.41,Insulated Container,16.51,1.24,6.0,5.43,0.0958,0
+PERISH_2203,Bakery/Pastry,32.69,Ambient,32.69,3.25,24.0,22.54,0.061,0
+PERISH_2204,Bakery/Pastry,24.77,Ambient,24.77,1.45,24.0,23.57,0.0179,0
+PERISH_2205,Dairy/Paneer,31.91,Insulated Container,26.94,5.74,8.0,2.7,0.6625,0
+PERISH_2206,Dairy/Paneer,26.96,Ambient,26.96,1.92,8.0,6.23,0.2215,0
+PERISH_2207,Cooked Rice/Curry,34.65,Insulated Container,28.15,3.51,6.0,1.38,0.77,0
+PERISH_2208,Cooked Meat/Biryani,33.42,Ambient,33.42,2.95,5.0,0.0,1.0,1
+PERISH_2209,Bakery/Pastry,37.79,Ambient,37.79,2.47,24.0,22.56,0.0599,0
+PERISH_2210,Cooked Meat/Biryani,28.14,Insulated Container,21.9,5.66,5.0,0.0,1.0,1
+PERISH_2211,Bakery/Pastry,23.93,Ambient,23.93,2.6,24.0,23.26,0.0307,0
+PERISH_2212,Dairy/Paneer,24.2,Insulated Container,19.67,4.41,8.0,5.64,0.2948,0
+PERISH_2213,Cooked Meat/Biryani,34.21,Insulated Container,30.1,7.82,5.0,0.0,1.0,1
+PERISH_2214,Fresh Produce/Cut Salad,19.6,Refrigerated Carrier,6.89,3.63,10.0,9.41,0.0592,0
+PERISH_2215,Cooked Rice/Curry,36.7,Insulated Container,31.26,6.81,6.0,0.0,1.0,1
+PERISH_2216,Dairy/Paneer,30.53,Refrigerated Carrier,5.87,6.46,8.0,6.87,0.1412,0
+PERISH_2217,Cooked Rice/Curry,29.3,Refrigerated Carrier,7.5,7.62,6.0,4.52,0.2475,0
+PERISH_2218,Bakery/Pastry,36.87,Ambient,36.87,1.24,24.0,23.31,0.0287,0
+PERISH_2219,Cooked Meat/Biryani,34.93,Insulated Container,31.37,4.29,5.0,0.0,1.0,1
+PERISH_2220,Dairy/Paneer,27.87,Ambient,27.87,7.11,8.0,0.98,0.8779,0
+PERISH_2221,Fresh Produce/Cut Salad,23.3,Insulated Container,18.83,3.12,10.0,8.78,0.1224,0
+PERISH_2222,Fresh Produce/Cut Salad,30.04,Insulated Container,23.25,4.2,10.0,7.76,0.2236,0
+PERISH_2223,Cooked Meat/Biryani,32.51,Insulated Container,27.04,2.07,5.0,1.99,0.6028,0
+PERISH_2224,Dairy/Paneer,27.25,Refrigerated Carrier,7.37,1.06,8.0,7.79,0.0262,0
+PERISH_2225,Dairy/Paneer,24.75,Insulated Container,18.69,6.57,8.0,4.75,0.4068,0
+PERISH_2226,Bakery/Pastry,28.6,Ambient,28.6,1.53,24.0,23.44,0.0232,0
+PERISH_2227,Cooked Meat/Biryani,30.65,Ambient,30.65,7.82,5.0,0.0,1.0,1
+PERISH_2228,Bakery/Pastry,31.48,Insulated Container,25.43,4.56,24.0,22.6,0.0584,0
+PERISH_2229,Dairy/Paneer,23.02,Insulated Container,18.72,5.03,8.0,5.5,0.3123,0
+PERISH_2230,Bakery/Pastry,20.25,Insulated Container,16.44,3.11,24.0,23.42,0.0241,0
+PERISH_2231,Fresh Produce/Cut Salad,32.11,Ambient,32.11,4.35,10.0,5.83,0.4174,0
+PERISH_2232,Dairy/Paneer,31.74,Insulated Container,27.06,4.4,8.0,3.9,0.5124,0
+PERISH_2233,Fresh Produce/Cut Salad,19.39,Insulated Container,15.41,6.52,10.0,8.0,0.2001,0
+PERISH_2234,Dairy/Paneer,29.63,Ambient,29.63,6.36,8.0,0.86,0.8922,0
+PERISH_2235,Cooked Meat/Biryani,33.56,Ambient,33.56,4.2,5.0,0.0,1.0,1
+PERISH_2236,Bakery/Pastry,26.19,Ambient,26.19,7.07,24.0,21.74,0.0943,0
+PERISH_2237,Cooked Rice/Curry,21.57,Insulated Container,16.11,7.9,6.0,2.47,0.5878,0
+PERISH_2238,Fresh Produce/Cut Salad,35.58,Insulated Container,31.23,6.6,10.0,4.02,0.5978,0
+PERISH_2239,Cooked Meat/Biryani,36.98,Ambient,36.98,7.99,5.0,0.0,1.0,1
+PERISH_2240,Bakery/Pastry,30.68,Insulated Container,25.52,2.65,24.0,23.18,0.034,0
+PERISH_2241,Fresh Produce/Cut Salad,27.77,Insulated Container,23.59,0.67,10.0,9.64,0.0365,0
+PERISH_2242,Fresh Produce/Cut Salad,18.22,Ambient,18.22,2.84,10.0,8.93,0.1066,0
+PERISH_2243,Cooked Rice/Curry,28.7,Ambient,28.7,1.99,6.0,3.25,0.4575,0
+PERISH_2244,Cooked Rice/Curry,32.03,Ambient,32.03,0.89,6.0,4.36,0.2729,0
+PERISH_2245,Cooked Meat/Biryani,35.93,Insulated Container,32.37,5.31,5.0,0.0,1.0,1
+PERISH_2246,Cooked Meat/Biryani,18.16,Insulated Container,13.66,2.1,5.0,4.18,0.1649,0
+PERISH_2247,Cooked Meat/Biryani,36.98,Ambient,36.98,6.33,5.0,0.0,1.0,1
+PERISH_2248,Fresh Produce/Cut Salad,29.17,Ambient,29.17,0.95,10.0,9.25,0.075,0
+PERISH_2249,Fresh Produce/Cut Salad,21.78,Ambient,21.78,5.76,10.0,7.23,0.2772,0
+PERISH_2250,Cooked Rice/Curry,23.26,Insulated Container,19.6,4.82,6.0,3.03,0.4955,0
+PERISH_2251,Dairy/Paneer,32.28,Refrigerated Carrier,4.06,1.02,8.0,7.85,0.0191,0
+PERISH_2252,Fresh Produce/Cut Salad,37.41,Ambient,37.41,5.87,10.0,2.11,0.7887,0
+PERISH_2253,Fresh Produce/Cut Salad,33.85,Ambient,33.85,7.16,10.0,2.32,0.7682,0
+PERISH_2254,Bakery/Pastry,25.1,Insulated Container,18.8,1.04,24.0,23.78,0.0093,0
+PERISH_2255,Bakery/Pastry,31.26,Insulated Container,28.18,3.06,24.0,22.91,0.0454,0
+PERISH_2256,Cooked Rice/Curry,26.93,Ambient,26.93,3.93,6.0,1.34,0.7759,0
+PERISH_2257,Bakery/Pastry,32.43,Insulated Container,28.16,2.62,24.0,23.07,0.0388,0
+PERISH_2258,Cooked Meat/Biryani,31.8,Ambient,31.8,7.13,5.0,0.0,1.0,1
+PERISH_2259,Bakery/Pastry,34.3,Insulated Container,30.18,7.84,24.0,20.9,0.1291,0
+PERISH_2260,Cooked Meat/Biryani,31.78,Ambient,31.78,5.53,5.0,0.0,1.0,1
+PERISH_2261,Cooked Rice/Curry,34.09,Insulated Container,31.06,7.24,6.0,0.0,1.0,1
+PERISH_2262,Fresh Produce/Cut Salad,19.99,Ambient,19.99,3.22,10.0,8.63,0.1371,0
+PERISH_2263,Cooked Meat/Biryani,21.39,Ambient,21.39,6.74,5.0,0.0,1.0,1
+PERISH_2264,Cooked Rice/Curry,27.91,Refrigerated Carrier,4.86,3.71,6.0,5.45,0.0925,0
+PERISH_2265,Cooked Meat/Biryani,19.9,Refrigerated Carrier,6.18,7.63,5.0,3.63,0.2732,0
+PERISH_2266,Dairy/Paneer,18.79,Ambient,18.79,4.91,8.0,5.55,0.306,0
+PERISH_2267,Bakery/Pastry,28.65,Insulated Container,23.15,1.07,24.0,23.71,0.0121,0
+PERISH_2268,Bakery/Pastry,22.86,Ambient,22.86,5.32,24.0,22.58,0.0591,0
+PERISH_2269,Fresh Produce/Cut Salad,24.45,Refrigerated Carrier,6.69,5.08,10.0,9.19,0.0814,0
+PERISH_2270,Cooked Meat/Biryani,25.27,Refrigerated Carrier,4.69,3.98,5.0,4.39,0.1213,0
+PERISH_2271,Cooked Rice/Curry,36.98,Refrigerated Carrier,5.45,1.09,6.0,5.83,0.0288,0
+PERISH_2272,Bakery/Pastry,22.51,Insulated Container,16.83,0.66,24.0,23.87,0.0052,0
+PERISH_2273,Cooked Rice/Curry,18.68,Ambient,18.68,4.95,6.0,3.2,0.4672,0
+PERISH_2274,Fresh Produce/Cut Salad,27.38,Ambient,27.38,3.01,10.0,7.88,0.2116,0
+PERISH_2275,Dairy/Paneer,27.4,Ambient,27.4,7.66,8.0,0.68,0.9146,0
+PERISH_2276,Bakery/Pastry,24.76,Refrigerated Carrier,4.99,2.82,24.0,23.73,0.0111,0
+PERISH_2277,Cooked Rice/Curry,20.14,Insulated Container,14.79,4.29,6.0,4.31,0.2819,0
+PERISH_2278,Fresh Produce/Cut Salad,19.45,Ambient,19.45,5.68,10.0,7.68,0.2324,0
+PERISH_2279,Bakery/Pastry,24.81,Insulated Container,19.82,5.16,24.0,22.84,0.0485,0
+PERISH_2280,Bakery/Pastry,24.23,Ambient,24.23,7.04,24.0,21.98,0.0844,0
+PERISH_2281,Cooked Rice/Curry,19.03,Ambient,19.03,3.35,6.0,4.04,0.3268,0
+PERISH_2282,Dairy/Paneer,21.15,Ambient,21.15,2.39,8.0,6.57,0.179,0
+PERISH_2283,Cooked Meat/Biryani,26.11,Ambient,26.11,3.03,5.0,0.96,0.8071,0
+PERISH_2284,Cooked Meat/Biryani,36.88,Ambient,36.88,6.53,5.0,0.0,1.0,1
+PERISH_2285,Fresh Produce/Cut Salad,25.11,Ambient,25.11,6.43,10.0,6.11,0.3889,0
+PERISH_2286,Dairy/Paneer,25.94,Ambient,25.94,2.47,8.0,5.88,0.265,0
+PERISH_2287,Dairy/Paneer,19.29,Ambient,19.29,0.91,8.0,7.53,0.0592,0
+PERISH_2288,Fresh Produce/Cut Salad,18.38,Ambient,18.38,6.29,10.0,7.61,0.2389,0
+PERISH_2289,Dairy/Paneer,27.8,Insulated Container,24.71,3.19,8.0,5.5,0.312,0
+PERISH_2290,Fresh Produce/Cut Salad,22.11,Insulated Container,18.12,6.03,10.0,7.75,0.2247,0
+PERISH_2291,Fresh Produce/Cut Salad,26.99,Insulated Container,21.16,7.79,10.0,6.41,0.3593,0
+PERISH_2292,Dairy/Paneer,32.45,Ambient,32.45,1.93,8.0,5.35,0.3311,0
+PERISH_2293,Bakery/Pastry,25.79,Ambient,25.79,6.06,24.0,22.1,0.0791,0
+PERISH_2294,Bakery/Pastry,34.06,Ambient,34.06,3.7,24.0,22.21,0.0745,0
+PERISH_2295,Fresh Produce/Cut Salad,25.71,Insulated Container,22.29,1.69,10.0,9.16,0.0841,0
+PERISH_2296,Bakery/Pastry,36.27,Insulated Container,29.6,2.57,24.0,23.02,0.041,0
+PERISH_2297,Dairy/Paneer,26.76,Ambient,26.76,0.66,8.0,7.4,0.0754,0
+PERISH_2298,Cooked Rice/Curry,31.36,Ambient,31.36,1.2,6.0,3.92,0.3461,0
+PERISH_2299,Dairy/Paneer,31.45,Ambient,31.45,6.37,8.0,0.0,1.0,1
+PERISH_2300,Cooked Meat/Biryani,22.01,Ambient,22.01,2.65,5.0,2.61,0.4788,0
+PERISH_2301,Dairy/Paneer,31.98,Ambient,31.98,7.41,8.0,0.0,1.0,1
+PERISH_2302,Cooked Meat/Biryani,21.91,Insulated Container,16.67,5.31,5.0,2.17,0.5663,0
+PERISH_2303,Dairy/Paneer,35.41,Insulated Container,31.94,3.19,8.0,3.77,0.5289,0
+PERISH_2304,Dairy/Paneer,18.95,Insulated Container,12.82,2.14,8.0,7.33,0.0834,0
+PERISH_2305,Bakery/Pastry,28.3,Insulated Container,23.6,5.64,24.0,22.43,0.0654,0
+PERISH_2306,Fresh Produce/Cut Salad,29.6,Ambient,29.6,7.61,10.0,3.8,0.6204,0
+PERISH_2307,Fresh Produce/Cut Salad,24.58,Ambient,24.58,4.31,10.0,7.49,0.2515,0
+PERISH_2308,Cooked Rice/Curry,36.29,Refrigerated Carrier,5.85,0.65,6.0,5.89,0.018,0
+PERISH_2309,Bakery/Pastry,18.2,Ambient,18.2,2.56,24.0,23.47,0.022,0
+PERISH_2310,Bakery/Pastry,25.87,Ambient,25.87,6.85,24.0,21.85,0.0897,0
+PERISH_2311,Bakery/Pastry,36.0,Ambient,36.0,4.42,24.0,21.64,0.0982,0
+PERISH_2312,Cooked Rice/Curry,34.18,Ambient,34.18,6.36,6.0,0.0,1.0,1
+PERISH_2313,Fresh Produce/Cut Salad,31.44,Ambient,31.44,7.34,10.0,3.26,0.6743,0
+PERISH_2314,Fresh Produce/Cut Salad,27.02,Ambient,27.02,3.14,10.0,7.84,0.216,0
+PERISH_2315,Dairy/Paneer,22.36,Ambient,22.36,5.36,8.0,4.49,0.4394,0
+PERISH_2316,Dairy/Paneer,27.61,Ambient,27.61,4.24,8.0,3.89,0.5144,0
+PERISH_2317,Fresh Produce/Cut Salad,19.47,Insulated Container,15.94,5.22,10.0,8.34,0.1664,0
+PERISH_2318,Dairy/Paneer,32.28,Ambient,32.28,6.02,8.0,0.0,1.0,1
+PERISH_2319,Dairy/Paneer,24.74,Ambient,24.74,4.66,8.0,4.34,0.457,0
+PERISH_2320,Fresh Produce/Cut Salad,27.15,Insulated Container,22.9,2.51,10.0,8.69,0.1306,0
+PERISH_2321,Cooked Meat/Biryani,32.93,Insulated Container,29.85,5.03,5.0,0.0,1.0,1
+PERISH_2322,Bakery/Pastry,30.76,Ambient,30.76,0.57,24.0,23.77,0.0097,0
+PERISH_2323,Fresh Produce/Cut Salad,28.35,Insulated Container,23.96,6.74,10.0,6.23,0.3767,0
+PERISH_2324,Cooked Meat/Biryani,36.62,Insulated Container,32.25,6.81,5.0,0.0,1.0,1
+PERISH_2325,Dairy/Paneer,33.37,Ambient,33.37,2.16,8.0,4.83,0.3963,0
+PERISH_2326,Dairy/Paneer,19.59,Insulated Container,12.84,1.02,8.0,7.68,0.0399,0
+PERISH_2327,Bakery/Pastry,20.94,Refrigerated Carrier,7.54,7.78,24.0,23.14,0.0356,0
+PERISH_2328,Bakery/Pastry,34.41,Insulated Container,30.34,0.84,24.0,23.67,0.0139,0
+PERISH_2329,Dairy/Paneer,34.45,Ambient,34.45,2.54,8.0,3.99,0.5013,0
+PERISH_2330,Bakery/Pastry,28.67,Ambient,28.67,4.36,24.0,22.41,0.0663,0
+PERISH_2331,Fresh Produce/Cut Salad,25.98,Ambient,25.98,5.12,10.0,6.72,0.3279,0
+PERISH_2332,Fresh Produce/Cut Salad,18.83,Ambient,18.83,3.74,10.0,8.54,0.1464,0
+PERISH_2333,Dairy/Paneer,33.37,Ambient,33.37,1.17,8.0,6.29,0.2142,0
+PERISH_2334,Cooked Rice/Curry,18.4,Ambient,18.4,2.4,6.0,4.68,0.2206,0
+PERISH_2335,Dairy/Paneer,18.76,Insulated Container,12.29,4.16,8.0,6.76,0.1549,0
+PERISH_2336,Fresh Produce/Cut Salad,30.91,Refrigerated Carrier,7.14,3.61,10.0,9.4,0.0599,0
+PERISH_2337,Fresh Produce/Cut Salad,27.33,Ambient,27.33,2.79,10.0,8.04,0.1957,0
+PERISH_2338,Bakery/Pastry,32.78,Refrigerated Carrier,6.13,5.19,24.0,23.48,0.0218,0
+PERISH_2339,Fresh Produce/Cut Salad,31.23,Ambient,31.23,0.74,10.0,9.33,0.0671,0
+PERISH_2340,Dairy/Paneer,35.56,Ambient,35.56,6.24,8.0,0.0,1.0,1
+PERISH_2341,Dairy/Paneer,25.29,Insulated Container,19.28,3.15,8.0,6.37,0.204,0
+PERISH_2342,Bakery/Pastry,37.6,Ambient,37.6,7.12,24.0,19.89,0.1711,0
+PERISH_2343,Cooked Rice/Curry,33.42,Ambient,33.42,5.46,6.0,0.0,1.0,1
+PERISH_2344,Fresh Produce/Cut Salad,21.25,Ambient,21.25,7.97,10.0,6.3,0.3697,0
+PERISH_2345,Cooked Meat/Biryani,35.8,Insulated Container,29.56,2.34,5.0,0.71,0.858,0
+PERISH_2346,Bakery/Pastry,33.75,Insulated Container,28.02,3.57,24.0,22.74,0.0524,0
+PERISH_2347,Fresh Produce/Cut Salad,26.14,Ambient,26.14,6.86,10.0,5.56,0.4443,0
+PERISH_2348,Bakery/Pastry,18.14,Refrigerated Carrier,6.11,0.83,24.0,23.92,0.0035,0
+PERISH_2349,Fresh Produce/Cut Salad,29.48,Ambient,29.48,6.97,10.0,4.36,0.5639,0
+PERISH_2350,Dairy/Paneer,29.21,Ambient,29.21,2.99,8.0,4.74,0.4073,0
+PERISH_2351,Cooked Meat/Biryani,25.33,Insulated Container,18.42,4.7,5.0,2.02,0.5958,0
+PERISH_2352,Cooked Rice/Curry,30.87,Ambient,30.87,3.01,6.0,1.0,0.8336,0
+PERISH_2353,Cooked Meat/Biryani,21.49,Ambient,21.49,2.65,5.0,2.73,0.4536,0
+PERISH_2354,Bakery/Pastry,29.6,Ambient,29.6,1.79,24.0,23.31,0.0286,0
+PERISH_2355,Cooked Rice/Curry,26.37,Insulated Container,21.07,6.34,6.0,1.53,0.7443,0
+PERISH_2356,Dairy/Paneer,29.25,Ambient,29.25,7.73,8.0,0.0,1.0,1
+PERISH_2357,Bakery/Pastry,31.47,Insulated Container,27.73,7.18,24.0,21.5,0.104,0
+PERISH_2358,Cooked Meat/Biryani,22.01,Insulated Container,16.01,7.93,5.0,1.04,0.7912,0
+PERISH_2359,Fresh Produce/Cut Salad,20.0,Insulated Container,13.68,5.88,10.0,8.41,0.1592,0
+PERISH_2360,Cooked Meat/Biryani,32.85,Ambient,32.85,3.61,5.0,0.0,1.0,1
+PERISH_2361,Fresh Produce/Cut Salad,29.17,Ambient,29.17,7.38,10.0,4.15,0.5848,0
+PERISH_2362,Dairy/Paneer,36.21,Ambient,36.21,5.23,8.0,0.0,1.0,1
+PERISH_2363,Cooked Rice/Curry,20.55,Ambient,20.55,6.16,6.0,1.86,0.6898,0
+PERISH_2364,Dairy/Paneer,36.77,Ambient,36.77,1.42,8.0,5.36,0.3295,0
+PERISH_2365,Bakery/Pastry,36.15,Ambient,36.15,2.78,24.0,22.51,0.0623,0
+PERISH_2366,Cooked Rice/Curry,30.1,Ambient,30.1,5.11,6.0,0.0,1.0,1
+PERISH_2367,Bakery/Pastry,29.58,Insulated Container,23.47,5.35,24.0,22.52,0.0616,0
+PERISH_2368,Fresh Produce/Cut Salad,34.46,Ambient,34.46,1.27,10.0,8.58,0.1421,0
+PERISH_2369,Fresh Produce/Cut Salad,24.07,Ambient,24.07,1.31,10.0,9.26,0.0741,0
+PERISH_2370,Cooked Meat/Biryani,19.65,Insulated Container,15.86,6.68,5.0,1.72,0.6563,0
+PERISH_2371,Fresh Produce/Cut Salad,19.58,Ambient,19.58,1.19,10.0,9.51,0.0489,0
+PERISH_2372,Fresh Produce/Cut Salad,23.4,Ambient,23.4,4.34,10.0,7.67,0.2333,0
+PERISH_2373,Dairy/Paneer,28.61,Insulated Container,23.83,3.15,8.0,5.69,0.2889,0
+PERISH_2374,Bakery/Pastry,32.84,Insulated Container,28.9,6.18,24.0,21.72,0.0951,0
+PERISH_2375,Cooked Meat/Biryani,33.73,Insulated Container,30.73,6.27,5.0,0.0,1.0,1
+PERISH_2376,Fresh Produce/Cut Salad,29.31,Ambient,29.31,5.87,10.0,5.31,0.4692,0
+PERISH_2377,Cooked Meat/Biryani,24.07,Ambient,24.07,3.03,5.0,1.67,0.6651,0
+PERISH_2378,Bakery/Pastry,37.14,Ambient,37.14,0.95,24.0,23.46,0.0224,0
+PERISH_2379,Fresh Produce/Cut Salad,27.4,Ambient,27.4,3.42,10.0,7.59,0.2413,0
+PERISH_2380,Bakery/Pastry,25.08,Ambient,25.08,5.02,24.0,22.49,0.0631,0
+PERISH_2381,Cooked Rice/Curry,35.41,Ambient,35.41,4.69,6.0,0.0,1.0,1
+PERISH_2382,Cooked Rice/Curry,29.67,Ambient,29.67,7.61,6.0,0.0,1.0,1
+PERISH_2383,Fresh Produce/Cut Salad,34.7,Insulated Container,29.96,1.61,10.0,8.66,0.134,0
+PERISH_2384,Cooked Meat/Biryani,22.34,Ambient,22.34,3.3,5.0,1.93,0.6148,0
+PERISH_2385,Cooked Meat/Biryani,36.29,Refrigerated Carrier,5.27,6.13,5.0,4.01,0.199,0
+PERISH_2386,Cooked Rice/Curry,25.37,Insulated Container,19.56,0.9,6.0,5.44,0.0926,0
+PERISH_2387,Cooked Rice/Curry,36.56,Ambient,36.56,2.99,6.0,0.0,1.0,1
+PERISH_2388,Bakery/Pastry,26.34,Ambient,26.34,4.7,24.0,22.48,0.0632,0
+PERISH_2389,Dairy/Paneer,21.54,Refrigerated Carrier,4.03,0.71,8.0,7.89,0.0133,0
+PERISH_2390,Dairy/Paneer,18.69,Ambient,18.69,5.77,8.0,5.15,0.3569,0
+PERISH_2391,Fresh Produce/Cut Salad,31.08,Ambient,31.08,5.54,10.0,5.02,0.4975,0
+PERISH_2392,Cooked Rice/Curry,37.51,Refrigerated Carrier,7.84,5.12,6.0,4.97,0.1721,0
+PERISH_2393,Bakery/Pastry,35.87,Ambient,35.87,2.69,24.0,22.58,0.0592,0
+PERISH_2394,Cooked Meat/Biryani,37.86,Ambient,37.86,0.59,5.0,2.74,0.4529,0
+PERISH_2395,Bakery/Pastry,30.39,Ambient,30.39,2.24,24.0,23.1,0.0373,0
+PERISH_2396,Fresh Produce/Cut Salad,30.85,Insulated Container,25.06,7.2,10.0,5.67,0.4334,0
+PERISH_2397,Cooked Meat/Biryani,28.24,Ambient,28.24,1.53,5.0,2.52,0.4965,0
+PERISH_2398,Dairy/Paneer,36.3,Insulated Container,32.81,4.53,8.0,1.62,0.7975,0
+PERISH_2399,Dairy/Paneer,22.6,Insulated Container,16.87,1.61,8.0,7.31,0.0865,0
+PERISH_2400,Cooked Meat/Biryani,32.86,Insulated Container,25.9,7.25,5.0,0.0,1.0,1
+PERISH_2401,Dairy/Paneer,30.71,Refrigerated Carrier,5.1,2.78,8.0,7.55,0.0568,0
+PERISH_2402,Fresh Produce/Cut Salad,30.66,Ambient,30.66,4.84,10.0,5.77,0.4226,0
+PERISH_2403,Dairy/Paneer,29.77,Insulated Container,24.78,4.68,8.0,4.32,0.4601,0
+PERISH_2404,Cooked Rice/Curry,26.33,Ambient,26.33,6.18,6.0,0.0,1.0,1
+PERISH_2405,Fresh Produce/Cut Salad,24.96,Refrigerated Carrier,7.86,4.15,10.0,9.27,0.0728,0
+PERISH_2406,Dairy/Paneer,23.31,Ambient,23.31,2.77,8.0,6.05,0.244,0
+PERISH_2407,Dairy/Paneer,37.44,Refrigerated Carrier,5.35,5.13,8.0,7.14,0.1073,0
+PERISH_2408,Fresh Produce/Cut Salad,22.45,Ambient,22.45,2.46,10.0,8.76,0.124,0
+PERISH_2409,Bakery/Pastry,30.67,Ambient,30.67,3.97,24.0,22.39,0.067,0
+PERISH_2410,Bakery/Pastry,30.5,Insulated Container,24.51,2.39,24.0,23.3,0.0291,0
+PERISH_2411,Bakery/Pastry,19.88,Ambient,19.88,6.16,24.0,22.61,0.0581,0
+PERISH_2412,Cooked Rice/Curry,31.66,Ambient,31.66,5.33,6.0,0.0,1.0,1
+PERISH_2413,Cooked Meat/Biryani,20.91,Ambient,20.91,6.78,5.0,0.0,1.0,1
+PERISH_2414,Cooked Rice/Curry,31.64,Ambient,31.64,7.95,6.0,0.0,1.0,1
+PERISH_2415,Cooked Rice/Curry,26.8,Ambient,26.8,1.42,6.0,4.33,0.278,0
+PERISH_2416,Cooked Rice/Curry,20.38,Ambient,20.38,5.37,6.0,2.45,0.5924,0
+PERISH_2417,Dairy/Paneer,23.76,Insulated Container,19.28,7.36,8.0,4.18,0.477,0
+PERISH_2418,Fresh Produce/Cut Salad,33.6,Ambient,33.6,6.38,10.0,3.26,0.6736,0
+PERISH_2419,Cooked Rice/Curry,34.9,Ambient,34.9,4.1,6.0,0.0,1.0,1
+PERISH_2420,Cooked Meat/Biryani,23.6,Insulated Container,18.94,0.9,5.0,4.4,0.12,0
+PERISH_2421,Fresh Produce/Cut Salad,25.32,Ambient,25.32,3.76,10.0,7.7,0.2304,0
+PERISH_2422,Bakery/Pastry,29.07,Ambient,29.07,5.12,24.0,22.09,0.0796,0
+PERISH_2423,Bakery/Pastry,18.67,Ambient,18.67,5.56,24.0,22.82,0.049,0
+PERISH_2424,Dairy/Paneer,27.96,Ambient,27.96,3.93,8.0,4.09,0.4892,0
+PERISH_2425,Bakery/Pastry,22.55,Ambient,22.55,4.07,24.0,22.93,0.0445,0
+PERISH_2426,Bakery/Pastry,19.3,Ambient,19.3,6.22,24.0,22.64,0.0568,0
+PERISH_2427,Dairy/Paneer,31.59,Ambient,31.59,4.03,8.0,2.79,0.6508,0
+PERISH_2428,Fresh Produce/Cut Salad,20.95,Ambient,20.95,1.22,10.0,9.44,0.0556,0
+PERISH_2429,Cooked Rice/Curry,20.72,Ambient,20.72,5.23,6.0,2.43,0.595,0
+PERISH_2430,Fresh Produce/Cut Salad,31.6,Ambient,31.6,1.14,10.0,8.94,0.1062,0
+PERISH_2431,Fresh Produce/Cut Salad,32.35,Ambient,32.35,6.22,10.0,3.94,0.6063,0
+PERISH_2432,Bakery/Pastry,32.33,Ambient,32.33,4.98,24.0,21.8,0.0918,0
+PERISH_2433,Bakery/Pastry,24.43,Ambient,24.43,1.7,24.0,23.51,0.0206,0
+PERISH_2434,Bakery/Pastry,30.89,Ambient,30.89,5.96,24.0,21.55,0.1019,0
+PERISH_2435,Fresh Produce/Cut Salad,37.52,Ambient,37.52,2.98,10.0,5.96,0.4036,0
+PERISH_2436,Dairy/Paneer,35.82,Insulated Container,30.81,7.82,8.0,0.0,1.0,1
+PERISH_2437,Fresh Produce/Cut Salad,28.84,Insulated Container,22.94,1.18,10.0,9.38,0.0617,0
+PERISH_2438,Cooked Meat/Biryani,23.21,Ambient,23.21,0.64,5.0,4.35,0.1292,0
+PERISH_2439,Cooked Rice/Curry,31.44,Ambient,31.44,5.05,6.0,0.0,1.0,1
+PERISH_2440,Fresh Produce/Cut Salad,28.25,Insulated Container,23.36,2.98,10.0,8.4,0.1599,0
+PERISH_2441,Fresh Produce/Cut Salad,29.61,Ambient,29.61,6.3,10.0,4.86,0.5138,0
+PERISH_2442,Cooked Rice/Curry,18.34,Ambient,18.34,3.24,6.0,4.22,0.2963,0
+PERISH_2443,Fresh Produce/Cut Salad,24.73,Ambient,24.73,5.95,10.0,6.5,0.3503,0
+PERISH_2444,Cooked Rice/Curry,21.2,Refrigerated Carrier,4.08,6.4,6.0,5.11,0.1476,0
+PERISH_2445,Dairy/Paneer,24.45,Insulated Container,17.76,7.45,8.0,4.57,0.4286,0
+PERISH_2446,Cooked Rice/Curry,18.24,Ambient,18.24,4.91,6.0,3.33,0.4451,0
+PERISH_2447,Bakery/Pastry,22.26,Ambient,22.26,2.53,24.0,23.35,0.0273,0
+PERISH_2448,Cooked Rice/Curry,32.27,Ambient,32.27,7.45,6.0,0.0,1.0,1
+PERISH_2449,Fresh Produce/Cut Salad,27.42,Ambient,27.42,3.48,10.0,7.54,0.246,0
+PERISH_2450,Fresh Produce/Cut Salad,30.23,Insulated Container,25.24,6.34,10.0,6.13,0.3869,0
+PERISH_2451,Fresh Produce/Cut Salad,27.6,Insulated Container,23.16,5.18,10.0,7.26,0.2742,0
+PERISH_2452,Fresh Produce/Cut Salad,29.7,Ambient,29.7,7.98,10.0,3.45,0.6546,0
+PERISH_2453,Dairy/Paneer,34.58,Ambient,34.58,1.32,8.0,5.9,0.2628,0
+PERISH_2454,Cooked Meat/Biryani,21.28,Insulated Container,18.04,7.67,5.0,0.31,0.9371,0
+PERISH_2455,Bakery/Pastry,24.33,Ambient,24.33,5.58,24.0,22.39,0.0673,0
+PERISH_2456,Bakery/Pastry,33.65,Ambient,33.65,4.58,24.0,21.83,0.0903,0
+PERISH_2457,Bakery/Pastry,34.41,Refrigerated Carrier,5.03,1.46,24.0,23.86,0.0057,0
+PERISH_2458,Cooked Rice/Curry,36.16,Refrigerated Carrier,5.24,2.27,6.0,5.65,0.0588,0
+PERISH_2459,Fresh Produce/Cut Salad,23.95,Ambient,23.95,7.35,10.0,5.9,0.4104,0
+PERISH_2460,Cooked Meat/Biryani,32.19,Ambient,32.19,4.49,5.0,0.0,1.0,1
+PERISH_2461,Fresh Produce/Cut Salad,19.61,Ambient,19.61,6.43,10.0,7.34,0.2659,0
+PERISH_2462,Cooked Meat/Biryani,23.06,Ambient,23.06,7.67,5.0,0.0,1.0,1
+PERISH_2463,Dairy/Paneer,37.48,Insulated Container,33.27,0.95,8.0,6.62,0.1724,0
+PERISH_2464,Fresh Produce/Cut Salad,35.45,Ambient,35.45,5.84,10.0,3.06,0.6938,0
+PERISH_2465,Dairy/Paneer,18.76,Refrigerated Carrier,7.99,1.6,8.0,7.67,0.0419,0
+PERISH_2466,Fresh Produce/Cut Salad,25.01,Ambient,25.01,6.94,10.0,5.83,0.4167,0
+PERISH_2467,Cooked Rice/Curry,20.84,Refrigerated Carrier,5.74,5.79,6.0,5.05,0.1577,0
+PERISH_2468,Dairy/Paneer,18.16,Ambient,18.16,4.19,8.0,6.01,0.2489,0
+PERISH_2469,Cooked Rice/Curry,31.78,Insulated Container,27.04,1.3,6.0,4.44,0.2593,0
+PERISH_2470,Bakery/Pastry,30.45,Insulated Container,26.83,5.4,24.0,22.21,0.0744,0
+PERISH_2471,Bakery/Pastry,37.15,Ambient,37.15,7.01,24.0,20.04,0.1648,0
+PERISH_2472,Dairy/Paneer,34.37,Insulated Container,28.95,3.25,8.0,4.53,0.4338,0
+PERISH_2473,Fresh Produce/Cut Salad,37.41,Ambient,37.41,4.66,10.0,3.74,0.6264,0
+PERISH_2474,Fresh Produce/Cut Salad,37.95,Ambient,37.95,4.2,10.0,4.16,0.5837,0
+PERISH_2475,Cooked Meat/Biryani,22.86,Ambient,22.86,6.47,5.0,0.0,1.0,1
+PERISH_2476,Bakery/Pastry,32.16,Insulated Container,25.59,2.41,24.0,23.25,0.0311,0
+PERISH_2477,Bakery/Pastry,34.5,Ambient,34.5,1.57,24.0,23.22,0.0323,0
+PERISH_2478,Fresh Produce/Cut Salad,35.86,Ambient,35.86,7.15,10.0,1.28,0.8716,0
+PERISH_2479,Dairy/Paneer,27.41,Insulated Container,23.08,7.62,8.0,2.72,0.6596,0
+PERISH_2480,Cooked Rice/Curry,30.95,Ambient,30.95,4.27,6.0,0.0,1.0,1
+PERISH_2481,Cooked Rice/Curry,37.38,Ambient,37.38,5.07,6.0,0.0,1.0,1
+PERISH_2482,Cooked Rice/Curry,37.46,Ambient,37.46,1.65,6.0,1.28,0.7865,0
+PERISH_2483,Bakery/Pastry,30.2,Insulated Container,24.06,1.65,24.0,23.53,0.0197,0
+PERISH_2484,Cooked Meat/Biryani,19.45,Ambient,19.45,2.71,5.0,3.09,0.3812,0
+PERISH_2485,Cooked Meat/Biryani,31.96,Ambient,31.96,1.12,5.0,2.45,0.5102,0
+PERISH_2486,Bakery/Pastry,28.73,Ambient,28.73,2.56,24.0,23.06,0.0391,0
+PERISH_2487,Dairy/Paneer,24.55,Insulated Container,20.25,6.36,8.0,4.45,0.444,0
+PERISH_2488,Bakery/Pastry,34.94,Ambient,34.94,3.32,24.0,22.32,0.0699,0
+PERISH_2489,Bakery/Pastry,19.66,Ambient,19.66,5.31,24.0,22.81,0.0495,0
+PERISH_2490,Dairy/Paneer,31.2,Ambient,31.2,6.0,8.0,0.46,0.943,0
+PERISH_2491,Dairy/Paneer,27.12,Insulated Container,21.08,3.08,8.0,6.16,0.2294,0
+PERISH_2492,Dairy/Paneer,21.08,Ambient,21.08,2.49,8.0,6.52,0.1852,0
+PERISH_2493,Cooked Rice/Curry,31.54,Refrigerated Carrier,6.92,4.07,6.0,5.25,0.1248,0
+PERISH_2494,Bakery/Pastry,34.7,Insulated Container,29.86,7.27,24.0,21.17,0.1178,0
+PERISH_2495,Cooked Meat/Biryani,20.9,Ambient,20.9,4.86,5.0,1.07,0.7868,0
+PERISH_2496,Cooked Meat/Biryani,27.22,Ambient,27.22,0.65,5.0,4.03,0.1933,0
+PERISH_2497,Bakery/Pastry,25.38,Ambient,25.38,3.68,24.0,22.87,0.0469,0
+PERISH_2498,Bakery/Pastry,28.48,Insulated Container,22.26,4.79,24.0,22.76,0.0516,0
+PERISH_2499,Bakery/Pastry,22.17,Refrigerated Carrier,5.31,3.96,24.0,23.62,0.0158,0

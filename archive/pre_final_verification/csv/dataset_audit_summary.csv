@@ -1,0 +1,6 @@
+dataset_name,row_count,column_count,memory_usage_kb,total_nulls,null_column_count,numeric_column_count,categorical_column_count
+USDA_FoodKeeper,661,7,138.81,1619,4,4,3
+GreenAI_Commercial_Surplus,5142,18,1919.19,3832,2,12,5
+GiveFood_FoodBanks,1025,22,1245.35,895,8,3,17
+Chennai_Rescue_Nodes,17,8,4.92,0,0,4,4
+Dynamic_Perishability_Kinetics,2500,10,651.33,0,0,7,3

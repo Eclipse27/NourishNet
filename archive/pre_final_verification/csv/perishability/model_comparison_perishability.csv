@@ -1,0 +1,5 @@
+model,benchmark_type,train_obs,test_obs,mae_hours,rmse_hours,r2_score,training_time_sec,random_seed
+Ridge_Regression,"Synthetic Arrhenius (Sensor Noise +/-1.5C, No Initial RSL Feature)",2000,500,0.6375,0.8276,0.9887,0.005,42
+Random_Forest,"Synthetic Arrhenius (Sensor Noise +/-1.5C, No Initial RSL Feature)",2000,500,0.1573,0.2463,0.999,0.746,42
+Gradient_Boosting,"Synthetic Arrhenius (Sensor Noise +/-1.5C, No Initial RSL Feature)",2000,500,0.2325,0.3327,0.9982,0.942,42
+XGBoost,"Synthetic Arrhenius (Sensor Noise +/-1.5C, No Initial RSL Feature)",2000,500,0.2409,0.3458,0.998,0.667,42

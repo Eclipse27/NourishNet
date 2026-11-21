@@ -1,0 +1,18 @@
+node_id,name,node_type,original_lat,original_lon,snapped_lat,snapped_lon,snapping_distance_meters,snapped_osm_way_name
+DEPOT_01,SRM Kattankulathur Central Logistics Depot,depot,12.823,80.0442,12.823026,80.0442,2.88,
+DON_01,SRM Tech Park Food Court & Cafeteria,donor,12.8242,80.0458,12.824429,80.045809,25.35,SRM Auditorium Road
+DON_02,SRM Java Green & Campus Diners,donor,12.8215,80.0429,12.821448,80.042636,29.23,
+DON_03,Potheri Grand Banquet & Buffet Hall,donor,12.8278,80.049,12.827887,80.048612,43.21,
+DON_04,Guduvanchery Highway Diner & Caterers,donor,12.8435,80.0612,12.843429,80.061155,9.25,
+DON_05,Tambaram Convention Center & Dining,donor,12.9249,80.128,12.924852,80.128123,14.37,Bharadwajar street
+DON_06,Maraimalai Nagar Industrial Canteen A,donor,12.7938,80.021,12.794451,80.019997,130.57,
+DON_07,Vandalur Restaurant Cluster Hub,donor,12.8912,80.0815,12.891199,80.081565,7.06,
+DON_08,Chromepet Event Banquet Pavilion,donor,12.9516,80.1408,12.951685,80.140672,16.77,Radha Nagar Subway
+REC_01,Anbagam Rehabilitation & Care Home,recipient,12.7001,79.9864,12.697299,79.979203,840.94,
+REC_02,Guduvanchery Child Welfare Mission Shelter,recipient,12.847,80.065,12.846983,80.065068,7.62,
+REC_03,Udavum Karangal Community Service Center,recipient,12.915,80.112,12.916017,80.113015,157.45,
+REC_04,Tambaram Senior Citizens Home & Care,recipient,12.931,80.134,12.930914,80.133985,9.65,
+REC_05,Pallavaram Urban Migrant Support Shelter,recipient,12.9675,80.15,12.967765,80.15012,32.08,
+REC_06,Singaperumal Koil Rural Slum Welfare Board,recipient,12.7632,80.0035,12.763277,80.003552,10.22,Singaperumalkoil - Sriperumbudur - Thiruvallur - Red Hills Road
+REC_07,Kattankulathur Village Relief Society,recipient,12.818,80.038,12.818138,80.038114,19.65,
+REC_08,St. Thomas Mount Community Free Kitchen,recipient,13.0038,80.1942,13.003958,80.194431,30.55,

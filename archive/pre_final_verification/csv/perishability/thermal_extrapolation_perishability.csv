@@ -1,0 +1,4 @@
+model,train_samples,test_samples,train_temp_regime,test_temp_regime,mae_hours,rmse_hours,r2_score
+Ridge_Regression,1491,1009,<= 30°C,> 30°C (Heatwave),1.0087,1.2046,0.9799
+Random_Forest,1491,1009,<= 30°C,> 30°C (Heatwave),0.5722,0.9425,0.9877
+XGBoost,1491,1009,<= 30°C,> 30°C (Heatwave),0.6124,0.9054,0.9886

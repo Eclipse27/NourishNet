@@ -1,0 +1,20 @@
+parameter,param_value,algorithm,total_distance_km,total_duration_min,vehicles_used,completion_rate_pct,capacity_utilization_pct,expiry_risk_pct
+vehicle_capacity_kg,150.0,Nearest Neighbour,105.47,295.63,1,100.0,100.0,50.57
+vehicle_capacity_kg,150.0,Clarke-Wright,160.82,359.76,4,100.0,54.17,32.18
+vehicle_capacity_kg,150.0,PA-VRP (Proposed),147.8,340.3,1,100.0,93.33,64.37
+vehicle_capacity_kg,200.0,Nearest Neighbour,99.97,289.94,1,100.0,80.0,50.57
+vehicle_capacity_kg,200.0,Clarke-Wright,128.92,326.68,3,100.0,42.5,50.57
+vehicle_capacity_kg,200.0,PA-VRP (Proposed),150.96,342.53,1,100.0,85.0,64.37
+vehicle_capacity_kg,250.0,Nearest Neighbour,103.24,292.97,1,100.0,96.0,50.57
+vehicle_capacity_kg,250.0,Clarke-Wright,121.23,316.5,2,100.0,35.0,50.57
+vehicle_capacity_kg,250.0,PA-VRP (Proposed),150.96,342.53,1,100.0,68.0,64.37
+vehicle_capacity_kg,350.0,Nearest Neighbour,103.24,292.97,1,100.0,68.57,50.57
+vehicle_capacity_kg,350.0,Clarke-Wright,118.1,314.26,2,100.0,25.0,50.57
+vehicle_capacity_kg,350.0,PA-VRP (Proposed),150.96,342.53,1,100.0,48.57,64.37
+vehicle_capacity_kg,500.0,Nearest Neighbour,103.24,292.97,1,100.0,48.0,50.57
+vehicle_capacity_kg,500.0,Clarke-Wright,115.8,309.89,1,100.0,18.0,50.57
+vehicle_capacity_kg,500.0,PA-VRP (Proposed),150.96,342.53,1,100.0,34.0,64.37
+safety_buffer_min,30.0,PA-VRP (Proposed),130.73,322.04,1,100.0,68.0,64.37
+safety_buffer_min,60.0,PA-VRP (Proposed),150.96,342.53,1,100.0,68.0,64.37
+safety_buffer_min,90.0,PA-VRP (Proposed),154.5,345.77,2,100.0,59.0,50.57
+safety_buffer_min,120.0,PA-VRP (Proposed),82.0,236.95,1,79.31,60.0,37.68

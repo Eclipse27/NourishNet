@@ -1,0 +1,11 @@
+column_name,dtype,non_null_count,null_count,null_percentage,unique_values,sample_val
+observation_id,str,2500,0,0.0,2500,PERISH_0000
+food_category,str,2500,0,0.0,5,Fresh Produce/Cut Salad
+ambient_temp_c,float64,2500,0,0.0,1414,37.01
+storage_type,str,2500,0,0.0,3,Ambient
+effective_temp_c,float64,2500,0,0.0,1607,37.01
+elapsed_hours,float64,2500,0,0.0,725,5.99
+initial_rsl_hours,float64,2500,0,0.0,5,10.0
+remaining_shelf_life_hours,float64,2500,0,0.0,1015,2.15
+spoilage_risk_index,float64,2500,0,0.0,1769,0.7851
+is_spoiled,int64,2500,0,0.0,2,0

@@ -1,0 +1,9 @@
+dimension,nearest_neighbour,clarke_wright,pa_vrp,is_identical
+Road Distance Matrix,Shared OSRM Matrix,Shared OSRM Matrix,Shared OSRM Matrix,True
+Road Duration Matrix,Shared OSRM Matrix,Shared OSRM Matrix,Shared OSRM Matrix,True
+Shipment Requests & Quantities,Identical request objects,Identical request objects,Identical request objects,True
+Fleet Profiles & Capacities,4 vans @ 250 kg,4 vans @ 250 kg,4 vans @ 250 kg,True
+Depot Starting Node,DEPOT_01,DEPOT_01,DEPOT_01,True
+Service Time per Stop,15.0 min,15.0 min,15.0 min,True
+Post-Handover Safety Buffer,60.0 min (in post-eval),60.0 min (in post-eval),60.0 min (active guardrail),True
+Perishability Awareness During Search,NO (Blind greedy),NO (Blind savings),YES (Urgency + Guardrail),False

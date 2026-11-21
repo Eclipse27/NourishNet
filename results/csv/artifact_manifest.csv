@@ -1,0 +1,75 @@
+artifact_filename,directory,experiment_id,artifact_type,generation_date,verification_status,status
+fig_demand_final_actual_vs_predicted.png,results/figures/,Exp 2: Demand Forecasting,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_demand_final_model_comparison.png,results/figures/,Exp 2: Demand Forecasting,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_demand_final_weekly_profile.png,results/figures/,Exp 2: Demand Forecasting,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_foodkeeper_final_category_boxplots.png,results/figures/,Exp 4: Static Shelf Life,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_foodkeeper_final_storage_comparison.png,results/figures/,Exp 4: Static Shelf Life,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_ngo_final_k_selection.png,results/figures/,Exp 3: NGO Spatial Profiling,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_ngo_final_network_distribution.png,results/figures/,Exp 3: NGO Spatial Profiling,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_ngo_final_spatial_clusters.png,results/figures/,Exp 3: NGO Spatial Profiling,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_perishability_final_actual_vs_predicted.png,results/figures/,Exp 5: Dynamic Perishability,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_perishability_final_category_evaluation.png,results/figures/,Exp 5: Dynamic Perishability,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_perishability_final_decay_curves.png,results/figures/,Exp 5: Dynamic Perishability,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_perishability_final_model_comparison.png,results/figures/,Exp 5: Dynamic Perishability,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_perishability_final_ood_evaluation.png,results/figures/,Exp 5: Dynamic Perishability,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_surplus_final_actual_vs_predicted.png,results/figures/,Exp 1: Food Surplus,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_surplus_final_comparison.png,results/figures/,Exp 1: Food Surplus,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_surplus_final_feature_importance.png,results/figures/,Exp 1: Food Surplus,Publication Figure (300 DPI),2026-11-21,Verified,Active
+final_demand_metrics.csv,results/csv/,Exp 2: Demand Forecasting,Verification / Metric CSV,2026-11-21,Verified,Active
+final_demand_predictions.csv,results/csv/,Exp 2: Demand Forecasting,Verification / Metric CSV,2026-11-21,Verified,Active
+final_foodkeeper_summary.csv,results/csv/,Exp 4: Static Shelf Life,Verification / Metric CSV,2026-11-21,Verified,Active
+final_ml_verification_matrix.csv,results/csv/,System / Cross-Cutting,Verification / Metric CSV,2026-11-21,Verified,Active
+final_ngo_clustering_metrics.csv,results/csv/,Exp 3: NGO Spatial Profiling,Verification / Metric CSV,2026-11-21,Verified,Active
+final_perishability_metrics.csv,results/csv/,Exp 5: Dynamic Perishability,Verification / Metric CSV,2026-11-21,Verified,Active
+final_perishability_predictions.csv,results/csv/,Exp 5: Dynamic Perishability,Verification / Metric CSV,2026-11-21,Verified,Active
+final_surplus_metrics.csv,results/csv/,Exp 1: Food Surplus,Verification / Metric CSV,2026-11-21,Verified,Active
+final_surplus_predictions.csv,results/csv/,Exp 1: Food Surplus,Verification / Metric CSV,2026-11-21,Verified,Active
+final_foodkeeper_category_summary.csv,results/tables/,Exp 4: Static Shelf Life,Publication Table CSV,2026-11-21,Verified,Active
+final_foodkeeper_storage_comparison.csv,results/tables/,Exp 4: Static Shelf Life,Publication Table CSV,2026-11-21,Verified,Active
+foodkeeper_category_summary.csv,results/tables/,Exp 4: Static Shelf Life,Publication Table CSV,2026-11-21,Verified,Active
+foodkeeper_storage_comparison.csv,results/tables/,Exp 4: Static Shelf Life,Publication Table CSV,2026-11-21,Verified,Active
+best_demand_model.joblib,results/models/,Exp 2: Demand Forecasting,Serialized ML Model Checkpoint,2026-11-21,Verified,Active
+best_perishability_model.joblib,results/models/,Exp 5: Dynamic Perishability,Serialized ML Model Checkpoint,2026-11-21,Verified,Active
+best_surplus_model.joblib,results/models/,Exp 1: Food Surplus,Serialized ML Model Checkpoint,2026-11-21,Verified,Active
+pre_final_verification (77 items),archive/pre_final_verification/,All (Historical Archive),"Full Historical Snapshot (Scripts, CSVs, Figs, Models, Docs)",2026-11-21,Archived & Preserved,Archived
+archive_pre_remediation (45 items),experiments/archive_pre_remediation/,All (Pre-Remediation Archive),Pre-Remediation Snapshot,2026-11-21,Archived & Preserved,Archived
+fig_paps2_final_fairness_comparison.png,results/figures/,Phase B: PAPS 2.0 Allocation,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_final_longitudinal_tracking.png,results/figures/,Phase B: PAPS 2.0 Allocation,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_final_perishability_margins.png,results/figures/,Phase B: PAPS 2.0 Allocation,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_final_tradeoff_radar.png,results/figures/,Phase B: PAPS 2.0 Allocation,Publication Figure (300 DPI),2026-11-21,Verified,Active
+paps_2_baseline_comparison.csv,results/csv/,Phase B: PAPS 2.0 Allocation,Verification / Metric CSV,2026-11-21,Verified,Active
+paps_2_fairness_metrics.csv,results/csv/,Phase B: PAPS 2.0 Allocation,Verification / Metric CSV,2026-11-21,Verified,Active
+paps2_metric_validation.csv,results/paps2_validation/,Phase B+: Metric Edge-Case Validation,Verification / Metric CSV,2026-11-21,Verified,Active
+paps2_baseline_revalidation.csv,results/paps2_validation/,Phase B+: Baseline Revalidation,Verification / Metric CSV,2026-11-21,Verified,Active
+paps2_sensitivity_analysis.csv,results/paps2_validation/,Phase B+: Parameter Sensitivity,Verification / Metric CSV,2026-11-21,Verified,Active
+paps2_multi_seed_results.csv,results/paps2_validation/,Phase B+: Multi-Seed Robustness (N=10),Verification / Metric CSV,2026-11-21,Verified,Active
+paps2_ablation_results.csv,results/paps2_validation/,Phase B+: Modular Ablation Study,Verification / Metric CSV,2026-11-21,Verified,Active
+fig_paps2_val_sensitivity_analysis.png,results/paps2_validation/,Phase B+: Parameter Sensitivity,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_val_multiseed_comparison.png,results/paps2_validation/,Phase B+: Multi-Seed Robustness,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_val_ablation_study.png,results/paps2_validation/,Phase B+: Modular Ablation Study,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_paps2_val_fairness_fulfilment_tradeoff.png,results/paps2_validation/,Phase B+: Trade-Off Frontier,Publication Figure (300 DPI),2026-11-21,Verified,Active
+chennai_road_distance_matrix_km.csv,results/phase_c/matrices/,Phase C: Geospatial Routing,Geospatial Road Matrix CSV,2026-11-21,Verified,Active
+chennai_road_duration_matrix_min.csv,results/phase_c/matrices/,Phase C: Geospatial Routing,Geospatial Duration Matrix CSV,2026-11-21,Verified,Active
+chennai_pairwise_road_network_metrics.csv,results/phase_c/matrices/,Phase C: Geospatial Routing,Circuity & Distance Metric CSV,2026-11-21,Verified,Active
+phase_c_scenario_comparison.csv,results/phase_c/csv/,Phase C: Geospatial Routing,Scenario Benchmark CSV,2026-11-21,Verified,Active
+phase_c_multiseed_evaluation.csv,results/phase_c/csv/,Phase C: Geospatial Routing,Multi-Seed Robustness (N=10) CSV,2026-11-21,Verified,Active
+phase_c_sensitivity_analysis.csv,results/phase_c/csv/,Phase C: Geospatial Routing,Parameter Sensitivity CSV,2026-11-21,Verified,Active
+phase_c_ablation_study.csv,results/phase_c/csv/,Phase C: Geospatial Routing,Modular Ablation Study CSV,2026-11-21,Verified,Active
+phase_c_integrated_paps_routing.csv,results/phase_c/csv/,Phase C: Geospatial Routing,Integrated PAPS-to-Routing Audit CSV,2026-11-21,Verified,Active
+fig_phase_c_network_topology.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_phase_c_distance_circuity_comparison.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_phase_c_example_vehicle_routes.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_phase_c_algorithm_distance_time_comparison.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_phase_c_capacity_perishability_tradeoff.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+fig_phase_c_disruption_resilience.png,results/phase_c/figures/,Phase C: Geospatial Routing,Publication Figure (300 DPI),2026-11-21,Verified,Active
+audit_node_snapping_verification.csv,results/phase_c/final_audit/,Phase C Audit,Audit Verification CSV,2026-11-21,Verified,Active
+audit_top_circuity_pairs.csv,results/phase_c/final_audit/,Phase C Audit,Audit Verification CSV,2026-11-21,Verified,Active
+audit_stratified_circuity_summary.csv,results/phase_c/final_audit/,Phase C Audit,Audit Verification CSV,2026-11-21,Verified,Active
+audit_disruption_mechanism.json,results/phase_c/final_audit/,Phase C Audit,Audit Mechanism JSON,2026-11-21,Verified,Active
+audit_scenario_7_safe_completion.csv,results/phase_c/final_audit/,Phase C Audit,Audit Scenario 7 Safe Delivery CSV,2026-11-21,Verified,Active
+audit_scenario_7_granular_shipment_audit.csv,results/phase_c/final_audit/,Phase C Audit,Audit Request Granular CSV,2026-11-21,Verified,Active
+audit_algorithm_fairness_checklist.csv,results/phase_c/final_audit/,Phase C Audit,Audit Fairness Checklist CSV,2026-11-21,Verified,Active
+reproduced_phase_c_scenario_comparison.csv,results/phase_c/final_audit/,Phase C Audit,Reproduced Scenario CSV,2026-11-21,Verified,Active
+reproduced_phase_c_multiseed_evaluation.csv,results/phase_c/final_audit/,Phase C Audit,Reproduced Multi-Seed CSV,2026-11-21,Verified,Active
+reproduced_phase_c_sensitivity_analysis.csv,results/phase_c/final_audit/,Phase C Audit,Reproduced Sensitivity CSV,2026-11-21,Verified,Active
+reproduced_phase_c_ablation_study.csv,results/phase_c/final_audit/,Phase C Audit,Reproduced Ablation CSV,2026-11-21,Verified,Active

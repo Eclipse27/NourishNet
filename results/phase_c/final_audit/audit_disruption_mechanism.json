@@ -1,0 +1,10 @@
+{
+  "graph_type": "Abstract Complete Directed Graph (K_17 on 17 Rescue Nodes)",
+  "number_of_nodes": 17,
+  "number_of_edges": 272,
+  "disrupted_link": "DON_04 <-> DON_07",
+  "baseline_distance_km": 8.273,
+  "detour_distance_km": 9.693,
+  "detour_path": "DON_04 -> REC_02 -> DON_07",
+  "disruption_scope": "Macro-level topological connectivity between rescue nodes (NOT microscopic street centerline segment closure)"
+}

@@ -1,0 +1,4 @@
+algorithm,allocated_kg,raw_delivered_kg,raw_completion_pct,safe_delivered_kg,safe_completion_pct,safe_shipments_count,spoiled_shipments_count,total_shipments_count,route_perishability_violations,total_tour_duration_min,max_individual_route_duration_min,shift_limit_8h_satisfied,total_route_distance_km,vehicles_used,food_safety_status
+Nearest Neighbour (Greedy),594.98,594.98,100.0,84.25,14.16,3,31,34,1,1181.31,1181.31,False,134.17,1,FAILED_31_SPOILED_BATCHES
+Clarke-Wright Savings,594.98,594.98,100.0,218.65,36.75,11,23,34,3,2119.6,1012.57,False,984.61,3,FAILED_23_SPOILED_BATCHES
+PA-VRP (Proposed),594.98,334.03,56.14,334.03,56.14,22,0,34,0,1196.15,404.15,True,474.0,4,Zero modelled perishability constraint violations

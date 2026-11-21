@@ -1,0 +1,8 @@
+column_name,dtype,non_null_count,null_count,null_percentage,unique_values,sample_val
+item_name,str,661,0,0.0,473,Butter
+category_id,int64,661,0,0.0,25,7
+category_name,str,661,0,0.0,25,Dairy Products & Eggs
+pantry_shelf_life_days,float64,196,465,70.35,31,180.0
+refrigerate_shelf_life_days,float64,235,426,64.45,29,60.0
+freeze_shelf_life_days,float64,196,465,70.35,15,270.0
+description,str,398,263,39.79,284,"hard such as cheddar, swiss, block parmesan"

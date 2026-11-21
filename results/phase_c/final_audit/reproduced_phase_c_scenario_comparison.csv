@@ -1,0 +1,22 @@
+scenario_id,scenario_name,algorithm,total_distance_km,total_duration_min,total_vehicles_used,total_stops_count,total_allocated_kg,total_delivered_kg,total_unserved_kg,completion_rate_pct,capacity_utilization_pct,expiry_risk_exposure_pct,perishability_violations,capacity_violations,precedence_violations,runtime_seconds
+SCENARIO_01,Scenario 1: Normal Operations,Nearest Neighbour (Greedy),103.24,292.97,1,14,435.0,435.0,0.0,100.0,96.0,50.57,1,0,0,0.0003
+SCENARIO_01,Scenario 1: Normal Operations,Clarke-Wright Savings,121.23,316.5,2,16,435.0,435.0,0.0,100.0,35.0,50.57,1,0,0,0.0002
+SCENARIO_01,Scenario 1: Normal Operations,PA-VRP (Proposed),150.96,342.53,1,14,435.0,435.0,0.0,100.0,68.0,64.37,0,0,0,0.0233
+SCENARIO_02,Scenario 2: Severe Supply & Vehicle Constraints,Nearest Neighbour (Greedy),80.83,277.91,1,14,745.0,745.0,0.0,100.0,83.33,87.25,1,0,0,0.0003
+SCENARIO_02,Scenario 2: Severe Supply & Vehicle Constraints,Clarke-Wright Savings,62.03,137.76,2,8,745.0,290.0,455.0,38.93,80.56,100.0,0,0,0,0.0002
+SCENARIO_02,Scenario 2: Severe Supply & Vehicle Constraints,PA-VRP (Proposed),125.65,322.42,2,16,745.0,745.0,0.0,100.0,77.78,87.25,0,0,0,0.0104
+SCENARIO_03,Scenario 3: Perishability Stress,Nearest Neighbour (Greedy),77.08,280.89,1,14,405.0,405.0,0.0,100.0,86.0,100.0,1,0,0,0.0002
+SCENARIO_03,Scenario 3: Perishability Stress,Clarke-Wright Savings,112.63,320.05,2,16,405.0,405.0,0.0,100.0,31.0,100.0,2,0,0,0.0002
+SCENARIO_03,Scenario 3: Perishability Stress,PA-VRP (Proposed),148.74,294.77,4,16,405.0,270.0,135.0,66.67,27.0,100.0,0,0,0,0.0049
+SCENARIO_04,Scenario 4: Geographic Dispersion,Nearest Neighbour (Greedy),103.71,296.09,1,14,475.0,475.0,0.0,100.0,92.0,47.37,1,0,0,0.0003
+SCENARIO_04,Scenario 4: Geographic Dispersion,Clarke-Wright Savings,149.3,340.01,2,16,475.0,475.0,0.0,100.0,38.0,31.58,0,0,0,0.0002
+SCENARIO_04,Scenario 4: Geographic Dispersion,PA-VRP (Proposed),198.35,387.08,1,14,475.0,475.0,0.0,100.0,76.0,45.26,0,0,0,0.0206
+SCENARIO_05,Scenario 5: High Demand & Multiple Pickups,Nearest Neighbour (Greedy),109.05,370.94,1,18,400.0,400.0,0.0,100.0,66.0,66.25,1,0,0,0.0003
+SCENARIO_05,Scenario 5: High Demand & Multiple Pickups,Clarke-Wright Savings,132.66,400.03,2,20,400.0,400.0,0.0,100.0,24.0,66.25,1,0,0,0.0003
+SCENARIO_05,Scenario 5: High Demand & Multiple Pickups,PA-VRP (Proposed),161.49,430.75,2,20,400.0,400.0,0.0,100.0,36.0,87.5,0,0,0,0.0243
+SCENARIO_06,Scenario 6: Road-Network Disruption,Nearest Neighbour (Greedy),82.63,277.43,1,14,400.0,400.0,0.0,100.0,86.0,72.5,1,0,0,0.0034
+SCENARIO_06,Scenario 6: Road-Network Disruption,Clarke-Wright Savings,98.2,297.74,2,16,400.0,400.0,0.0,100.0,31.0,72.5,0,0,0,0.004
+SCENARIO_06,Scenario 6: Road-Network Disruption,PA-VRP (Proposed),90.71,291.79,2,16,400.0,400.0,0.0,100.0,54.0,68.75,0,0,0,0.0593
+SCENARIO_07,Scenario 7: Integrated PAPS 2.0 to Routing,Nearest Neighbour (Greedy),134.17,1181.31,1,70,594.98,594.98,0.0,100.0,98.89,100.0,1,0,0,0.0017
+SCENARIO_07,Scenario 7: Integrated PAPS 2.0 to Routing,Clarke-Wright Savings,984.61,2119.6,3,74,594.98,594.98,0.0,100.0,13.13,85.71,3,0,0,0.0017
+SCENARIO_07,Scenario 7: Integrated PAPS 2.0 to Routing,PA-VRP (Proposed),474.0,1196.15,4,52,594.98,334.03,260.95,56.14,18.02,74.55,0,0,0,0.5008

@@ -1,0 +1,27 @@
+column_name,dtype,non_null_count,null_count,null_percentage,unique_values,sample_val
+name,str,1025,0,0.0,1025,Peace Centre
+slug,str,1025,0,0.0,1025,peace-centre
+url,str,1025,0,0.0,1025,https://peacecentre.org.uk/foodbank/
+shopping_list_url,str,1025,0,0.0,1025,https://peacecentre.org.uk/foodbank/
+phone,float64,962,63,6.15,962,1162417100.0
+email,str,1025,0,0.0,1024,foodbank@peacecentre.org.uk
+address,str,1025,0,0.0,1025,"The Peace Centre
+Thurncourt Road
+Thurnby Lodge
+Leicester
+LE5 2NG"
+postcode,str,1025,0,0.0,1024,LE5 2NG
+parliamentary_constituency,str,1016,9,0.88,544,Leicester East
+mp,str,841,184,17.95,498,John Nicolson
+mp_party,str,841,184,17.95,13,Scottish National
+ward,str,1013,12,1.17,957,Thurncourt
+district,str,1016,9,0.88,349,Leicester
+country,str,1025,0,0.0,7,England
+charity_number,str,808,217,21.17,792,1090358
+charity_register_url,str,808,217,21.17,793,https://register-of-charities.charitycommission.gov.uk/charity-details/?regid=1090358&subid=0
+closed,bool,1025,0,0.0,1,False
+latt_long,str,1025,0,0.0,1025,"52.6382077,-1.0568011"
+network,str,1025,0,0.0,3,Independent
+latitude,float64,1025,0,0.0,1025,52.6382077
+longitude,float64,1025,0,0.0,1025,-1.0568011
+is_closed,bool,1025,0,0.0,1,False

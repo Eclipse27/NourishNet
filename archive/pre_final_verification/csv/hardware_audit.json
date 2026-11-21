@@ -1,0 +1,17 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "system": "Windows",
+  "release": "11",
+  "architecture": "64bit",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python_version": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "D:\\COLLEGE\\MAJOR PROJECT\\NourishNet 1\\.venv\\Scripts\\python.exe",
+  "ram_total_gb": 15.71,
+  "ram_available_gb": 2.52,
+  "cpu_physical_cores": 10,
+  "cpu_logical_cores": 16,
+  "disk_total_gb": 291.38,
+  "disk_used_gb": 166.7,
+  "disk_free_gb": 124.68,
+  "gpu_info": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 591.74"
+}

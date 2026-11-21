@@ -1,0 +1,9 @@
+column_name,dtype,non_null_count,null_count,null_percentage,unique_values,sample_val
+node_id,str,17,0,0.0,17,DEPOT_01
+name,str,17,0,0.0,17,SRM Kattankulathur Central Logistics Depot
+node_type,str,17,0,0.0,3,depot
+lat,float64,17,0,0.0,17,12.823
+lon,float64,17,0,0.0,17,80.0442
+capacity_kg,int64,17,0,0.0,15,2500
+priority_weight,float64,17,0,0.0,7,1.0
+zone,str,17,0,0.0,11,SRM Campus

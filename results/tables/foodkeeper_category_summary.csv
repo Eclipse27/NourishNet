@@ -1,0 +1,9 @@
+category_name,total_items,refrigerate_mean,refrigerate_median,freeze_mean,pantry_mean
+Baked Goods (Baking and Cooking),52,,,,581.61
+Beverages,34,360.0,360.0,360.0,597.88
+"Condiments, Sauces & Canned Goods",52,270.0,270.0,,623.83
+Dairy Products & Eggs,46,54.22,14.0,160.0,730.0
+Deli & Prepared Foods,36,23.25,14.0,60.0,
+Meat (Fresh),49,4.58,5.0,326.51,
+Produce (Fresh Vegetables),68,27.02,10.0,276.0,25.47
+Subcategory_Name,104,360.67,360.0,630.0,533.56

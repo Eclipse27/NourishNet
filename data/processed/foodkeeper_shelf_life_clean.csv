@@ -1,0 +1,662 @@
+item_name,category_id,category_name,pantry_shelf_life_days,refrigerate_shelf_life_days,freeze_shelf_life_days,description
+Butter,7,Dairy Products & Eggs,,60.0,270.0,
+Buttermilk,7,Dairy Products & Eggs,,14.0,90.0,
+Cheese,7,Dairy Products & Eggs,,180.0,180.0,"hard such as cheddar, swiss, block parmesan"
+Cheese,7,Dairy Products & Eggs,,360.0,,parmesan; shredded or grated
+Cheese,7,Dairy Products & Eggs,,30.0,120.0,"shredded; cheddar, mozzarella, etc."
+Cheese,7,Dairy Products & Eggs,,28.0,,processed slices
+Cheese,7,Dairy Products & Eggs,,14.0,180.0,"soft such as brie, bel paese, goat"
+Coffee creamer,7,Dairy Products & Eggs,,21.0,,liquid refrigerated
+Cottage cheese,7,Dairy Products & Eggs,,14.0,,
+Cream cheese,7,Dairy Products & Eggs,,14.0,,
+Cream,7,Dairy Products & Eggs,,30.0,,"whipping, ultrapasteurized"
+Cream,7,Dairy Products & Eggs,,,,"whipped, sweetened"
+Cream,7,Dairy Products & Eggs,,4.0,120.0,half and half
+Cream,7,Dairy Products & Eggs,,10.0,120.0,heavy
+Cream,7,Dairy Products & Eggs,,7.0,120.0,light
+Dips,7,Dairy Products & Eggs,,14.0,,sour cream based
+Egg substitutes,7,Dairy Products & Eggs,,7.0,,liquid
+Eggnog,7,Dairy Products & Eggs,,5.0,180.0,commercial
+Eggs,7,Dairy Products & Eggs,,35.0,,in shell
+Eggs,7,Dairy Products & Eggs,,,,"raw whites, yolks"
+Eggs,7,Dairy Products & Eggs,,,,hard boiled cooked
+Egg dishes,7,Dairy Products & Eggs,,,,
+Kefir,7,Dairy Products & Eggs,,7.0,,fermented milk
+Margarine,7,Dairy Products & Eggs,,180.0,360.0,
+Milk,7,Dairy Products & Eggs,,,90.0,plain or flavored
+Pudding,7,Dairy Products & Eggs,,,,
+Sour cream,7,Dairy Products & Eggs,,,,
+Whipped cream,7,Dairy Products & Eggs,,28.0,,aerosol can
+Whipped topping,7,Dairy Products & Eggs,,90.0,,aerosol can
+Whipped topping,7,Dairy Products & Eggs,,14.0,,tub
+Yogurt,7,Dairy Products & Eggs,,14.0,,
+Beef,10,Meat (Fresh),,5.0,360.0,"rib roast, bone-in"
+Beef,10,Meat (Fresh),,5.0,360.0,"rib roast; boneless, rolled"
+Beef,10,Meat (Fresh),,5.0,360.0,round or rump roast
+Beef,10,Meat (Fresh),,5.0,360.0,"tenderloin, whole"
+Beef,10,Meat (Fresh),,5.0,360.0,"tenderloin, half"
+Beef,10,Meat (Fresh),,5.0,360.0,"chuck roast, brisket"
+Beef,10,Meat (Fresh),,5.0,360.0,steaks
+Beef,10,Meat (Fresh),,5.0,360.0,"stew, cubes"
+Beef,10,Meat (Fresh),,5.0,360.0,short ribs
+Beef,10,Meat (Fresh),,2.0,120.0,ground
+Lamb,10,Meat (Fresh),,5.0,360.0,"leg, bone-in - small"
+Lamb,10,Meat (Fresh),,5.0,360.0,"leg, bone-in - large"
+Lamb,10,Meat (Fresh),,5.0,360.0,"leg; boneless, rolled"
+Lamb,10,Meat (Fresh),,5.0,360.0,crown roast
+Lamb,10,Meat (Fresh),,5.0,360.0,shoulder roast or shank leg half
+Lamb,10,Meat (Fresh),,5.0,360.0,cubes for kabobs
+Lamb,10,Meat (Fresh),,2.0,120.0,ground
+Lamb,10,Meat (Fresh),,5.0,360.0,"chops, ribs, or loin"
+Lamb,10,Meat (Fresh),,5.0,360.0,leg steaks
+Lamb,10,Meat (Fresh),,5.0,360.0,"stew meat, pieces"
+Lamb,10,Meat (Fresh),,5.0,360.0,shanks
+Lamb,10,Meat (Fresh),,5.0,360.0,"breast, rolled"
+Veal,10,Meat (Fresh),,5.0,360.0,"shoulder roast, boneless"
+Veal,10,Meat (Fresh),,5.0,360.0,"leg rump or round roast, boneless"
+Veal,10,Meat (Fresh),,5.0,360.0,"loin roast, bone-in"
+Veal,10,Meat (Fresh),,2.0,120.0,ground
+Pork,10,Meat (Fresh),,5.0,360.0,"loin roast, bone-in"
+Pork,10,Meat (Fresh),,5.0,360.0,"loin roast, boneless"
+Pork,10,Meat (Fresh),,5.0,360.0,"loin chops, bone-in"
+Pork,10,Meat (Fresh),,5.0,360.0,"loin chops, boneless"
+Pork,10,Meat (Fresh),,5.0,360.0,crown roast - small
+Pork,10,Meat (Fresh),,5.0,360.0,crown roast - large
+Pork,10,Meat (Fresh),,5.0,360.0,tenderloin
+Pork,10,Meat (Fresh),,5.0,360.0,tenderloin medallions or loin cubes
+Goat,10,Meat (Fresh),,5.0,360.0,"tender whole cuts (legs, ribs, shoulder, loin)"
+Goat,10,Meat (Fresh),,5.0,360.0,"less tender whole cuts (stew meat, riblets, shanks)"
+Pork,10,Meat (Fresh),,5.0,360.0,ribs
+Pork,10,Meat (Fresh),,2.0,120.0,ground
+Pork,10,Meat (Fresh),,5.0,360.0,shoulder
+Pork,10,Meat (Fresh),,5.0,360.0,"loin, cubes"
+Venison,10,Meat (Fresh),,5.0,360.0,"round, rump, loin, or rib roast"
+Variety meats,10,Meat (Fresh),,2.0,120.0,"liver, tongue, chitterlings, etc."
+Goat,10,Meat (Fresh),,2.0,120.0,ground
+Bacon,12,Meat (Smoked or Processed),,7.0,30.0,
+Corned beef,12,Meat (Smoked or Processed),,7.0,30.0,in pouch with pickling juices
+Ham,12,Meat (Smoked or Processed),,270.0,,canned (“keep refrigerated” label)
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fully cooked, bone-in, whole"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fully cooked, bone-in, half"
+Ham,12,Meat (Smoked or Processed),,4.0,60.0,"fully cooked, slices, half, or spiral cut"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fully cooked, arm picnic shoulder, boneless"
+Ham,12,Meat (Smoked or Processed),,270.0,60.0,"fully cooked, canned, boneless (refrigerated)"
+Ham,12,Meat (Smoked or Processed),,14.0,60.0,"fully cooked, vacuum packed, boneless"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, cook-before-eating, bone-in, whole"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, cook-before-eating, bone-in, half"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, cook-before-eating, shank or butt portion, bone-in"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, cook-before-eating, arm picnic shoulder, boneless"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, cook-before-eating, shoulder roll (butt), boneless"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, uncooked, whole leg, bone-in"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, uncooked, whole leg, boneless"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,"fresh, uncooked, half leg, bone-in"
+Ham,12,Meat (Smoked or Processed),,7.0,60.0,country ham (whole or half)
+Hot dogs,12,Meat (Smoked or Processed),,14.0,60.0,
+Sausage,12,Meat (Smoked or Processed),,2.0,60.0,raw bulk type or patties
+Sausage,12,Meat (Smoked or Processed),,7.0,60.0,"fully cooked smoked links, kielbasa"
+Sausage,12,Meat (Smoked or Processed),,21.0,60.0,"hard, dry (pepperoni), sliced"
+"Stuffed, raw pork chops",13,Meat (Stuffed or Assembled),,2.0,270.0,
+Raw kabobs with vegetables,13,Meat (Stuffed or Assembled),,2.0,120.0,
+Bacon,11,Meat (Shelf Stable Foods),180.0,,,fully cooked
+Ham,11,Meat (Shelf Stable Foods),270.0,,,shelf-stable cans
+Jerky,11,Meat (Shelf Stable Foods),360.0,,,commercially dried
+Jerky,11,Meat (Shelf Stable Foods),,,,homemade
+Meat products,11,Meat (Shelf Stable Foods),1825.0,,,canned
+Retort pouches or boxes,11,Meat (Shelf Stable Foods),,,,
+Chicken,15,Poultry (Fresh),,2.0,360.0,whole
+Turkey,15,Poultry (Fresh),,2.0,360.0,whole
+Ground turkey or chicken,15,Poultry (Fresh),,2.0,120.0,
+Chicken parts,15,Poultry (Fresh),,2.0,270.0,"breast halves, bone-in"
+Chicken parts,15,Poultry (Fresh),,2.0,270.0,"breast halves, boneless"
+Chicken parts,15,Poultry (Fresh),,2.0,270.0,legs or thighs
+Turkey parts,15,Poultry (Fresh),,2.0,270.0,"breast halves, bone-in"
+Turkey parts,15,Poultry (Fresh),,2.0,270.0,"breast halves, boneless"
+Turkey parts,15,Poultry (Fresh),,2.0,270.0,legs or thighs
+Duckling,15,Poultry (Fresh),,2.0,180.0,"domestic or wild, whole"
+Goose,15,Poultry (Fresh),,2.0,180.0,"domestic or wild, whole"
+Pheasant,15,Poultry (Fresh),,2.0,180.0,"young, whole"
+Quail,15,Poultry (Fresh),,2.0,180.0,whole
+Capon,15,Poultry (Fresh),,2.0,360.0,whole
+Cornish Hens,15,Poultry (Fresh),,2.0,360.0,whole
+Giblets,15,Poultry (Fresh),,2.0,120.0,
+"Stuffed, raw chicken breasts",17,Poultry (Stuffed or Assembled),,,,
+Raw kabobs with vegetables,17,Poultry (Stuffed or Assembled),,,,
+Turducken,17,Poultry (Stuffed or Assembled),,,270.0,
+"Chicken nuggets, patties",14,Poultry (Cooked or Procssed),,,90.0,
+Cooked poultry dishes,14,Poultry (Cooked or Procssed),,,,
+Fried chicken,14,Poultry (Cooked or Procssed),,,,
+Poultry pieces,25,Deli & Prepared Foods,,,,covered with gravy or broth
+Rotisserie chicken,14,Poultry (Cooked or Procssed),,4.0,120.0,
+Canned chicken,16,Poultry (Shelf Stable Foods),1825.0,,,
+Retort pouches or boxes,16,Poultry (Shelf Stable Foods),,,,
+Lean fish,20,Seafood (Fresh),,2.0,240.0,"cod, flounder, haddock, halibut, sole, etc."
+Lean fish,20,Seafood (Fresh),,2.0,240.0,"pollock, ocean perch, rockfish, sea trout."
+Fatty fish,20,Seafood (Fresh),,2.0,90.0,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc."
+Caviar,20,Seafood (Fresh),,28.0,,"fresh, in jar"
+Cooked fish,20,Seafood (Fresh),,,,all
+Surimi seafood,20,Seafood (Fresh),,,270.0,
+Scallops,21,Seafood (Shellfish),,3.0,540.0,
+"Shrimp, crayfish",21,Seafood (Shellfish),,3.0,540.0,
+Squid,21,Seafood (Shellfish),,3.0,540.0,
+"Shucked clams, mussels, and oysters",21,Seafood (Shellfish),,10.0,120.0,
+Crab meat,21,Seafood (Shellfish),,,,fresh
+Crab meat,21,Seafood (Shellfish),,360.0,300.0,pasteurized
+Crab legs,21,Seafood (Shellfish),,4.0,360.0,"king, dungeness, snow"
+"Live clams, mussels, crab, and oysters",21,Seafood (Shellfish),,2.0,90.0,
+Fresh whole lobster,21,Seafood (Shellfish),,1.0,,live
+Fresh lobster tails,21,Seafood (Shellfish),,3.0,28.0,cooked
+"Fresh clams, mussels, oysters",21,Seafood (Shellfish),,10.0,,
+Fresh whole lobster,21,Seafood (Shellfish),,2.0,28.0,frozen
+Cooked shellfish,21,Seafood (Shellfish),,,90.0,all
+Herring,22,Seafood (Smoked),,180.0,,"glass packed, in wine sauce"
+Fish,22,Seafood (Smoked),,45.0,360.0,"hot smoked, air pack"
+Fish,22,Seafood (Smoked),,45.0,360.0,"hot smoked, vacuum pack"
+Fish,22,Seafood (Smoked),,30.0,360.0,"cold smoked, air pack"
+Fish,22,Seafood (Smoked),,30.0,360.0,"cold smoked, vacuum pack"
+Tofu,24,Vegetarian Proteins,,7.0,150.0,
+Miso,24,Vegetarian Proteins,,365.0,,
+Soy flour,24,Vegetarian Proteins,60.0,180.0,,full-fat
+Textured soy protein,24,Vegetarian Proteins,730.0,,,(TSP)
+Re-hydrated textured soy protein,24,Vegetarian Proteins,120.0,,,(TSP)
+Leftovers,25,Deli & Prepared Foods,,,,"with meat, fish, poultry, or egg"
+Leftovers,25,Deli & Prepared Foods,,,,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)"
+Leftovers,25,Deli & Prepared Foods,,,,pizza
+Commercial brand vacuum-packed dinners,25,Deli & Prepared Foods,,14.0,,with USDA seal
+Cooked pasta,25,Deli & Prepared Foods,,,,
+Cooked rice,25,Deli & Prepared Foods,,,,
+"Fruit, cut",25,Deli & Prepared Foods,,,,
+Guacamole,25,Deli & Prepared Foods,,,,
+Hummus,25,Deli & Prepared Foods,,90.0,,"commercial (pasteurized, with preservatives)"
+Hummus,25,Deli & Prepared Foods,,,,"traditional (no preservatives, not pasteurized)"
+Luncheon meat or poultry,25,Deli & Prepared Foods,,5.0,,store-sliced
+Main dishes or meals,25,Deli & Prepared Foods,,4.0,,hot or refrigerated
+Meats,25,Deli & Prepared Foods,,,,covered with gravy or broth
+Olives,25,Deli & Prepared Foods,,14.0,,from olive bar
+Pate,25,Deli & Prepared Foods,,2.0,,
+Luncheon meat or poultry,25,Deli & Prepared Foods,,14.0,60.0,pre-packaged
+"Soup, stews",25,Deli & Prepared Foods,,,,
+Casseroles,25,Deli & Prepared Foods,,,,
+Commercial bread products,2,Baked Goods (Bakery),18.0,,150.0,"including pan breads, flat breads, rolls, and buns"
+Tortillas,9,"Grains, Beans & Pasta",90.0,,180.0,flour
+Commercial cakes and muffins,2,Baked Goods (Bakery),7.0,,180.0,
+Cheesecake,2,Baked Goods (Bakery),,,180.0,
+Cookies,2,Baked Goods (Bakery),90.0,,360.0,soft
+Cookies,2,Baked Goods (Bakery),180.0,,360.0,crispy
+Dairy filled eclairs,2,Baked Goods (Bakery),,,90.0,
+Doughnuts,2,Baked Goods (Bakery),2.0,,,
+Fruit cake,2,Baked Goods (Bakery),180.0,,360.0,
+"Pastries, danish",2,Baked Goods (Bakery),10.0,,,
+Cream pies,2,Baked Goods (Bakery),,,,"banana cream, coconut cream, butterscotch"
+Chiffon pies,2,Baked Goods (Bakery),,,,"chocolate, lemon"
+Fruit pies,2,Baked Goods (Bakery),,,,"apple, peach, blueberry, apricot, cherry, blackberry"
+Pies,2,Baked Goods (Bakery),,,,mincemeat
+Pies,2,Baked Goods (Bakery),,,,pecan
+Pies,2,Baked Goods (Bakery),,,,pumpkin
+Quiche,2,Baked Goods (Bakery),,,,
+Baking powder,3,Baked Goods (Baking and Cooking),540.0,,,
+Baking soda,3,Baked Goods (Baking and Cooking),1095.0,,,
+Biscuit or pancake mix,3,Baked Goods (Baking and Cooking),270.0,,,
+"Cake, brownie, bread mixes",3,Baked Goods (Baking and Cooking),540.0,,,
+Chocolate,3,Baked Goods (Baking and Cooking),730.0,,,"unsweetened and semi-sweet, solid"
+Cocoa and cocoa mixes,3,Baked Goods (Baking and Cooking),,,,
+Cornmeal,3,Baked Goods (Baking and Cooking),360.0,,,"regular, degerminated"
+Cornmeal,3,Baked Goods (Baking and Cooking),30.0,,,stone ground or blue
+Cornstarch,3,Baked Goods (Baking and Cooking),720.0,,,
+Flour,3,Baked Goods (Baking and Cooking),360.0,,,white
+Flour,3,Baked Goods (Baking and Cooking),180.0,,,whole wheat
+Frosting or icing,3,Baked Goods (Baking and Cooking),360.0,,,
+Gelatin,3,Baked Goods (Baking and Cooking),360.0,,,flavored
+Gelatin,3,Baked Goods (Baking and Cooking),1095.0,,,unflavored
+Oils,3,Baked Goods (Baking and Cooking),360.0,,,olive or vegetable
+Nut oils,3,Baked Goods (Baking and Cooking),360.0,,,
+Vegetable oil sprays,3,Baked Goods (Baking and Cooking),730.0,,,
+Shortening,3,Baked Goods (Baking and Cooking),730.0,,,solid
+Tamarind paste,3,Baked Goods (Baking and Cooking),360.0,,,
+Chili powder,3,Baked Goods (Baking and Cooking),730.0,,,
+Seasoning blends,3,Baked Goods (Baking and Cooking),730.0,,,
+Flavored or herb mixes,3,Baked Goods (Baking and Cooking),180.0,,,
+Garlic,3,Baked Goods (Baking and Cooking),360.0,,,"chopped, commercial jars"
+Herbs,3,Baked Goods (Baking and Cooking),730.0,,,dried
+Spice/spices,3,Baked Goods (Baking and Cooking),1460.0,,,whole
+Spice/spices,3,Baked Goods (Baking and Cooking),1095.0,,,ground
+Sugar,3,Baked Goods (Baking and Cooking),,,,brown
+Sugar,3,Baked Goods (Baking and Cooking),,,,granulated
+Sugar,3,Baked Goods (Baking and Cooking),,,,confectioners
+Sugar substitutes,3,Baked Goods (Baking and Cooking),730.0,,,
+Tapiocas,3,Baked Goods (Baking and Cooking),360.0,,,
+Tube cans,4,Baked Goods (Refrigerated Dough),,,,"of biscuits, rolls, pizza dough, etc."
+Ready-to-bake pie crust,4,Baked Goods (Refrigerated Dough),,,60.0,
+Cookie dough,4,Baked Goods (Refrigerated Dough),,,60.0,
+Apples,18,Produce (Fresh Fruits),21.0,42.0,,
+Apricots,18,Produce (Fresh Fruits),,,,
+Avocados,18,Produce (Fresh Fruits),,,,
+Bananas,18,Produce (Fresh Fruits),,,,
+Berries,18,Produce (Fresh Fruits),,7.0,,"cherries, goose berries, lychee"
+Berries,18,Produce (Fresh Fruits),,6.0,,"blackberries, boysenberries, currant"
+Blueberries,18,Produce (Fresh Fruits),,14.0,,
+Cherimoya,18,Produce (Fresh Fruits),,,,
+Citrus fruit,18,Produce (Fresh Fruits),10.0,21.0,,"lemon, lime, orange, grapefruit, tangerines, clementines"
+Coconut,18,Produce (Fresh Fruits),365.0,,,shredded
+Coconuts,18,Produce (Fresh Fruits),7.0,21.0,,fresh
+Cranberries,18,Produce (Fresh Fruits),,60.0,,
+Dates,18,Produce (Fresh Fruits),60.0,360.0,,
+Grapes,18,Produce (Fresh Fruits),1.0,7.0,,
+Guava,18,Produce (Fresh Fruits),,,,
+Kiwi fruit,18,Produce (Fresh Fruits),,,,
+Melons,18,Produce (Fresh Fruits),,14.0,,
+"Papaya, mango, feijoa, passionfruit, casaha melon",18,Produce (Fresh Fruits),5.0,7.0,,
+"Peaches, nectarines, plums, pears, sapote",18,Produce (Fresh Fruits),,,,
+Pineapple,18,Produce (Fresh Fruits),,,,
+Plantains,18,Produce (Fresh Fruits),,,,
+Pomegranate,18,Produce (Fresh Fruits),5.0,90.0,,
+"Artichokes, whole",19,Produce (Fresh Vegetables),2.0,14.0,,
+Asparagus,19,Produce (Fresh Vegetables),,4.0,150.0,
+Bamboo shoots,19,Produce (Fresh Vegetables),,14.0,,
+Beans and peas,19,Produce (Fresh Vegetables),,5.0,240.0,"green, fava, lima, soybean, wax, snow, sugar snap"
+Beets,19,Produce (Fresh Vegetables),1.0,14.0,240.0,
+Bok choy,19,Produce (Fresh Vegetables),,3.0,360.0,
+Broccoli and broccoli raab (rapini),19,Produce (Fresh Vegetables),,5.0,360.0,
+Brussels sprouts,19,Produce (Fresh Vegetables),,5.0,360.0,
+Cabbage,19,Produce (Fresh Vegetables),,14.0,360.0,
+"Carrots, parsnips",19,Produce (Fresh Vegetables),,21.0,360.0,
+Cauliflower,19,Produce (Fresh Vegetables),,5.0,360.0,
+Celery,19,Produce (Fresh Vegetables),,14.0,360.0,
+Corn on the cob,19,Produce (Fresh Vegetables),,2.0,240.0,
+Cucumbers,19,Produce (Fresh Vegetables),,6.0,,
+Eggplant,19,Produce (Fresh Vegetables),1.0,7.0,240.0,
+Garlic,19,Produce (Fresh Vegetables),30.0,14.0,30.0,
+Ginger root,19,Produce (Fresh Vegetables),5.0,21.0,180.0,
+Greens,19,Produce (Fresh Vegetables),,4.0,360.0,
+Herbs,19,Produce (Fresh Vegetables),,10.0,60.0,
+Leeks,19,Produce (Fresh Vegetables),,14.0,360.0,
+Lettuce,19,Produce (Fresh Vegetables),,14.0,,"iceberg, romaine"
+Lettuce,19,Produce (Fresh Vegetables),,7.0,,"leaf, spinach"
+Mushrooms,19,Produce (Fresh Vegetables),,7.0,360.0,
+Okra,19,Produce (Fresh Vegetables),1.0,3.0,360.0,
+Onions,19,Produce (Fresh Vegetables),30.0,60.0,360.0,"yellow, white, red, etc."
+Onions,19,Produce (Fresh Vegetables),30.0,7.0,360.0,spring or green
+Peppers,19,Produce (Fresh Vegetables),,14.0,240.0,
+Potatoes,19,Produce (Fresh Vegetables),60.0,14.0,,
+Pumpkins,19,Produce (Fresh Vegetables),90.0,150.0,,
+Radishes,19,Produce (Fresh Vegetables),,14.0,,
+Rhubarb,19,Produce (Fresh Vegetables),,7.0,,
+Rutabagas,19,Produce (Fresh Vegetables),7.0,21.0,300.0,
+Squash,19,Produce (Fresh Vegetables),5.0,5.0,360.0,summer and zucchini
+Squash,19,Produce (Fresh Vegetables),42.0,90.0,360.0,winter
+Tamarind,19,Produce (Fresh Vegetables),21.0,180.0,,
+Taro,19,Produce (Fresh Vegetables),7.0,3.0,,
+Tomatoes,19,Produce (Fresh Vegetables),,,60.0,
+Turnips,19,Produce (Fresh Vegetables),,14.0,300.0,
+Yuca/cassava,19,Produce (Fresh Vegetables),7.0,3.0,60.0,
+Dough,8,Food Purchased Frozen,,,360.0,commercial (bread or cookie)
+Egg substitutes,8,Food Purchased Frozen,,,360.0,
+Fish,8,Food Purchased Frozen,,,540.0,breaded
+Fish,8,Food Purchased Frozen,,,180.0,raw but headed and gutted
+Frozen potato products,8,Food Purchased Frozen,,,360.0,"fries, hashbrowns, tater tots"
+Frozen pretzels,8,Food Purchased Frozen,,,270.0,
+Fruits,8,Food Purchased Frozen,,,540.0,"such as berries, melons"
+Ice cream,8,Food Purchased Frozen,,,180.0,
+Ice pops,8,Food Purchased Frozen,,,270.0,
+Juice concentrates,8,Food Purchased Frozen,,,730.0,
+Lobster tails,8,Food Purchased Frozen,,,240.0,
+"Pancakes, waffles",8,Food Purchased Frozen,,,90.0,
+Sausages,8,Food Purchased Frozen,,,60.0,uncooked
+Sausages,8,Food Purchased Frozen,,,60.0,precooked
+"Sherbet, sorbet",8,Food Purchased Frozen,,,270.0,
+"Shrimp, shellfish",8,Food Purchased Frozen,,,540.0,
+Soy crumbles and hot dogs,8,Food Purchased Frozen,,,60.0,
+Soy meat substitutes,8,Food Purchased Frozen,,,540.0,
+Tempeh,8,Food Purchased Frozen,,,180.0,
+Frozen entrees,8,Food Purchased Frozen,,,360.0,prepared meals
+Vegetables,8,Food Purchased Frozen,,,540.0,
+Fresh pasta,9,"Grains, Beans & Pasta",,,,
+Beans,9,"Grains, Beans & Pasta",730.0,,,dried
+Lentils,9,"Grains, Beans & Pasta",365.0,,,dried
+Pasta,9,"Grains, Beans & Pasta",730.0,,,"dry, without eggs"
+Dry egg noodles,9,"Grains, Beans & Pasta",730.0,,,
+Peas,9,"Grains, Beans & Pasta",365.0,,,dried split
+Rice,9,"Grains, Beans & Pasta",730.0,,,white or wild
+Rice,9,"Grains, Beans & Pasta",365.0,,,brown
+Barbecue sauce,6,"Condiments, Sauces & Canned Goods",365.0,,,bottled
+Chutney,6,"Condiments, Sauces & Canned Goods",365.0,,,
+"Cream sauces, milk solids",6,"Condiments, Sauces & Canned Goods",360.0,,,
+Dry gravy mixes,6,"Condiments, Sauces & Canned Goods",730.0,,,
+Gravy,6,"Condiments, Sauces & Canned Goods",1825.0,,,jars and cans
+Honey,6,"Condiments, Sauces & Canned Goods",730.0,,,
+Horseradish,6,"Condiments, Sauces & Canned Goods",,360.0,,in jar
+"Jams, jellies, and preserves",6,"Condiments, Sauces & Canned Goods",540.0,,,
+"Ketchup, cocktail, or chili sauce",6,"Condiments, Sauces & Canned Goods",365.0,,,
+Marinades,6,"Condiments, Sauces & Canned Goods",365.0,,,
+Mayonnaise,6,"Condiments, Sauces & Canned Goods",180.0,,,commercial
+Mustard,6,"Condiments, Sauces & Canned Goods",730.0,,,
+Olives,6,"Condiments, Sauces & Canned Goods",540.0,,,black and green
+Pickles,6,"Condiments, Sauces & Canned Goods",365.0,,,
+Pesto,6,"Condiments, Sauces & Canned Goods",,180.0,,jarred
+Salad dressings,6,"Condiments, Sauces & Canned Goods",360.0,,,"commercial, bottled"
+Salsa,6,"Condiments, Sauces & Canned Goods",365.0,,,picante and taco sauces
+Sauce mixes,6,"Condiments, Sauces & Canned Goods",730.0,,,"nondairy (spaghetti, taco, etc.)"
+Spaghetti sauce,6,"Condiments, Sauces & Canned Goods",540.0,,,in jars
+Soy sauce or teriyaki sauce,6,"Condiments, Sauces & Canned Goods",1095.0,,,
+Vinegar,6,"Condiments, Sauces & Canned Goods",730.0,,,
+Worcestershire sauce,6,"Condiments, Sauces & Canned Goods",365.0,,,
+Jars or pouches,1,Baby Food,,,,
+Fruit,1,Baby Food,,,,
+Vegetables,1,Baby Food,,,,
+Dinners,1,Baby Food,,,,
+"Cereal, dry mixes",1,Baby Food,,,,
+Formula,1,Baby Food,,,,prepared
+Liquid concentrate or ready-to-feed formula,1,Baby Food,,,,
+Applesauce,23,Subcategory_Name,540.0,,,commercial
+Bacon bits,23,Subcategory_Name,365.0,,,imitation
+Canned goods,23,Subcategory_Name,1825.0,,,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)"
+Canned goods,23,Subcategory_Name,540.0,,,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)"
+Cereal,23,Subcategory_Name,360.0,,,ready-to-eat
+Cereal,23,Subcategory_Name,360.0,,,"cook before eating (oatmeal, etc.)"
+Chocolate syrup,23,Subcategory_Name,730.0,,,
+Crackers,23,Subcategory_Name,240.0,,,
+Graham cracker/animal cracker,23,Subcategory_Name,270.0,,,
+"Fruits, dried",23,Subcategory_Name,180.0,,,"raisins, apricots, mangoes, cranberries, etc."
+Gummy (fruit) snacks,23,Subcategory_Name,270.0,,,
+Marshmallows,23,Subcategory_Name,365.0,,,
+Marshmallow crème,23,Subcategory_Name,150.0,,,
+Milk,23,Subcategory_Name,360.0,,,canned evaporated or condensed
+Molasses,23,Subcategory_Name,730.0,,,
+Mushrooms,23,Subcategory_Name,730.0,,,dried
+Nuts,23,Subcategory_Name,365.0,,,jars or cans
+Peanut butter,23,Subcategory_Name,720.0,,,commercial
+Pectin,23,Subcategory_Name,,,,
+Popcorn,23,Subcategory_Name,730.0,,,dry kernels in jar
+Popcorn,23,Subcategory_Name,90.0,,,commercially popped in bags
+Popcorn,23,Subcategory_Name,360.0,,,microwave packets
+Potato chips,23,Subcategory_Name,60.0,,,
+Potatoes,23,Subcategory_Name,450.0,,,instant
+Pretzels,23,Subcategory_Name,270.0,,,
+Pudding mixes,23,Subcategory_Name,365.0,,,
+Soup mixes,23,Subcategory_Name,365.0,,,dry bouillon
+Sun dried tomatoes,23,Subcategory_Name,365.0,,,jar
+Syrup,23,Subcategory_Name,365.0,,,
+Toaster pastries,23,Subcategory_Name,360.0,,,
+Coffee,5,Beverages,150.0,,,whole beans
+Coffee,5,Beverages,150.0,,,"home ground, non-vacuum"
+Coffee,5,Beverages,365.0,,,instant
+Diet powder mixes and drink mixes,5,Beverages,720.0,,,
+"Fruit Juice in cartons, fruit drinks, punch",5,Beverages,21.0,,,
+"Juice, boxes",5,Beverages,,,,
+Nectar,5,Beverages,540.0,,,"papaya, mango, guava, or guavabana"
+Soda,5,Beverages,,,,"carbonated cola drinks, mixers, diet sodas; bottles or cans"
+Soy or rice beverage,5,Beverages,,,,
+Tea,5,Beverages,1080.0,,,bags
+Tea,5,Beverages,1095.0,,,instant
+Tea,5,Beverages,730.0,,,loose
+Water,5,Beverages,,,,commercially bottled
+Kumquats,18,Produce (Fresh Fruits),,,,
+Bagged greens,19,Produce (Fresh Vegetables),,,,"leaf, spinach, lettuce, etc."
+Tahini,6,"Condiments, Sauces & Canned Goods",365.0,,,
+Egg salad,25,Deli & Prepared Foods,,,,
+Potato salad,25,Deli & Prepared Foods,,,,
+Seafood salads,25,Deli & Prepared Foods,,,,"(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)"
+Chicken salad,25,Deli & Prepared Foods,,,,
+Ham salad,25,Deli & Prepared Foods,,,,
+Pasta salad,25,Deli & Prepared Foods,,,,
+Soy milk,7,Dairy Products & Eggs,,,,
+Yams/sweet potatoes,19,Produce (Fresh Vegetables),21.0,,,
+Kale,19,Produce (Fresh Vegetables),,5.0,360.0,
+Quinoa,9,"Grains, Beans & Pasta",1095.0,,,uncooked
+Quinoa,9,"Grains, Beans & Pasta",,,,cooked
+Almond milk,7,Dairy Products & Eggs,,,,
+Rice milk,7,Dairy Products & Eggs,,,,
+Coconut milk,7,Dairy Products & Eggs,,,,
+Coffee creamer,7,Dairy Products & Eggs,730.0,,,powdered
+Turkey bacon,14,Poultry (Cooked or Procssed),,14.0,120.0,
+Fruit cocktail,23,Subcategory_Name,,,,canned 
+Black bean sauce,6,"Condiments, Sauces & Canned Goods",720.0,,,
+Oyster sauce,6,"Condiments, Sauces & Canned Goods",720.0,,,
+Hoisin sauce,6,"Condiments, Sauces & Canned Goods",720.0,,,
+Pork roll,12,Meat (Smoked or Processed),,,,
+Almonds ,23,Subcategory_Name,180.0,480.0,600.0,shell
+Almonds ,23,Subcategory_Name,120.0,240.0,300.0,no shell
+Cashews,23,Subcategory_Name,28.0,180.0,360.0,no shell
+Macadamias,23,Subcategory_Name,28.0,360.0,720.0,no shell
+Peanuts,23,Subcategory_Name,120.0,360.0,720.0,shell
+Peanuts,23,Subcategory_Name,28.0,360.0,720.0,no shell
+Pecans,23,Subcategory_Name,28.0,360.0,720.0,shell
+Pecans,23,Subcategory_Name,28.0,270.0,720.0,no shell
+Pistachios,23,Subcategory_Name,21.0,360.0,720.0,shell or no shell
+Walnuts,23,Subcategory_Name,28.0,360.0,720.0,shell or no shell
+Lime juice,5,Beverages,540.0,,,
+Lemon juice,5,Beverages,540.0,,,
+Bagel,2,Baked Goods (Bakery),,,,fresh baked
+Bagel ,2,Baked Goods (Bakery),,,,commercially frozen
+Muffin,2,Baked Goods (Bakery),,,,"homemade - including bran, blueberry, banana, corn, chocolate chip"
+Muffin,2,Baked Goods (Bakery),,,,commercially packaged
+Muffin,2,Baked Goods (Bakery),,,,"mix, dry, commercially packaged"
+Coconut oil,23,Subcategory_Name,,,,
+Orange juice,5,Beverages,,,360.0,commercially packaged carton
+Orange juice,5,Beverages,,,360.0,commercially frozen concentrate
+Orange juice,5,Beverages,,,,freshly squeezed
+Roasted red peppers,23,Subcategory_Name,,,,jar
+Whole wheat flour,3,Baked Goods (Baking and Cooking),,,,
+Whole wheat bread,9,"Grains, Beans & Pasta",,,,homemade
+Whole wheat bread,9,"Grains, Beans & Pasta",,,,commercially baked & pre-sliced
+Red wine,5,Beverages,,,,
+White wine,5,Beverages,,,,
+Dry stuffing mix,23,Subcategory_Name,,,,commercially packaged
+Powdered milk,7,Dairy Products & Eggs,,,,
+Almond butter,23,Subcategory_Name,,,,
+Cashew butter,23,Subcategory_Name,,,,
+Salt,23,Subcategory_Name,,,,"table, plain, or iodized"
+Black pepper,23,Subcategory_Name,730.0,,,"ground, dried, commercially bottled or purchased in bulk"
+Black pepper,23,Subcategory_Name,1095.0,,,"cracked, dried, commercially bottled or purchased in bulk"
+Cajun seasoning blend ,23,Subcategory_Name,730.0,,,"ground, dried, commercially bottled or purchased in bulk"
+Cinnamon,23,Subcategory_Name,1460.0,,,"ground, dried, commercially bottled or purchased in bulk"
+Cumin,23,Subcategory_Name,1460.0,,,"ground, dried, commercially bottled or purchased in bulk, opened or unopened"
+Garlic powder,23,Subcategory_Name,1460.0,,,"dried, commercially bottled or purchased in bulk"
+Onion powder ,23,Subcategory_Name,1460.0,,,"dried, commercially bottled or purchased in bulk"
+Nutmeg,23,Subcategory_Name,1460.0,,,"ground, dried, commercially bottled or purchased in bulk"
+Nacho cheese ,7,Dairy Products & Eggs,730.0,,90.0,store bought
+Star fruit,18,Produce (Fresh Fruits),,14.0,,
+Prickly pear ,18,Produce (Fresh Fruits),,14.0,,
+Pitaya/dragon fruit,18,Produce (Fresh Fruits),,21.0,,
+Strawberries,18,Produce (Fresh Fruits),,3.0,,
+Raspberries,18,Produce (Fresh Fruits),,3.0,,
+Cherries,18,Produce (Fresh Fruits),,3.0,,
+Broth,6,"Condiments, Sauces & Canned Goods",,,,homemade
+Beef broth/stock/consommé ,6,"Condiments, Sauces & Canned Goods",,,,commercially produced
+Chicken broth/stock/consommé ,6,"Condiments, Sauces & Canned Goods",,,,commercially produced
+Vegetable stock/broth ,6,"Condiments, Sauces & Canned Goods",,,,commercially produced
+Peanut butter,23,Subcategory_Name,270.0,360.0,,"commercially produced, containing hydrogenated fat or other stabilizers"
+Peanut butter,23,Subcategory_Name,,360.0,,natural
+Ricotta,7,Dairy Products & Eggs,,14.0,,
+Baby carrots,19,Produce (Fresh Vegetables),4.0,28.0,,
+Jicama,19,Produce (Fresh Vegetables),120.0,21.0,,fresh
+Kimchi,19,Produce (Fresh Vegetables),,360.0,,
+Kohlrabi,19,Produce (Fresh Vegetables),,7.0,,
+Watermelon,18,Produce (Fresh Fruits),2.0,4.0,,
+Cantaloupe,18,Produce (Fresh Fruits),4.0,15.0,,
+Honeydew,18,Produce (Fresh Fruits),7.0,4.0,,
+Peanuts ,9,"Grains, Beans & Pasta",1095.0,,,"boiled, shelled"
+Refried beans,9,"Grains, Beans & Pasta",1095.0,,,
+Relish,6,"Condiments, Sauces & Canned Goods",900.0,270.0,,
+Tomato paste,23,Subcategory_Name,810.0,,,
+Tapenade,23,Subcategory_Name,270.0,270.0,,
+Flaxseed,23,Subcategory_Name,730.0,,,whole seed
+Flaxseed,23,Subcategory_Name,,360.0,,ground
+Lemongrass,19,Produce (Fresh Vegetables),,9.0,180.0,
+Cilantro,19,Produce (Fresh Vegetables),,,,
+Mint,19,Produce (Fresh Vegetables),,,,
+Basil,19,Produce (Fresh Vegetables),,,,dried
+Basil,19,Produce (Fresh Vegetables),,,,fresh
+Oregano,19,Produce (Fresh Vegetables),,,,
+Rosemary,19,Produce (Fresh Vegetables),,,,
+Chives,19,Produce (Fresh Vegetables),,,,
+Thyme,19,Produce (Fresh Vegetables),,,,
+Turkey ,25,Deli & Prepared Foods,,14.0,60.0,"pre-packaged, luncheon/deli meat"
+Ham,25,Deli & Prepared Foods,,14.0,60.0,"pre-packaged, luncheon/deli meat"
+Salami ,25,Deli & Prepared Foods,,14.0,60.0,"pre-packaged, luncheon/deli meat"
+Chicken,25,Deli & Prepared Foods,,14.0,60.0,"pre-packaged, luncheon/deli meat"
+Canadian bacon,25,Deli & Prepared Foods,,,,whole
+Canadian bacon,25,Deli & Prepared Foods,,80.0,,sliced
+Canola oil,23,Subcategory_Name,365.0,,,
+Almond oil,23,Subcategory_Name,365.0,730.0,,
+Sunflower oil,23,Subcategory_Name,365.0,,,
+Grapeseed oil,23,Subcategory_Name,365.0,,,
+Duck fat,6,"Condiments, Sauces & Canned Goods",,,,
+Bacon grease,6,"Condiments, Sauces & Canned Goods",,,,
+Frying oil,6,"Condiments, Sauces & Canned Goods",,,,re-used
+Almond extract,3,Baked Goods (Baking and Cooking),,,,
+Cinnamon extract,3,Baked Goods (Baking and Cooking),,,,
+Lemon extract,3,Baked Goods (Baking and Cooking),,,,
+Pure vanilla extract,3,Baked Goods (Baking and Cooking),,,,
+Butter flavor,3,Baked Goods (Baking and Cooking),,,,
+Coconut flavor,3,Baked Goods (Baking and Cooking),,,,
+"""Genuine"" Maple syrup",23,Subcategory_Name,,,,"unopened, glass"
+"""Genuine"" Maple syrup",23,Subcategory_Name,,,,"unopened, plastic"
+Lemon juice,5,Beverages,,,,fresh squeezed
+Apple juice,5,Beverages,,,,fresh squeezed
+Carrot juice,5,Beverages,,,,fresh squeezed
+Hard liquors,5,Beverages,,,,
+Cream liquors,5,Beverages,,,,unopened
+Coffee,5,Beverages,730.0,,,"commercial ground, non-vacuum"
+Macaroons,2,Baked Goods (Bakery),,,,french
+Milk,7,Dairy Products & Eggs,,,,lactose-free
+String Cheese,7,Dairy Products & Eggs,,150.0,,
+Vegan Cheddar Cheese,7,Dairy Products & Eggs,,120.0,,
+Quark,7,Dairy Products & Eggs,,,,fresh cheese
+Zucchini,19,Produce (Fresh Vegetables),,,,"fresh, whole"
+Hot peppers,19,Produce (Fresh Vegetables),,7.0,,
+Bean sprouts,19,Produce (Fresh Vegetables),,10.0,,
+Swiss chard,19,Produce (Fresh Vegetables),,14.0,,
+Puff pastry,4,Baked Goods (Refrigerated Dough),,,,
+Biscuits,4,Baked Goods (Refrigerated Dough),,,,refrigerated
+Tortillas,9,"Grains, Beans & Pasta",45.0,90.0,,corn
+Pie crust,4,Baked Goods (Refrigerated Dough),,,,refrigerated
+Granola,23,Subcategory_Name,,,,
+Pork rinds,23,Subcategory_Name,,,,
+Apple cider vinegar,6,"Condiments, Sauces & Canned Goods",,,,
+Nutrition supplement drinks,5,Beverages,1825.0,,,canned
+Hot sauce,6,"Condiments, Sauces & Canned Goods",,,,
+Thai red curry paste,6,"Condiments, Sauces & Canned Goods",730.0,,,
+Yeast,3,Baked Goods (Baking and Cooking),730.0,,,packaged
+Applesauce,18,Produce (Fresh Fruits),,,,homemade
+Pate,12,Meat (Smoked or Processed),,,,meat 
+Pate,14,Poultry (Cooked or Procssed),,,,poultry
+Cranberry sauce,6,"Condiments, Sauces & Canned Goods",730.0,,,canned
+Cranberry sauce,6,"Condiments, Sauces & Canned Goods",,,,homemade
+Vegetable juice,5,Beverages,540.0,,,shelf-stable
+Vegetable juice,5,Beverages,,,,"commercial, sold refrigerated"
+Vegetable juice,5,Beverages,,,,homemade
+Marinated vegetables,19,Produce (Fresh Vegetables),,,,in oil
+Pizza,8,Food Purchased Frozen,,,,frozen
+Salsa,25,Deli & Prepared Foods,,,,fresh
+Chia seeds,23,Subcategory_Name,,,,
+Bread,2,Baked Goods (Bakery),,,,homemade
+Amaranth,9,"Grains, Beans & Pasta",,,,whole grain
+Amaranth,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Barley,9,"Grains, Beans & Pasta",,,,whole grain
+Barley,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Buckwheat,9,"Grains, Beans & Pasta",,,,whole grain
+Buckwheat,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Farro,9,"Grains, Beans & Pasta",,,,whole grain
+Farro,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Millet,9,"Grains, Beans & Pasta",,,,whole grain
+Millet,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Oats,9,"Grains, Beans & Pasta",,,,whole grain
+Oats,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Rye,9,"Grains, Beans & Pasta",,,,whole grain
+Rye,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Sorghum,9,"Grains, Beans & Pasta",,,,whole grain
+Sorghum,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Spelt,9,"Grains, Beans & Pasta",,,,whole grain
+Spelt,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Teff,9,"Grains, Beans & Pasta",,,,whole grain
+Teff,3,Baked Goods (Baking and Cooking),,,,"flour, meal"
+Rabbit,10,Meat (Fresh),,,,"whole, fresh"
+Spaghetti squash,19,Produce (Fresh Vegetables),,,,whole
+Spaghetti squash,19,Produce (Fresh Vegetables),,,,cut
+Garam masala,3,Baked Goods (Baking and Cooking),,,,
+Tomato sauce,6,"Condiments, Sauces & Canned Goods",,,,"spaghetti, pizza"
+Cherry tomatoes,19,Produce (Fresh Vegetables),,,,
+Coconut cream,23,Subcategory_Name,1825.0,,,canned
+Coconut milk,23,Subcategory_Name,1825.0,,,canned
+Coleslaw,25,Deli & Prepared Foods,,,,"homemade, prepared"
+Pumpkin seeds,23,Subcategory_Name,,,,"raw, no shell"
+Pumpkin seeds,23,Subcategory_Name,,,,"raw, in-shell"
+Pumpkin seeds,23,Subcategory_Name,,,,"roasted, no-shell"
+Pumpkin seeds,23,Subcategory_Name,,,,"roasted, in-shell"
+Sunflower seeds,23,Subcategory_Name,,,,"raw, unsalted, no shell"
+Sunflower seeds,23,Subcategory_Name,360.0,,,"roasted, no shell"
+Sunflower seeds,23,Subcategory_Name,,,,"roasted, salted, in shell"
+Parsley,19,Produce (Fresh Vegetables),,,,fresh
+Sesame oil,23,Subcategory_Name,730.0,,,
+Sesame seeds,23,Subcategory_Name,,,,
+Capers,23,Subcategory_Name,,,,in jar
+Chocolate hazlenut spread,23,Subcategory_Name,,,,
+"Roasted nuts (peanuts, cashews, almonds)",23,Subcategory_Name,,,,
+Tuna,23,Subcategory_Name,540.0,,,packet
+Tuna,23,Subcategory_Name,,,,canned
+Seafood,23,Subcategory_Name,,,,canned
+Pimento cheese,7,Dairy Products & Eggs,,,,packaged
+Bison,10,Meat (Fresh),,,,whole
+Bison,10,Meat (Fresh),,,,ground
+Salad dressing,6,"Condiments, Sauces & Canned Goods",180.0,,,creamy
+Salad dressing,6,"Condiments, Sauces & Canned Goods",,,,"vinaigrette,homemade"
+Salad dressing,6,"Condiments, Sauces & Canned Goods",180.0,,,vinaigrette
+Salad dressing,6,"Condiments, Sauces & Canned Goods",,,,"dry,packaged"
+Grits,23,Subcategory_Name,360.0,,,boxed
+Cheese Curds,7,Dairy Products & Eggs,,,,"fresh, unaged"
+Vegetable soup,25,Deli & Prepared Foods,,,,homemade
+Chorizo,10,Meat (Fresh),,,,fresh
+Chorizo,12,Meat (Smoked or Processed),,,,"smoked and processed, uncooked"
+Chorizo,12,Meat (Smoked or Processed),,,,"smoked and processed, cooked"
+Beets,23,Subcategory_Name,,,,pickled
+Cinnamon rolls,4,Baked Goods (Refrigerated Dough),,,,"unbaked, tube"
+Cinnamon rolls,3,Baked Goods (Baking and Cooking),,,,baked
+Cooking wine,6,"Condiments, Sauces & Canned Goods",,,,
+Bulgur,9,"Grains, Beans & Pasta",,,,
+Bratwurst,10,Meat (Fresh),,,,fresh
+Bratwurst,12,Meat (Smoked or Processed),,,,smoked and processed
+Edamame,19,Produce (Fresh Vegetables),,,,fresh
+Edamame,8,Food Purchased Frozen,,,730.0,frozen
+Edamame,23,Subcategory_Name,,,,"salted, dry roasted, out of pod"
+Breadcrumbs,23,Subcategory_Name,,,,commercial
+Milk ,23,Subcategory_Name,360.0,,,shelf-stable
+Salsa,25,Deli & Prepared Foods,,,,"homemade, fresh"
+Salsa,6,"Condiments, Sauces & Canned Goods",,,,"homemade, canned"
+Tomato Sauce,6,"Condiments, Sauces & Canned Goods",,,,"homemade, canned"
+Barbecue Sauce,6,"Condiments, Sauces & Canned Goods",,,,"homemade, canned"
+Ghee,7,Dairy Products & Eggs,,,,
+Corn syrup,23,Subcategory_Name,,,,
+Nutrition supplement drinks,23,Subcategory_Name,,,,bottled
+Instant breakfast drinks,23,Subcategory_Name,,,,bottled
+Pine nuts,23,Subcategory_Name,,,,
+Coconut flour,3,Baked Goods (Baking and Cooking),,,,
+Pecans,23,Subcategory_Name,,,,chopped
+Polenta,23,Subcategory_Name,,,,shelf-stable
+Polenta,8,Food Purchased Frozen,,,,frozen
+Cereal or granola bars,23,Subcategory_Name,,,,
+Milk ,23,Subcategory_Name,,,,ultra-pasteurized
+Coconut water,5,Beverages,360.0,,,
+Celery root,19,Produce (Fresh Vegetables),,,,
+Apple cider,5,Beverages,,,,fresh
+Yuzu juice,5,Beverages,180.0,360.0,,
+Yuzu,5,Beverages,,,,"fruit, fresh"
+Pastrami,12,Meat (Smoked or Processed),,,,
+Kugel,8,Food Purchased Frozen,,,,commercial
+Kugel,25,Deli & Prepared Foods,,,,homemade
+Avocado Oil,23,Subcategory_Name,730.0,,,
+Balsamic vinegar,6,"Condiments, Sauces & Canned Goods",1825.0,,,
+Aioli,6,"Condiments, Sauces & Canned Goods",,,,homemade
+Salad dressing,6,"Condiments, Sauces & Canned Goods",,,,homemade
+Base,23,Subcategory_Name,,,,"beef, vegetable"
+Anchovies,6,"Condiments, Sauces & Canned Goods",,,,canned
+Radicchio,19,Produce (Fresh Vegetables),,,,
+Prosciutto,12,Meat (Smoked or Processed),,,,
+Ham ,12,Meat (Smoked or Processed),,,,"uncured, fresh, cooked"
+Ham ,10,Meat (Fresh),,,,"uncured, fresh, uncooked"
+Arugula,19,Produce (Fresh Vegetables),,,,
+Mung bean,9,"Grains, Beans & Pasta",,,,sprouts
+Mung bean,9,"Grains, Beans & Pasta",,,,"dry, food-grade bags"
+Mung bean,9,"Grains, Beans & Pasta",,,,"dry, vacuum-sealed"
+Croutons,23,Subcategory_Name,,,,
+Bacon,12,Meat (Smoked or Processed),,,,uncured
+Mustard,23,Subcategory_Name,,,,"dried, ground"

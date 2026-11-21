@@ -1,0 +1,6 @@
+held_out_category,train_samples,test_samples,mae_hours,rmse_hours,r2_score
+Fresh Produce/Cut Salad,1971,529,1.4597,2.1576,0.0579
+Dairy/Paneer,1994,506,4.1823,4.5069,-2.4663
+Bakery/Pastry,1987,513,18.7645,18.8086,-500.1957
+Cooked Meat/Biryani,2034,466,7.736,8.0325,-22.4815
+Cooked Rice/Curry,2014,486,6.692,6.9553,-10.5387

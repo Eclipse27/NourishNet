@@ -1,0 +1,5 @@
+configuration,description,distance_km,duration_min,completion_rate_pct,capacity_util_pct,expiry_risk_pct,perishability_violations
+PA-VRP Full Model,Urgency Index + Interleaved Insertion + Multi-objective,150.96,342.53,100.0,68.0,64.37,0
+Ablation A: w_risk = 0,Excludes perishability urgency weight from objective,148.14,340.55,100.0,88.0,64.37,0
+Ablation B: Distance Only,Pure distance minimization ignoring time and perishability,140.39,331.23,100.0,56.0,50.57,0
+Baseline: Clarke-Wright Savings,Classic tour merging without perishability guardrails,121.23,316.5,100.0,35.0,50.57,1

@@ -1,0 +1,5 @@
+spatial_cluster,total_centers,pct_of_total,mean_bng_easting_km,mean_bng_northing_km,mean_lat,mean_lon,radius_p50_km,radius_max_km,top_network,silhouette_score_metric,cluster_stability_ari
+0,342,33.37,523.95,191.5,51.6062,-0.2084,50.53,179.43,Independent,0.5012,1.0
+1,152,14.83,258.54,663.65,55.8365,-4.2467,106.31,513.92,Trussell,0.5012,1.0
+2,352,34.34,407.9,383.52,53.3455,-1.8806,70.69,185.93,Independent,0.5012,1.0
+3,179,17.46,311.22,144.86,51.1919,-3.268,79.04,238.45,Independent,0.5012,1.0

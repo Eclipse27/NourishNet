@@ -1,0 +1,21 @@
+scenario,algorithm,total_donated_kg,total_allocated_kg,total_unallocated_kg,allocation_efficiency_pct,demand_fulfillment_pct,jains_fairness_index,gini_coefficient,hhi_concentration,starvation_rate_pct,expiry_risk_exposure_pct,capacity_violations,ineligible_allocations
+Scarcity_Regime,First-Come-First-Served (FCFS),350.0,350.0,0.0,100.0,35.0,0.4379,0.5815,0.3208,50.0,28.57,0,0
+Scarcity_Regime,Highest-Priority-First (HPF),350.0,350.0,0.0,100.0,35.0,0.2499,0.753,0.5102,75.0,48.57,0,0
+Scarcity_Regime,Pure Proportional,350.0,350.01,0.0,100.0,35.0,0.9944,0.0249,0.1454,0.0,47.58,0,0
+Scarcity_Regime,PAPS 2.0 (Fair Food Allocation),350.0,349.98,0.02,99.99,35.0,0.8463,0.2396,0.1309,0.0,39.68,0,0
+Abundance_Regime,First-Come-First-Served (FCFS),1200.0,1000.0,200.0,83.33,100.0,1.0,0.0,0.1428,0.0,15.0,0,0
+Abundance_Regime,Highest-Priority-First (HPF),1200.0,1000.0,200.0,83.33,100.0,1.0,0.0,0.1428,0.0,21.0,0,0
+Abundance_Regime,Pure Proportional,1200.0,1000.0,200.0,83.33,100.0,1.0,0.0,0.1428,0.0,21.9,0,0
+Abundance_Regime,PAPS 2.0 (Fair Food Allocation),1200.0,1000.0,200.0,83.33,100.0,1.0,0.0,0.1428,0.0,13.85,0,0
+Perishability_Stress,First-Come-First-Served (FCFS),450.0,450.0,0.0,100.0,45.0,0.561,0.4594,0.2286,37.5,100.0,0,0
+Perishability_Stress,Highest-Priority-First (HPF),450.0,450.0,0.0,100.0,45.0,0.3654,0.658,0.3422,62.5,100.0,0,0
+Perishability_Stress,Pure Proportional,450.0,450.0,0.0,100.0,45.0,0.9547,0.1047,0.1344,0.0,100.0,0,0
+Perishability_Stress,PAPS 2.0 (Fair Food Allocation),450.0,450.03,0.0,100.01,45.0,0.7174,0.3543,0.1643,0.0,100.0,0,0
+Capacity_Bottleneck,First-Come-First-Served (FCFS),550.0,460.0,90.0,83.64,46.0,0.625,0.375,0.207,37.5,0.0,0,0
+Capacity_Bottleneck,Highest-Priority-First (HPF),550.0,460.0,90.0,83.64,46.0,0.625,0.375,0.207,37.5,0.0,0,0
+Capacity_Bottleneck,Pure Proportional,550.0,459.99,90.01,83.63,46.0,0.625,0.375,0.207,37.5,0.0,0,0
+Capacity_Bottleneck,PAPS 2.0 (Fair Food Allocation),550.0,460.01,89.99,83.64,46.0,0.625,0.375,0.207,37.5,0.0,0,0
+Dietary_Ineligibility,First-Come-First-Served (FCFS),450.0,450.0,0.0,100.0,45.0,0.4918,0.528,0.2681,50.0,77.78,0,0
+Dietary_Ineligibility,Highest-Priority-First (HPF),450.0,450.0,0.0,100.0,45.0,0.3472,0.675,0.3689,62.5,66.67,0,0
+Dietary_Ineligibility,Pure Proportional,450.0,449.99,0.01,100.0,45.0,0.75,0.25,0.1862,25.0,70.82,0,0
+Dietary_Ineligibility,PAPS 2.0 (Fair Food Allocation),450.0,450.0,0.0,100.0,45.0,0.6073,0.4507,0.1878,25.0,51.06,0,0

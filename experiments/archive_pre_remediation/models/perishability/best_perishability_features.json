@@ -1,0 +1,16 @@
+{
+  "best_model": "Random_Forest",
+  "features": [
+    "ambient_temp_c",
+    "effective_temp_c",
+    "elapsed_hours",
+    "initial_rsl_hours",
+    "food_category_Cooked Meat/Biryani",
+    "food_category_Cooked Rice/Curry",
+    "food_category_Dairy/Paneer",
+    "food_category_Fresh Produce/Cut Salad",
+    "storage_type_Insulated Container",
+    "storage_type_Refrigerated Carrier"
+  ],
+  "r2": 0.999509980040416
+}
