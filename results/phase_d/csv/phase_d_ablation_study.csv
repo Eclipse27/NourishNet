@@ -1,0 +1,9 @@
+scenario_id,configuration,safe_delivered_kg,jains_fairness,route_duration_min,modelled_violations
+SCENARIO_01_NORMAL_OPERATIONS,With ML Stage 1 (Arrhenius RSL + Surplus),291.09,0.9974,1290.48,0
+SCENARIO_01_NORMAL_OPERATIONS,Ablated Stage 1 (Static Canonical Defaults),131.89,0.9939,757.04,0
+SCENARIO_02_SEVERE_SCARCITY,With ML Stage 1 (Arrhenius RSL + Surplus),85.01,0.8762,526.57,0
+SCENARIO_02_SEVERE_SCARCITY,Ablated Stage 1 (Static Canonical Defaults),48.12,0.8081,384.42,0
+SCENARIO_05_PERISHABLE_COOKED_MEALS,With ML Stage 1 (Arrhenius RSL + Surplus),61.42,1.0,268.08,0
+SCENARIO_05_PERISHABLE_COOKED_MEALS,Ablated Stage 1 (Static Canonical Defaults),110.62,1.0,357.16,0
+SCENARIO_08_GEOGRAPHIC_DISPERSION,With ML Stage 1 (Arrhenius RSL + Surplus),210.0,1.0,262.08,0
+SCENARIO_08_GEOGRAPHIC_DISPERSION,Ablated Stage 1 (Static Canonical Defaults),210.0,1.0,322.16,0

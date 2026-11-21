@@ -1,0 +1,69 @@
+{
+  "pipeline_id": "PIPE_SCENARIO_05_PERISHABLE_COOKED_MEALS_1795276797",
+  "scenario_id": "SCENARIO_05_PERISHABLE_COOKED_MEALS",
+  "scenario_description": "Ultra-perishable cooked meals under high ambient heat (34\u00b0C). Tests Arrhenius shelf-life & urgency interleaving",
+  "status": "PARTIAL",
+  "integrated_metrics": {
+    "total_supply_kg": 315.0,
+    "total_demand_kg": 315.0,
+    "total_allocated_kg": 315.0,
+    "allocation_efficiency_pct": 100.0,
+    "total_delivered_kg": 61.42,
+    "safe_delivered_kg": 61.42,
+    "unserved_supply_kg": 253.58,
+    "end_to_end_fulfillment_rate_pct": 19.5,
+    "routing_completion_rate_pct": 19.5,
+    "jains_fairness_index": 1.0,
+    "gini_coefficient": 0.0,
+    "total_route_distance_km": 112.27,
+    "total_route_duration_min": 268.08,
+    "max_individual_vehicle_duration_min": 137.23,
+    "average_vehicle_utilization_pct": 7.12,
+    "total_vehicles_deployed": 2,
+    "modelled_perishability_violations": 0,
+    "capacity_violations": 0,
+    "precedence_violations": 0,
+    "execution_time_seconds": 0.1491,
+    "stage_runtimes_seconds": {
+      "stage_1_predictive_sec": 0.1154,
+      "stage_2_allocation_sec": 0.0009,
+      "stage_3_routing_sec": 0.0328,
+      "total_pipeline_sec": 0.1491
+    }
+  },
+  "invariants_verified": {
+    "mass_conservation": true,
+    "eligibility_and_compatibility": true,
+    "ngo_storage_capacity": true,
+    "pickup_before_delivery_precedence": true,
+    "vehicle_capacity_limits": true,
+    "driver_shift_duration_limits": true,
+    "zero_modelled_perishability_violations": true
+  },
+  "warnings": [
+    "Routing served 19.5% of allocated requests."
+  ],
+  "stage_1_summary": {
+    "num_donors": 4,
+    "num_ngos": 4
+  },
+  "stage_2_summary": {
+    "total_donated_kg": 315.0,
+    "total_allocated_kg": 315.0,
+    "allocation_efficiency_pct": 100.0,
+    "jains_fairness_index": 1.0,
+    "gini_coefficient": 0.0,
+    "num_allocations": 14,
+    "num_rejections": 2
+  },
+  "stage_3_summary": {
+    "algorithm": "PA-VRP (Perishability-Aware)",
+    "total_distance_km": 112.27,
+    "total_duration_min": 268.08,
+    "total_vehicles_used": 2,
+    "total_delivered_kg": 61.42,
+    "completion_rate_pct": 19.5,
+    "modelled_perishability_violations": 0,
+    "capacity_utilization_pct": 7.12
+  }
+}

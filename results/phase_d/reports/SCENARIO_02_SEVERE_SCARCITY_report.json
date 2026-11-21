@@ -1,0 +1,67 @@
+{
+  "pipeline_id": "PIPE_SCENARIO_02_SEVERE_SCARCITY_1795276796",
+  "scenario_id": "SCENARIO_02_SEVERE_SCARCITY",
+  "scenario_description": "Severe food scarcity: surplus (85kg) far below demand (480kg). Evaluates PAPS 2.0 fair deficit allocation",
+  "status": "SUCCESS",
+  "integrated_metrics": {
+    "total_supply_kg": 85.0,
+    "total_demand_kg": 480.0,
+    "total_allocated_kg": 85.01,
+    "allocation_efficiency_pct": 100.01,
+    "total_delivered_kg": 85.01,
+    "safe_delivered_kg": 85.01,
+    "unserved_supply_kg": -0.01,
+    "end_to_end_fulfillment_rate_pct": 17.71,
+    "routing_completion_rate_pct": 100.0,
+    "jains_fairness_index": 0.8762,
+    "gini_coefficient": 0.2044,
+    "total_route_distance_km": 161.91,
+    "total_route_duration_min": 526.57,
+    "max_individual_vehicle_duration_min": 321.16,
+    "average_vehicle_utilization_pct": 18.7,
+    "total_vehicles_deployed": 2,
+    "modelled_perishability_violations": 0,
+    "capacity_violations": 0,
+    "precedence_violations": 0,
+    "execution_time_seconds": 0.2984,
+    "stage_runtimes_seconds": {
+      "stage_1_predictive_sec": 0.1128,
+      "stage_2_allocation_sec": 0.0013,
+      "stage_3_routing_sec": 0.1843,
+      "total_pipeline_sec": 0.2984
+    }
+  },
+  "invariants_verified": {
+    "mass_conservation": true,
+    "eligibility_and_compatibility": true,
+    "ngo_storage_capacity": true,
+    "pickup_before_delivery_precedence": true,
+    "vehicle_capacity_limits": true,
+    "driver_shift_duration_limits": true,
+    "zero_modelled_perishability_violations": true
+  },
+  "warnings": [],
+  "stage_1_summary": {
+    "num_donors": 2,
+    "num_ngos": 6
+  },
+  "stage_2_summary": {
+    "total_donated_kg": 85.0,
+    "total_allocated_kg": 85.01,
+    "allocation_efficiency_pct": 100.01,
+    "jains_fairness_index": 0.8762,
+    "gini_coefficient": 0.2044,
+    "num_allocations": 12,
+    "num_rejections": 0
+  },
+  "stage_3_summary": {
+    "algorithm": "PA-VRP (Perishability-Aware)",
+    "total_distance_km": 161.91,
+    "total_duration_min": 526.57,
+    "total_vehicles_used": 2,
+    "total_delivered_kg": 85.01,
+    "completion_rate_pct": 100.0,
+    "modelled_perishability_violations": 0,
+    "capacity_utilization_pct": 18.7
+  }
+}

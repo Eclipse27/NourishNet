@@ -1,0 +1,69 @@
+{
+  "pipeline_id": "PIPE_SCENARIO_01_NORMAL_OPERATIONS_1795276792",
+  "scenario_id": "SCENARIO_01_NORMAL_OPERATIONS",
+  "scenario_description": "Normal supply and demand operations along GST road corridor with standard 4-vehicle fleet",
+  "status": "PARTIAL",
+  "integrated_metrics": {
+    "total_supply_kg": 435.0,
+    "total_demand_kg": 455.0,
+    "total_allocated_kg": 434.98,
+    "allocation_efficiency_pct": 100.0,
+    "total_delivered_kg": 291.09,
+    "safe_delivered_kg": 291.09,
+    "unserved_supply_kg": 143.91,
+    "end_to_end_fulfillment_rate_pct": 63.98,
+    "routing_completion_rate_pct": 66.92,
+    "jains_fairness_index": 0.9974,
+    "gini_coefficient": 0.0252,
+    "total_route_distance_km": 500.73,
+    "total_route_duration_min": 1290.48,
+    "max_individual_vehicle_duration_min": 334.58,
+    "average_vehicle_utilization_pct": 15.69,
+    "total_vehicles_deployed": 4,
+    "modelled_perishability_violations": 0,
+    "capacity_violations": 0,
+    "precedence_violations": 0,
+    "execution_time_seconds": 4.763,
+    "stage_runtimes_seconds": {
+      "stage_1_predictive_sec": 0.5732,
+      "stage_2_allocation_sec": 0.0074,
+      "stage_3_routing_sec": 4.1822,
+      "total_pipeline_sec": 4.763
+    }
+  },
+  "invariants_verified": {
+    "mass_conservation": true,
+    "eligibility_and_compatibility": true,
+    "ngo_storage_capacity": true,
+    "pickup_before_delivery_precedence": true,
+    "vehicle_capacity_limits": true,
+    "driver_shift_duration_limits": true,
+    "zero_modelled_perishability_violations": true
+  },
+  "warnings": [
+    "Routing served 66.9% of allocated requests."
+  ],
+  "stage_1_summary": {
+    "num_donors": 6,
+    "num_ngos": 6
+  },
+  "stage_2_summary": {
+    "total_donated_kg": 435.0,
+    "total_allocated_kg": 434.98,
+    "allocation_efficiency_pct": 100.0,
+    "jains_fairness_index": 0.9974,
+    "gini_coefficient": 0.0252,
+    "num_allocations": 33,
+    "num_rejections": 3
+  },
+  "stage_3_summary": {
+    "algorithm": "PA-VRP (Perishability-Aware)",
+    "total_distance_km": 500.73,
+    "total_duration_min": 1290.48,
+    "total_vehicles_used": 4,
+    "total_delivered_kg": 291.09,
+    "completion_rate_pct": 66.92,
+    "modelled_perishability_violations": 0,
+    "capacity_utilization_pct": 15.69
+  }
+}

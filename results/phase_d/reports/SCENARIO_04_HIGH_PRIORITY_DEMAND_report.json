@@ -1,0 +1,67 @@
+{
+  "pipeline_id": "PIPE_SCENARIO_04_HIGH_PRIORITY_DEMAND_1795276797",
+  "scenario_id": "SCENARIO_04_HIGH_PRIORITY_DEMAND",
+  "scenario_description": "Asymmetric NGO vulnerability prioritization (w=2.0 vs w=1.1). Verifies priority-weighted fair allocation",
+  "status": "SUCCESS",
+  "integrated_metrics": {
+    "total_supply_kg": 280.0,
+    "total_demand_kg": 400.0,
+    "total_allocated_kg": 280.0,
+    "allocation_efficiency_pct": 100.0,
+    "total_delivered_kg": 280.0,
+    "safe_delivered_kg": 280.0,
+    "unserved_supply_kg": 0.0,
+    "end_to_end_fulfillment_rate_pct": 70.0,
+    "routing_completion_rate_pct": 100.0,
+    "jains_fairness_index": 0.905,
+    "gini_coefficient": 0.1692,
+    "total_route_distance_km": 145.05,
+    "total_route_duration_min": 539.59,
+    "max_individual_vehicle_duration_min": 307.67,
+    "average_vehicle_utilization_pct": 40.0,
+    "total_vehicles_deployed": 2,
+    "modelled_perishability_violations": 0,
+    "capacity_violations": 0,
+    "precedence_violations": 0,
+    "execution_time_seconds": 0.2234,
+    "stage_runtimes_seconds": {
+      "stage_1_predictive_sec": 0.0861,
+      "stage_2_allocation_sec": 0.0009,
+      "stage_3_routing_sec": 0.1364,
+      "total_pipeline_sec": 0.2234
+    }
+  },
+  "invariants_verified": {
+    "mass_conservation": true,
+    "eligibility_and_compatibility": true,
+    "ngo_storage_capacity": true,
+    "pickup_before_delivery_precedence": true,
+    "vehicle_capacity_limits": true,
+    "driver_shift_duration_limits": true,
+    "zero_modelled_perishability_violations": true
+  },
+  "warnings": [],
+  "stage_1_summary": {
+    "num_donors": 3,
+    "num_ngos": 4
+  },
+  "stage_2_summary": {
+    "total_donated_kg": 280.0,
+    "total_allocated_kg": 280.0,
+    "allocation_efficiency_pct": 100.0,
+    "jains_fairness_index": 0.905,
+    "gini_coefficient": 0.1692,
+    "num_allocations": 12,
+    "num_rejections": 0
+  },
+  "stage_3_summary": {
+    "algorithm": "PA-VRP (Perishability-Aware)",
+    "total_distance_km": 145.05,
+    "total_duration_min": 539.59,
+    "total_vehicles_used": 2,
+    "total_delivered_kg": 280.0,
+    "completion_rate_pct": 100.0,
+    "modelled_perishability_violations": 0,
+    "capacity_utilization_pct": 40.0
+  }
+}
