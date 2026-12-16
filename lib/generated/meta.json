@@ -2,6 +2,10 @@
  "generator": "scripts/export_frontend_data.py",
  "sources_sha256": {
   "data/processed/chennai_rescue_nodes_clean.csv": "66dbbc57c1df7679ec7c516614df4b8d1b5503856434910c647b20982f8be26e",
+  "data/processed/commercial_food_surplus_clean.csv": "76b4a125f624df258609a97fff29eb49f75aac7c0e8edce9bae8e6a4d1663b2e",
+  "data/processed/foodbank_welfare_centers_clean.csv": "91ef6a14e7105ebd758f95cc657605e887be5b3693e0ce6d2b87e57e419ba126",
+  "data/processed/foodkeeper_shelf_life_clean.csv": "9d4dddb0209ab0f0c05fd0cd8c9faf55aa8718426f00a76e80996c14a7c410c9",
+  "data/synthetic/dynamic_perishability_kinetics.csv": "802734e75e4d3bdb12d426d6f620969a63464d53ad98f709303bbeaefcf16921",
   "results/csv/final_demand_metrics.csv": "fae9d91b421e0e34e9031cd26a98b1d4cc696ef6b9bee9aa4af32d7251f40cd7",
   "results/csv/final_ml_verification_matrix.csv": "2ae5c3fecdf19729c912d8b3efcec4de644c4a361018700251d2d248c10c34f2",
   "results/csv/final_ngo_clustering_metrics.csv": "9d9663849270dabd9db76dc8b82bb8142773e6e42e6f03d1068adf42d87a24a6",

@@ -1,186 +1,76 @@
-/**
- * NourishNet Phase E: TypeScript Definitions & Data Contracts
- * Mirroring Phase A, B, C, and D Python contracts.
- */
+// Shapes produced by src/pipeline/serialization.py (API runs and recorded runs alike).
 
-export type UserRole = 'ADMIN' | 'DONOR' | 'NGO' | 'DRIVER';
+export type Role = 'admin' | 'dispatcher' | 'donor' | 'ngo' | 'driver';
 
-export interface UserSession {
-  userId: string;
+export interface Session {
+  mode: 'live' | 'recorded';
+  role: Role;
   name: string;
-  role: UserRole;
-  title: string;
-  associatedNodeId?: string;
-  email: string;
+  email?: string;
+  donor_id?: string | null;
+  ngo_id?: string | null;
+  vehicle_id?: string | null;
 }
 
-export type FoodCategory = 'Cooked_Meals' | 'Fresh_Produce' | 'Packaged_Food' | 'Bakery_Pastry';
-export type DietaryType = 'Any' | 'Vegetarian' | 'Non_Vegetarian';
-export type StorageType = 'Insulated Container' | 'Refrigerated Cold Chain' | 'Ambient Storage';
-
-export interface ChennaiNode {
-  node_id: string;
-  name: string;
-  node_type: 'depot' | 'donor' | 'recipient';
-  lat: number;
-  lon: number;
-  capacity_kg: number;
-  priority_weight: number;
-  zone: string;
+export interface Lot {
+  donor_id: string; code: string; label: string; food_category: string; category_label: string;
+  quantity_kg: number; quantity_source: string; shelf_life_hours: number; shelf_life_source: string;
+  predicted_shelf_life_hours: number | null; prepared_hours_ago: number | null; ambient_temp_c: number | null;
+  storage_type: string | null; lat: number | null; lon: number | null;
+}
+export interface RunNGO {
+  ngo_id: string; code: string; label: string; demand_kg: number; demand_source: string;
+  storage_capacity_kg: number; vulnerability_weight: number | null; lat: number | null; lon: number | null;
+}
+export interface Allocation {
+  donation_id: string; donor_id: string; donor_code: string; ngo_id: string; ngo_code: string; ngo_label: string;
+  food_category: string; allocated_kg: number; shelf_life_hours: number; distance_km: number;
+  transit_hours: number; margin_hours: number; weight: number; fairness_debt_credit: number;
+  rejection_reason: string; explanation: string;
+}
+export type ShipmentStatus = 'SAFE' | 'EXPIRED' | 'HELD_BACK';
+export interface RunShipment {
+  request_id: string; code: string; donor_id: string; donor_code: string; donor_label: string;
+  ngo_id: string; ngo_code: string; ngo_label: string; food_category: string; category_label: string;
+  quantity_kg: number; shelf_life_hours: number; vehicle_id: string | null; vehicle_code: string | null;
+  pickup_min: number | null; delivery_min: number | null; margin_min: number | null;
+  spare_after_buffer_min: number | null; status: ShipmentStatus; infeasibility_reason: string;
+}
+export interface StopAction { action: 'PICKUP' | 'DELIVERY'; request_id: string; shipment_code: string; quantity_kg: number }
+export interface Stop {
+  seq: number; node_id: string; code: string; label: string; stop_type: string; lat: number; lon: number;
+  arrival_min: number; departure_min: number; load_on_departure_kg: number; actions: StopAction[];
+}
+export interface Route {
+  vehicle_id: string; code: string; distance_km: number; duration_min: number; max_load_kg: number;
+  capacity_utilization_pct: number; is_feasible: boolean; stops: Stop[];
+}
+export interface CustodyRecord {
+  shipment_code: string; seq: number; event_type: string; actor: string; timestamp: string;
+  details: Record<string, unknown>; prev_hash: string; hash: string;
+}
+export interface RunResult {
+  pipeline_id: string; scenario_id: string; scenario_description: string; status: string;
+  safety_buffer_min: number; metrics: Record<string, any>; invariants: Record<string, boolean>;
+  warnings: string[]; lots: Lot[]; ngos: RunNGO[]; vehicles: { vehicle_id: string; code: string; capacity_kg: number; max_shift_hours: number }[];
+  allocations: Allocation[]; rejections: Allocation[]; shipments: RunShipment[]; routes: Route[];
+  depot: { node_id: string; lat: number | null; lon: number | null };
+  custody?: Record<string, CustodyRecord[]>;
+  recorded?: boolean; scenario_number?: number;
 }
 
-export interface DonorItem {
-  donor_id: string;
-  name: string;
-  lat: number;
-  lon: number;
-  food_category: FoodCategory;
-  dietary_type: DietaryType;
-  quantity_kg: number;
-  preparation_time_hours_ago: number;
-  ambient_temp_c: number;
-  storage_type: StorageType;
-  reported_shelf_life_hours: number;
-  requires_cold_chain: boolean;
-  status: 'Available' | 'Assigned' | 'Picked_Up' | 'Delivered';
+export interface Site {
+  node_id: string; code: string; label: string; type: 'depot' | 'donor' | 'recipient';
+  lat: number; lon: number; capacity_kg: number; priority_weight: number; zone: string;
+}
+
+/** What the app screens display: either a live API run or a recorded (replayed) one. */
+export interface RunView {
+  kind: 'live' | 'recorded';
+  run: RunResult;
+  runId?: number;
+  runtimeSeconds?: number;
   createdAt?: string;
+  label: string;          // e.g. "RECORDED RUN · S1" or "LIVE RUN #12"
+  fallbackReason?: string; // set when live was requested but the API was unreachable
 }
-
-export interface NGOItem {
-  ngo_id: string;
-  name: string;
-  lat: number;
-  lon: number;
-  daily_demand_kg: number;
-  storage_capacity_kg: number;
-  current_inventory_kg: number;
-  vulnerability_weight: number;
-  accepted_categories: string[];
-  accepted_dietary: string[];
-  is_verified: boolean;
-  is_active: boolean;
-  zone: string;
-}
-
-export interface VehicleItem {
-  vehicle_id: string;
-  name: string;
-  capacity_kg: number;
-  max_shift_hours: number;
-  speed_kmh: number;
-  driver_name: string;
-  current_load_kg: number;
-  status: 'IDLE' | 'ACTIVE_DISPATCH' | 'MAINTENANCE';
-}
-
-export interface RouteStop {
-  stop_index: number;
-  stop_type: 'DEPOT_START' | 'PICKUP' | 'DELIVERY' | 'DEPOT_END';
-  node_id: string;
-  node_name: string;
-  lat: number;
-  lon: number;
-  shipment_id?: string;
-  mass_kg: number;
-  cumulative_load_kg: number;
-  arrival_time_min: number;
-  departure_time_min: number;
-  remaining_shelf_life_min?: number;
-  is_safe?: boolean;
-}
-
-export interface VehicleRoutePlan {
-  vehicle_id: string;
-  vehicle_name: string;
-  total_distance_km: number;
-  total_duration_min: number;
-  total_load_kg: number;
-  capacity_utilization_pct: number;
-  shift_utilization_pct: number;
-  stops: RouteStop[];
-  is_shift_compliant: boolean;
-}
-
-export interface AllocationRecordView {
-  allocation_id: string;
-  donor_id: string;
-  donor_name: string;
-  ngo_id: string;
-  ngo_name: string;
-  food_category: string;
-  allocated_kg: number;
-  perishability_margin_hours: number;
-  status: 'PENDING_DISPATCH' | 'IN_TRANSIT' | 'DELIVERED_SAFE';
-}
-
-export interface AllocationRejectionView {
-  donor_id: string;
-  ngo_id?: string;
-  quantity_kg: number;
-  reason: string;
-  explanation: string;
-}
-
-export interface PipelineScenarioSummary {
-  scenario_id: string;
-  scenario_number: number;
-  name: string;
-  description: string;
-  total_supply_kg: number;
-  total_demand_kg: number;
-  allocated_kg: number;
-  safe_delivered_kg: number;
-  expired_kg: number;
-  unserved_kg: number;
-  allocation_efficiency_pct: number;
-  jains_fairness_index: number;
-  gini_coefficient: number;
-  hhi: number;
-  total_distance_km: number;
-  total_duration_min: number;
-  active_vehicles: number;
-  max_tour_hours: number;
-  perishability_violations: number;
-  shift_violations: number;
-  routes: VehicleRoutePlan[];
-  allocations: AllocationRecordView[];
-  rejections: AllocationRejectionView[];
-}
-
-export interface SystemIncident {
-  id: string;
-  timestamp: string;
-  severity: 'CRITICAL' | 'WARNING' | 'INFO';
-  category: 'PERISHABILITY' | 'SHIFT_LIMIT' | 'ROAD_DISRUPTION' | 'STORAGE_CAPACITY';
-  title: string;
-  description: string;
-  nodeId?: string;
-  vehicleId?: string;
-  resolved: boolean;
-}
-
-export interface QRCustodyEvent {
-  eventId: string;
-  timestamp: string;
-  action: 'INTAKE_REGISTERED' | 'PICKUP_VERIFIED' | 'TRANSIT_CHECKPOINT' | 'HANDOVER_COMPLETED';
-  actorName: string;
-  actorRole: string;
-  location: string;
-  notes: string;
-  hashSignature: string;
-}
-
-export interface QRShipmentManifest {
-  shipmentId: string;
-  donorId: string;
-  donorName: string;
-  ngoId: string;
-  ngoName: string;
-  category: string;
-  massKg: number;
-  prepTime: string;
-  safeExpiry: string;
-  currentStatus: 'PENDING' | 'IN_TRANSIT' | 'DELIVERED';
-  timeline: QRCustodyEvent[];
-}
-

@@ -135,6 +135,32 @@ def export_paps() -> Dict[str, Any]:
     }
 
 
+DATASETS = [
+    ("USDA FoodKeeper", "data/processed/foodkeeper_shelf_life_clean.csv", "Public domain", "PUBLIC",
+     "Storage times per food category", "Shelf-life ranges, not measurements; used to anchor the synthetic decay model."),
+    ("Green-AI Hub bakery sales", "data/processed/commercial_food_surplus_clean.csv", "MIT", "PUBLIC",
+     "Demand and surplus forecasting", "One European bakery chain. Surplus signal is noisy (see Models)."),
+    ("GiveFood food banks", "data/processed/foodbank_welfare_centers_clean.csv", "Open data", "PUBLIC",
+     "NGO profile clusters", "UK food banks; profiles are transferred, not Indian NGOs."),
+    ("Chennai GST Road sites", "data/processed/chennai_rescue_nodes_clean.csv", "CC-BY 4.0", "CURATED",
+     "Depot, 8 donors, 8 NGOs; OSRM road matrix", "Locations real; capacities and priority weights assumed."),
+    ("Arrhenius shelf-life set", "data/synthetic/dynamic_perishability_kinetics.csv", "Ours", "SYNTHETIC",
+     "Training the shelf-life model", "The model learns the formula that generated the data. Fails on unseen categories."),
+]
+
+
+def export_datasets() -> List[Dict[str, Any]]:
+    out = []
+    for name, path, licence, origin, used_for, note in DATASETS:
+        with open(path, newline="", encoding="utf-8") as fh:
+            data = fh.read()
+        SOURCES[path] = hashlib.sha256(data.encode("utf-8")).hexdigest()
+        rows = list(csv.reader(data.splitlines()))
+        out.append({"name": name, "path": path, "rows": len(rows) - 1, "cols": len(rows[0]),
+                    "licence": licence, "origin": origin, "used_for": used_for, "note": note})
+    return out
+
+
 def export_v2() -> Dict[str, Any]:
     out: Dict[str, Any] = {}
     candidates = {
@@ -233,7 +259,10 @@ def export_recorded_runs(phase_d: Dict[str, Any]) -> Dict[str, Any]:
 
 def write_json(name: str, data: Any, check: bool) -> bool:
     path = os.path.join(OUT_DIR, name)
-    text = json.dumps(data, indent=1, sort_keys=False, ensure_ascii=False) + "\n"
+    if name == "recorded_runs.json":  # large: compact encoding keeps the web bundle small
+        text = json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n"
+    else:
+        text = json.dumps(data, indent=1, sort_keys=False, ensure_ascii=False) + "\n"
     if check:
         if not os.path.exists(path):
             print(f"MISSING {path}")
@@ -260,7 +289,7 @@ def main() -> int:
         "sites.json": sites,
         "phase_d.json": phase_d,
         "phase_c.json": export_phase_c(),
-        "models.json": export_models(),
+        "models.json": {**export_models(), "datasets": export_datasets()},
         "paps.json": export_paps(),
         "v2.json": export_v2(),
     }

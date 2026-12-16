@@ -19,8 +19,26 @@ GENESIS_HASH = "0" * 64
 EVENT_TYPES = ("POSTED", "ALLOCATED", "PICKED_UP", "DELIVERED", "RECEIVED", "REJECTED")
 
 
+def _normalize(v: Any) -> Any:
+    """Make the encoding language-neutral: integral floats become ints (60.0 -> 60),
+    other floats are rounded to 6 decimals, so Python and JavaScript produce
+    identical text for the same values (lib/custody.ts mirrors this)."""
+    if isinstance(v, bool) or v is None or isinstance(v, (int, str)):
+        return v
+    if isinstance(v, float):
+        if v != v or v in (float("inf"), float("-inf")):
+            return str(v)
+        r = round(v, 6)
+        return int(r) if r.is_integer() else r
+    if isinstance(v, dict):
+        return {str(k): _normalize(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple)):
+        return [_normalize(x) for x in v]
+    return str(v)
+
+
 def canonical_payload(record: Dict[str, Any]) -> str:
-    """Canonical JSON (sorted keys, no whitespace) of the hashed fields."""
+    """Canonical JSON (sorted keys, no whitespace, normalised numbers) of the hashed fields."""
     fields = {
         "shipment_code": record["shipment_code"],
         "seq": int(record["seq"]),
@@ -30,7 +48,7 @@ def canonical_payload(record: Dict[str, Any]) -> str:
         "details": record.get("details") or {},
         "prev_hash": record["prev_hash"],
     }
-    return json.dumps(fields, sort_keys=True, separators=(",", ":"), default=str)
+    return json.dumps(_normalize(fields), sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
 def compute_hash(record: Dict[str, Any]) -> str:

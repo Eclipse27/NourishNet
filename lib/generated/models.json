@@ -478,5 +478,57 @@
    "leakage_status": "Zero (Unseen high-temperature regime)",
    "verdict": "Verified (Error rises 3.6x under extreme heat)"
   }
+ ],
+ "datasets": [
+  {
+   "name": "USDA FoodKeeper",
+   "path": "data/processed/foodkeeper_shelf_life_clean.csv",
+   "rows": 661,
+   "cols": 7,
+   "licence": "Public domain",
+   "origin": "PUBLIC",
+   "used_for": "Storage times per food category",
+   "note": "Shelf-life ranges, not measurements; used to anchor the synthetic decay model."
+  },
+  {
+   "name": "Green-AI Hub bakery sales",
+   "path": "data/processed/commercial_food_surplus_clean.csv",
+   "rows": 5142,
+   "cols": 18,
+   "licence": "MIT",
+   "origin": "PUBLIC",
+   "used_for": "Demand and surplus forecasting",
+   "note": "One European bakery chain. Surplus signal is noisy (see Models)."
+  },
+  {
+   "name": "GiveFood food banks",
+   "path": "data/processed/foodbank_welfare_centers_clean.csv",
+   "rows": 1025,
+   "cols": 22,
+   "licence": "Open data",
+   "origin": "PUBLIC",
+   "used_for": "NGO profile clusters",
+   "note": "UK food banks; profiles are transferred, not Indian NGOs."
+  },
+  {
+   "name": "Chennai GST Road sites",
+   "path": "data/processed/chennai_rescue_nodes_clean.csv",
+   "rows": 17,
+   "cols": 8,
+   "licence": "CC-BY 4.0",
+   "origin": "CURATED",
+   "used_for": "Depot, 8 donors, 8 NGOs; OSRM road matrix",
+   "note": "Locations real; capacities and priority weights assumed."
+  },
+  {
+   "name": "Arrhenius shelf-life set",
+   "path": "data/synthetic/dynamic_perishability_kinetics.csv",
+   "rows": 2500,
+   "cols": 10,
+   "licence": "Ours",
+   "origin": "SYNTHETIC",
+   "used_for": "Training the shelf-life model",
+   "note": "The model learns the formula that generated the data. Fails on unseen categories."
+  }
  ]
 }
