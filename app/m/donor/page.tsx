@@ -34,7 +34,7 @@ export default function DonorApp() {
 
   async function post(e: React.FormEvent) {
     e.preventDefault(); setMsg('');
-    if (session.mode !== 'live') { setMsg('Read-only demo: sign in to the live API to post surplus.'); return; }
+    if (session.mode !== 'live') { setMsg('Research view is read-only: sign in to post surplus.'); return; }
     try {
       const d = await api('/donations', { method: 'POST', body: JSON.stringify({ ...form, donor_id: session.role === 'donor' ? undefined : donorId }) });
       setMsg(`Posted lot #${d.id}: ${d.quantity_kg} kg. Model shelf life ${d.predicted_shelf_life_hours} h. It will be allocated on the next dispatch run.`);

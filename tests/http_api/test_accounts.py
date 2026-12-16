@@ -84,8 +84,9 @@ def test_admin_creates_driver_with_temp_password(client, tokens):
     assert client.post("/auth/change-password", json={"current_password": "wrong", "new_password": "Driver-2026-x"},
                        headers=h).status_code == 400
     r = client.post("/auth/change-password", json={"current_password": temp, "new_password": "Driver-2026-x"}, headers=h)
-    assert r.status_code == 200 and r.json()["must_change_password"] is False
+    assert r.status_code == 200 and r.json()["user"]["must_change_password"] is False
     assert client.get("/shipments", headers=h).status_code == 200
+    assert client.get("/shipments", headers=_hdr(r.json()["access_token"])).status_code == 200
     # driver needs a real van
     bad = {**body, "email": "d3@example.org", "vehicle_id": "NOPE"}
     assert client.post("/users", json=bad, headers=tokens["admin"]).status_code == 422

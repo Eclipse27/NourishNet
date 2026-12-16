@@ -2,12 +2,12 @@ import { expect, test, type Browser, type Page } from '@playwright/test';
 
 const PW = 'demo1234';
 
-async function login(browser: Browser, email: string, landing: RegExp): Promise<Page> {
+async function login(browser: Browser, email: string, landing: RegExp, pw = PW): Promise<Page> {
   const ctx = await browser.newContext();
   const page = await ctx.newPage();
   await page.goto('/signin');
   await page.fill('#email', email);
-  await page.fill('#password', PW);
+  await page.fill('#password', pw);
   await page.click('button[type=submit]');
   await page.waitForURL(landing);
   return page;
@@ -38,7 +38,8 @@ test('app routes are guarded', async ({ page }) => {
 
 test('recorded mode works without the API and verifies a custody chain in the browser', async ({ page }) => {
   await page.goto('/signin');
-  await page.getByRole('button', { name: /Browse recorded runs as dispatcher/ }).click();
+  await page.selectOption('#rr', 'dispatcher');
+  await page.getByRole('button', { name: 'Open research view' }).click();
   await page.waitForURL(/\/app$/);
   await expect(page.getByText('RECORDED RUN · S1').first()).toBeVisible();
   await expect(page.getByText('291.1 kg')).toBeVisible();
@@ -119,4 +120,60 @@ test('live flow: donor posts, dispatcher runs pipeline, driver scans, NGO confir
   await disp.getByRole('button', { name: 'Re-check chain in this browser' }).click();
   await expect(disp.getByText(/chain intact · 5 records/)).toBeVisible();
   await expect(disp.getByRole('img', { name: new RegExp(`QR hand-off code for ${target.code}`) })).toBeVisible();
+});
+
+test('self sign-up waits for approval, then the NGO can sign in', async ({ browser, page }) => {
+  const email = `kitchen${Date.now()}@example.org`;
+  await page.goto('/signup');
+  await page.getByRole('radio', { name: 'NGO / shelter' }).click();
+  await page.fill('#name', 'Meena R');
+  await page.fill('#email', email);
+  await page.fill('#pw', 'Shelter-2026-ok');
+  await page.fill('#pw2', 'Shelter-2026-ok');
+  await page.fill('#site', 'Riverside night shelter');
+  await page.fill('#zone', 'Chromepet');
+  await page.locator('.leaflet-container').click({ position: { x: 120, y: 120 } });
+  await expect(page.getByText(/^Selected /)).toBeVisible();
+  await page.getByLabel(/I confirm the details/).check();
+  await page.getByRole('button', { name: 'Submit registration' }).click();
+  await expect(page.getByRole('heading', { name: 'Thank you.' })).toBeVisible();
+
+  // cannot sign in yet
+  await page.goto('/signin');
+  await page.fill('#email', email); await page.fill('#password', 'Shelter-2026-ok');
+  await page.click('button[type=submit]');
+  await expect(page.locator('form').getByRole('alert')).toContainText('waiting for approval');
+
+  // dispatcher approves
+  const disp = await login(browser, 'dispatch@demo.nourishnet.local', /\/app$/);
+  await disp.goto('/app/users');
+  const row = disp.locator('li', { hasText: email });
+  await row.getByRole('button', { name: 'Approve' }).click();
+  await expect(disp.getByText(`${email} approved`)).toBeVisible();
+
+  // now the NGO signs in and lands on its app
+  await page.fill('#password', 'Shelter-2026-ok');
+  await page.click('button[type=submit]');
+  await page.waitForURL(/\/m\/ngo/);
+});
+
+test('admin adds a driver; temporary password must be changed first', async ({ browser }) => {
+  const admin = await login(browser, 'owner@example.org', /\/app$/, 'Owner-pass-2026');
+  await admin.goto('/app/users');
+  const email = `driver${Date.now()}@example.org`;
+  await admin.selectOption('#u-role', 'driver');
+  await admin.fill('#u-name', 'New driver');
+  await admin.fill('#u-email', email);
+  await admin.selectOption('#u-veh', 'VEH_03');
+  await admin.getByRole('button', { name: 'Create' }).click();
+  const temp = await admin.locator('.select-all').innerText();
+  expect(temp.length).toBeGreaterThanOrEqual(14);
+
+  const drv = await login(browser, email, /\/account\?first=1/, temp);
+  await expect(drv.getByText(/temporary password/)).toBeVisible();
+  await drv.goto('/m/driver');
+  await expect(drv).toHaveURL(/\/account\?first=1/);   // blocked until changed
+  await drv.fill('#cur', temp); await drv.fill('#npw', 'Driver-2026-new'); await drv.fill('#npw2', 'Driver-2026-new');
+  await drv.getByRole('button', { name: 'Save new password' }).click();
+  await drv.waitForURL(/\/m\/driver/);
 });

@@ -12,6 +12,7 @@ import { useRun } from './RunProvider';
 export const APP_NAV = [
   ['/app', 'Overview'], ['/app/donations', 'Donations'], ['/app/allocation', 'Allocation'], ['/app/routes', 'Routes'],
   ['/app/partners', 'Partners'], ['/app/trace', 'Traceability'], ['/app/alerts', 'Alerts'],
+  ['/app/fleet', 'Fleet'], ['/app/users', 'Users'],
 ] as const;
 
 export function RunBanner() {
@@ -36,7 +37,7 @@ export function RunBanner() {
           </select>
         </label>
       )}
-      {session.mode === 'recorded' && <span className="tag tag-base">READ-ONLY DEMO</span>}
+      {session.mode === 'recorded' && <span className="tag tag-base">RESEARCH VIEW · READ-ONLY</span>}
     </div>
   );
 }
@@ -53,7 +54,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <LogoMark dark />NourishNet
         </div>
         <div className="px-4 py-3 mono text-[11px] text-[#9AA1A8] border-b border-[#2A2F36]">
-          {session.role.toUpperCase()} · {session.mode === 'live' ? 'LIVE ACCOUNT' : 'DEMO, RECORDED'}
+          {session.role.toUpperCase()} · {session.mode === 'live' ? 'SIGNED IN' : 'RESEARCH VIEW'}
           <div className="text-[#C9CDD1] text-[12px] mt-1 font-sans normal-case truncate">{session.name}</div>
         </div>
         <nav className="py-2 flex flex-col">
@@ -66,6 +67,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Link href="/m/ngo">NGO app</Link>
           <Link href="/m/driver">Driver app</Link>
           <Link href="/">Project site</Link>
+          {session.mode === 'live' && <Link href="/account">My account</Link>}
           <button onClick={signOut} className="text-left text-[#C9CDD1] hover:text-white px-[17px] py-2.5 text-sm">Sign out</button>
         </div>
       </aside>

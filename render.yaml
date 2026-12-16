@@ -1,30 +1,35 @@
-# Render blueprint for the API + PostgreSQL (the web app goes to Vercel).
-# In the Render dashboard: New > Blueprint > pick this repo. Then set JWT_SECRET and
-# DEMO_PASSWORD (both "sync: false" below, so they are never stored in git), and
-# CORS_ORIGINS to your Vercel URL.
-databases:
-  - name: nourishnet-db
-    plan: free
-    databaseName: nourishnet
-    user: nourishnet
-
+# Render blueprint for the NourishNet API (free web service, Docker).
+# The database is a free Neon PostgreSQL project (never expires), not Render
+# Postgres (free instances are deleted after 30 days). Secrets are "sync: false":
+# they are set in the Render dashboard or API, never stored in git.
 services:
   - type: web
     name: nourishnet-api
     runtime: docker
     dockerfilePath: ./Dockerfile.api
     plan: free
-    healthCheckPath: /health
+    region: singapore
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /livez
     envVars:
-      - key: DATABASE_URL
-        fromDatabase: { name: nourishnet-db, property: connectionString }
-      - key: JWT_SECRET
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL        # Neon connection string
         sync: false
-      - key: DEMO_PASSWORD
+      - key: JWT_SECRET          # 32+ random characters, same value on Vercel
         sync: false
-      - key: CORS_ORIGINS
+      - key: ADMIN_EMAIL         # first administrator, created on first start
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: CORS_ORIGINS        # your Vercel URL
         sync: false
       - key: CREATE_TABLES_ON_START
         value: "false"
-      - key: SEED_ON_START
+      - key: SEED_NETWORK
+        value: "true"
+      - key: SEED_DEMO_ACCOUNTS
+        value: "false"
+      - key: ENFORCE_SHIFT_IN_INSERTION
         value: "true"

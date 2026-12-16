@@ -76,7 +76,7 @@ def register(body: RegisterRequest, request: Request, db: Session = Depends(get_
                                                  "You can sign in once a dispatcher has verified it.")
 
 
-@router.post("/change-password", response_model=UserOut)
+@router.post("/change-password", response_model=TokenOut)
 def change_password(body: ChangePasswordRequest, request: Request, db: Session = Depends(get_db),
                     user: User = Depends(get_current_user)):
     ratelimit.check(f"chpw:{user.id}", limit=10, window_seconds=900)
@@ -90,7 +90,8 @@ def change_password(body: ChangePasswordRequest, request: Request, db: Session =
     user.password_hash = hash_password(body.new_password)
     user.must_change_password = False
     db.commit()
-    return user
+    # Fresh token: the old one still carries the "must change password" claim.
+    return TokenOut(access_token=create_token(user), user=UserOut.model_validate(user))
 
 
 @router.get("/demo-accounts", response_model=list[DemoAccount])

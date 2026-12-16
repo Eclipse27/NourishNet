@@ -47,7 +47,7 @@ a { color: inherit; }
 .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--ink); background: #fff; }
 .seg > button { all: unset; box-sizing: border-box; cursor: pointer; padding: 10px 16px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font: 500 14px 'IBM Plex Sans', sans-serif; border-right: 1px solid var(--ink); }
 .seg > button:last-child { border-right: 0; }
-.seg > button[aria-pressed="true"], .seg > button[aria-selected="true"] { background: var(--ink); color: #fff; }
+.seg > button[aria-pressed="true"], .seg > button[aria-selected="true"], .seg > button[aria-checked="true"] { background: var(--ink); color: #fff; }
 .seg > button:focus-visible { outline: 3px solid var(--urgent); outline-offset: 2px; }
 
 .field label { display: block; font: 500 12px 'IBM Plex Mono', monospace; color: var(--muted); margin-bottom: 6px; }

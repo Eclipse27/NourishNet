@@ -24,7 +24,8 @@ export default function Home() {
               NourishNet predicts how long donated food stays safe, shares it fairly between NGOs, and routes vans so every drop lands with at least an hour to spare.
             </p>
             <div className="flex flex-wrap gap-3 mt-8">
-              <Link href="/signin" className="btn btn-safe" style={{ minHeight: 44 }}>Open the live demo</Link>
+              <Link href="/signin" className="btn btn-safe" style={{ minHeight: 44 }}>Open the app</Link>
+              <Link href="/signup" className="btn btn-line" style={{ minHeight: 44 }}>Join as a kitchen or NGO</Link>
               <Link href="/paper" className="btn btn-line" style={{ minHeight: 44 }}>Read the IEEE paper</Link>
             </div>
           </div>

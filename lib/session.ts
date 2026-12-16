@@ -17,7 +17,7 @@ export async function sessionFromCookies(get: (name: string) => string | undefin
   if (mode === 'recorded') {
     const role = get(ROLE_COOKIE) as Role | undefined;
     if (!role || !ROLES.includes(role)) return null;
-    return { mode: 'recorded', role, name: `Demo ${role}` };
+    return { mode: 'recorded', role, name: `Research view (${role})` };
   }
   const token = get(TOKEN_COOKIE);
   if (!token) return null;
@@ -34,6 +34,7 @@ export async function sessionFromCookies(get: (name: string) => string | undefin
     return {
       mode: 'live', role: claims.role, name: claims.name, email: claims.email,
       donor_id: claims.donor_id, ngo_id: claims.ngo_id, vehicle_id: claims.vehicle_id,
+      mustChangePassword: !!claims.mcp,
     };
   } catch {
     return null;
@@ -52,6 +53,7 @@ export function homeFor(role: Role): string {
 
 /** May `role` open `path`? Admin may open everything. */
 export function canAccess(role: Role, path: string): boolean {
+  if (path.startsWith('/account')) return true;
   if (role === 'admin') return true;
   if (path.startsWith('/app')) return role === 'dispatcher';
   if (path.startsWith('/m/donor')) return role === 'donor' || role === 'dispatcher';

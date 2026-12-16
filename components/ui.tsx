@@ -31,6 +31,7 @@ export function StatusTag({ s }: { s: string }) {
   const map: Record<string, string> = {
     SAFE: 'tag-safe', RECEIVED: 'tag-safe', DELIVERED: 'tag-safe', PICKED_UP: 'tag-ink', PLANNED: 'tag-base',
     HELD_BACK: 'tag-urgent', EXPIRED: 'tag-urgent', REJECTED: 'tag-urgent',
+    ACTIVE: 'tag-safe', PENDING: 'tag-urgent', DISABLED: 'tag-base', OPEN: 'tag-base', ALLOCATED: 'tag-ink', CANCELLED: 'tag-base',
   };
   return <span className={`tag ${map[s] ?? 'tag-base'}`}>{s.replace('_', ' ')}</span>;
 }
