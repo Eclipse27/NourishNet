@@ -95,3 +95,13 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# Allow committed environment templates
+!.env.example
+!**/.env.example
+
+# Local dev database / test artefacts
+*.db
+*.db-journal
+test-results/
+playwright-report/
