@@ -1,0 +1,33 @@
+{
+ "generator": "scripts/export_frontend_data.py",
+ "sources_sha256": {
+  "data/processed/chennai_rescue_nodes_clean.csv": "66dbbc57c1df7679ec7c516614df4b8d1b5503856434910c647b20982f8be26e",
+  "data/processed/commercial_food_surplus_clean.csv": "76b4a125f624df258609a97fff29eb49f75aac7c0e8edce9bae8e6a4d1663b2e",
+  "data/processed/foodbank_welfare_centers_clean.csv": "91ef6a14e7105ebd758f95cc657605e887be5b3693e0ce6d2b87e57e419ba126",
+  "data/processed/foodkeeper_shelf_life_clean.csv": "9d4dddb0209ab0f0c05fd0cd8c9faf55aa8718426f00a76e80996c14a7c410c9",
+  "data/synthetic/dynamic_perishability_kinetics.csv": "802734e75e4d3bdb12d426d6f620969a63464d53ad98f709303bbeaefcf16921",
+  "results/csv/final_demand_metrics.csv": "fae9d91b421e0e34e9031cd26a98b1d4cc696ef6b9bee9aa4af32d7251f40cd7",
+  "results/csv/final_ml_verification_matrix.csv": "2ae5c3fecdf19729c912d8b3efcec4de644c4a361018700251d2d248c10c34f2",
+  "results/csv/final_ngo_clustering_metrics.csv": "9d9663849270dabd9db76dc8b82bb8142773e6e42e6f03d1068adf42d87a24a6",
+  "results/csv/final_perishability_metrics.csv": "87798f8fcc23dbf6a5a4abcc8c4a246ddb8b685aad5eb5270aa53b02350bb9ac",
+  "results/csv/final_surplus_metrics.csv": "b7da1f6e09adfa18f4ab3786d714c11710ce10d3c4038aff2215f0f78c777088",
+  "results/csv/paps_2_baseline_comparison.csv": "6cb3256604d6c05fafa87813a8824eeae9f5da0f1a0029d8fc963ef53aed4883",
+  "results/paps2_validation/paps2_ablation_results.csv": "dfa570724971268acce1671913273848057de2a306105a8928ceeabab13e8da9",
+  "results/phase_c/csv/phase_c_scenario_comparison.csv": "1cb89e0b96ec8a6cd107bff55f35a095b6a4f732defa37a3b4d7dfb4f1ff80be",
+  "results/phase_c/matrices/chennai_road_distance_matrix_km.csv": "8068234d260a4bda35813386cf90413cdb772b7ce234d193cdb320a343a93c1e",
+  "results/phase_c/matrices/chennai_road_duration_matrix_min.csv": "98caa61c3834dea270d4c9440c1bcf1fd99a7cf42fc2cf726af00397370e32eb",
+  "results/phase_d/csv/phase_d_ablation_study.csv": "4699fb99399b819a7cf985c73d9decb0cce73eccc799afea768c6f8eb0a8bd0f",
+  "results/phase_d/csv/phase_d_comparability_summary.csv": "a103fd7c3e03df1cc89739adc1ba1a4b76ea261fdd1ce728edf20be12f013bd3",
+  "results/phase_d/csv/phase_d_scenario_comparison.csv": "431dbac3473ee1536220140cc2e59a0d0cc8f01f1492481fe6d95fee73183724",
+  "results/phase_d/csv/phase_d_summary_metrics.csv": "198841e196dacf000eabe3ce11e2f38fd78f7ccfb93e6e5749bc6dc9b9339e10",
+  "results/phase_d/final_audit/reconciled_benchmark_summary.csv": "91053bdc6403fecf03ae4ba533d0ca1320bc508e258850b81c3227efef8b7d93",
+  "results/v2/allocator_router/allocator_router_matrix.csv": "96612d0a2710223cbfd4fb24fcaa5abfad3bbe6ab28e57ba961c097adbc15f64",
+  "results/v2/allocator_router/allocator_router_summary.csv": "cf8f2f9835499f6fe40b9740b6700bfd07b187eaac05867742fc3ed677e1cfbb",
+  "results/v2/min_drop/min_drop_diff.csv": "5ae838265d86fa67163d181ad431639238f38b9acc199db7655e85a0fb363920",
+  "results/v2/ortools/ortools_comparison.csv": "9a2dcb3a34d63948335bfb54c7f780d663de028dda954805d4f3e719a3e7ad7a",
+  "results/v2/scalability/scalability_runtime.csv": "8b2760e93366496f1f4497579dfa0f9096c4e884579893619e5f894c8f5e9cc3",
+  "results/v2/shift_enforced/shift_enforced_diff.csv": "63b8710e6e3d7506814ad35f4433875f672d27b53bf552c839e72231fde319b3",
+  "results/v2/stats/multiseed_summary.csv": "9c3d78d7079684f4d492afa266192122d1aa8cd41a6e738dd63bb17b406987b5",
+  "results/v2/stats/wilcoxon_tests.csv": "02878368adb5c1da7f5a2aa16c6782f05ba60697cc346dd393139e4e7b791ec0"
+ }
+}

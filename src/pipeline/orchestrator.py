@@ -113,11 +113,17 @@ class NourishNetIntegratedPipeline:
     def __init__(
         self,
         prediction_service: Optional[Stage1PredictiveIntelligenceService] = None,
-        distance_manager: Optional[DistanceMatrixManager] = None
+        distance_manager: Optional[DistanceMatrixManager] = None,
+        enforce_min_drop_size: bool = False,
+        enforce_shift_limit_in_insertion: bool = False,
+        node_lookup: Optional[Dict[str, Dict[str, Any]]] = None
     ):
+        # Research flags (default False = audited Phase D behaviour).
+        self.enforce_min_drop_size = enforce_min_drop_size
+        self.enforce_shift_limit_in_insertion = enforce_shift_limit_in_insertion
         self.prediction_service = prediction_service or Stage1PredictiveIntelligenceService()
         self.default_distance_manager = distance_manager or DistanceMatrixManager()
-        self.node_lookup = load_node_lookup()
+        self.node_lookup = node_lookup if node_lookup is not None else load_node_lookup()
 
     def run(
         self,
@@ -235,7 +241,8 @@ class NourishNetIntegratedPipeline:
             alpha_vulnerability=1.0,
             gamma_fairness_debt=1.5,
             beta_starvation=0.5,
-            kappa_friction=0.25
+            kappa_friction=0.25,
+            enforce_min_drop_size=self.enforce_min_drop_size
         )
         allocation_result = paps_engine.allocate(
             cycle_id=f"ALLOC_{scenario.scenario_id}",
@@ -285,7 +292,8 @@ class NourishNetIntegratedPipeline:
             depot_lat=scenario.depot_lat,
             depot_lon=scenario.depot_lon,
             service_duration_min=scenario.service_duration_min,
-            mandatory_safety_buffer_min=scenario.mandatory_safety_buffer_hours * 60.0
+            mandatory_safety_buffer_min=scenario.mandatory_safety_buffer_hours * 60.0,
+            enforce_shift_limit=self.enforce_shift_limit_in_insertion
         )
 
         routing_plan = routing_engine.solve(

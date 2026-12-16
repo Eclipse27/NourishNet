@@ -17,6 +17,40 @@ NourishNet is an intelligent food rescue and redistribution framework addressing
 
 ---
 
+
+## Quick start
+
+```bash
+# Full stack (PostgreSQL + API + web) — http://localhost:3000
+cp .env.example .env            # set JWT_SECRET, POSTGRES_PASSWORD, DEMO_PASSWORD
+docker compose up --build
+
+# Or without Docker
+pip install -r requirements.txt -r api/requirements.txt
+uvicorn api.main:app --port 8000                 # SQLite dev DB, seeded demo data
+npm ci && NOURISHNET_API_URL=http://localhost:8000 npm run dev
+```
+
+Sign in with a demo account (see `docs/user_manual.md`) or choose **Browse recorded
+runs** to explore the audited Phase D runs read-only without the API.
+
+| What | Where |
+|---|---|
+| Research pipeline (prediction, PAPS 2.0, PA-VRP, verification) | `src/` |
+| HTTP API (FastAPI, SQLAlchemy/Alembic, JWT roles, QR hand-offs, custody chain) | `api/` |
+| Web app (Next.js 14: showcase, dispatcher app, donor/NGO/driver mobile screens) | `app/`, `components/`, `lib/` |
+| Data shown in the web app, exported from audited CSVs | `lib/generated/` via `scripts/export_frontend_data.py` |
+| New experiments (allocator x router, multi-seed stats, scalability, OR-Tools, flags) | `results/v2/`, `docs/research_v2_findings.md` |
+| Tests | `tests/` (pytest: research + API), `e2e/` (Playwright) |
+| Docs | `docs/architecture.md`, `er_diagram.md`, `sequence_diagrams.md`, `use_cases.md`, `api_reference.md`, `setup_guide.md`, `testing_report.md`, `user_manual.md`, `limitations_and_future_work.md`, `CHANGES_claude_complete_project.md` |
+
+Headline audited result (Phase D, 9 scenarios, `results/phase_d/csv/phase_d_summary_metrics.csv`):
+1,867.94 kg delivered with every stop clearing the 60-minute margin, 0 kg past margin,
+472.08 kg held back, mean Jain fairness 0.9738. See the Limitations page for what this
+does and does not show.
+
+---
+
 ## 2. Directory Architecture
 ```
 NourishNet/
@@ -61,3 +95,16 @@ NourishNet/
 - **Resource Constraints:** No `n_jobs=-1`, memory-safe chunking, disciplined seed preservation (`SEED=42`).
 - **Zero-Cost Constraint:** Only open-access data, standard open-source tools, and local execution.
 
+
+---
+
+## 4. Verification
+
+```bash
+pytest tests                                   # 59 tests: research, flags, API
+python scripts/verify_audit_reproduces.py      # audit re-run without touching results/
+python scripts/export_frontend_data.py --check # web data matches audited CSVs
+npm run lint && npm run build && npx playwright test --trace off
+```
+
+CI runs all of the above (`.github/workflows/ci.yml`). Details: `docs/testing_report.md`.

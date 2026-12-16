@@ -1,0 +1,10 @@
+scenario_id,flag,status,sub_5kg_drops,shipment_safe_delivered_kg,unserved_allocated_kg,total_allocated_kg,jains_fairness_index,total_route_distance_km,max_individual_vehicle_duration_min,shift_violations_count,total_shipments_count,all_invariants_pass
+SCENARIO_01_NORMAL_OPERATIONS,enforce_min_drop_size,PARTIAL,2,366.4,68.57,434.97,0.996,525.27,443.49,0,31,True
+SCENARIO_02_SEVERE_SCARCITY,enforce_min_drop_size,SUCCESS,0,84.97,0.0,84.97,0.7349,138.89,317.13,0,10,True
+SCENARIO_03_ABUNDANT_SUPPLY,enforce_min_drop_size,SUCCESS,0,470.02,0.0,470.02,1.0,265.66,263.0,0,19,True
+SCENARIO_04_HIGH_PRIORITY_DEMAND,enforce_min_drop_size,SUCCESS,0,280.0,0.0,280.0,0.905,145.05,307.67,0,12,True
+SCENARIO_05_PERISHABLE_COOKED_MEALS,enforce_min_drop_size,PARTIAL,1,61.42,253.58,315.0,1.0,112.27,137.23,0,14,True
+SCENARIO_06_STORAGE_BOTTLENECK,enforce_min_drop_size,SUCCESS,0,119.88,0.0,119.88,0.9854,108.17,279.83,0,6,True
+SCENARIO_07_VEHICLE_CAPACITY_LIMITS,enforce_min_drop_size,PARTIAL,0,145.39,74.61,220.0,1.0,140.52,349.28,0,9,True
+SCENARIO_08_GEOGRAPHIC_DISPERSION,enforce_min_drop_size,SUCCESS,0,210.0,0.0,210.0,1.0,69.39,262.08,0,6,True
+SCENARIO_09_ROAD_DISRUPTION,enforce_min_drop_size,SUCCESS,0,205.01,0.0,205.01,1.0,96.84,212.83,0,8,True

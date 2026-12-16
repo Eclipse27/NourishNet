@@ -64,7 +64,7 @@ Retrieves the comprehensive list of 9 canonical benchmark scenarios defined in P
         "totalDemandKg": 2950.0,
         "allocatedKg": 2340.0,
         "safeDeliveredKg": 1867.94,
-        "jainsIndex": 0.9416,
+        "jainsIndex": 0.9738,
         "violations": 0,
         "shiftFeasible": true
       }
@@ -101,7 +101,7 @@ Executes an end-to-end simulation or retrieves audited results for a target scen
       "safeDeliveredKg": 1867.94,
       "expiredDeliveredKg": 0.0,
       "unservedKg": 472.06,
-      "jainsFairness": 0.9416,
+      "jainsFairness": 0.9738,
       "giniCoefficient": 0.1245,
       "maxShiftTimeMin": 384.2,
       "perishabilityViolations": 0

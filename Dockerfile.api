@@ -1,0 +1,19 @@
+# NourishNet API (FastAPI + research pipeline). Build from the repository root:
+#   docker build -f Dockerfile.api -t nourishnet-api .
+FROM python:3.13-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+WORKDIR /app
+COPY requirements.txt ./reqs/requirements.txt
+COPY api/requirements.txt ./reqs/api-requirements.txt
+RUN pip install -r reqs/requirements.txt -r reqs/api-requirements.txt
+# Research code, models and the data/matrices the pipeline reads at runtime.
+COPY src ./src
+COPY api ./api
+COPY models ./models
+COPY data/processed ./data/processed
+COPY results/phase_c/matrices ./results/phase_c/matrices
+RUN useradd --create-home --uid 10001 app && chown -R app /app
+USER app
+EXPOSE 8000
+# Migrate, seed (idempotent, via SEED_ON_START) and serve.
+CMD ["sh", "-c", "alembic -c api/alembic.ini upgrade head && uvicorn api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

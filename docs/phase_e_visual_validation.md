@@ -47,7 +47,7 @@ Visual Conformance Summary:
 
 #### 3.1 Screen 1: Operations Command Centre (`/`)
 - **Stitch Layout Match:** Full-width tactical dashboard with three-column responsive grid:
-  - Left column: Macro KPIs (Safe Delivered Mass $1,867.94\text{ kg}$, Zero Perishability Violations, Active Fleet 3/3, Jain's Index $0.9416$).
+  - Left column: Macro KPIs (Safe Delivered Mass $1,867.94\text{ kg}$, Zero Perishability Violations, Active Fleet 3/3, Jain's Index $0.9738$ (mean over 9 scenarios, phase_d_summary_metrics.csv)).
   - Center column: Interactive SVG vector logistics radar of the Chennai GST corridor showing live vehicle coordinates and corridor detours.
   - Right column: Active dispatch manifests and chronological telemetry events.
 - **Micro-Interactions:** Clicking any benchmark scenario (`SCN-01` to `SCN-09`) dynamically updates all macro metrics and route vectors without layout shift.

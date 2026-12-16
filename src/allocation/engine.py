@@ -29,7 +29,8 @@ class PAPS2AllocationEngine:
         beta_starvation: float = 0.5,
         kappa_friction: float = 0.25,
         min_drop_size_kg: float = 5.0,
-        random_seed: int = 42
+        random_seed: int = 42,
+        enforce_min_drop_size: bool = False
     ):
         self.alpha = alpha_vulnerability
         self.gamma = gamma_fairness_debt
@@ -37,6 +38,10 @@ class PAPS2AllocationEngine:
         self.kappa = kappa_friction
         self.min_drop_size_kg = min_drop_size_kg
         self.random_seed = random_seed
+        # When True, drops smaller than min_drop_size_kg are not created unless they
+        # complete the NGO's remaining demand. Default False keeps the audited
+        # (results/phase_d) behaviour, where min_drop_size_kg was defined but unused.
+        self.enforce_min_drop_size = enforce_min_drop_size
 
         # Internal state tracking for multi-cycle longitudinal simulations
         self.cycle_count = 0
@@ -217,6 +222,14 @@ class PAPS2AllocationEngine:
                         # On first iteration, if proportional share is below drop size,
                         # allow if remaining demand is smaller, otherwise hold for residual or pool
                         if feasible_qty < min(ngo.remaining_demand_kg, 2.0):
+                            feasible_qty = 0.0
+
+                    if self.enforce_min_drop_size and feasible_qty > 0.01:
+                        already = any(a.donation_id == donation.donation_id and a.ngo_id == ngo.ngo_id
+                                      for a in allocations)
+                        completes_need = feasible_qty >= ngo.remaining_demand_kg - 0.01
+                        if (not already and not completes_need
+                                and feasible_qty < self.min_drop_size_kg - 1e-9):
                             feasible_qty = 0.0
 
                     if feasible_qty > 0.01:

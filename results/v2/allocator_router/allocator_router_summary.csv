@@ -1,0 +1,5 @@
+allocator,allocated_kg,shipment_safe_delivered_kg,expired_delivered_kg,unserved_allocated_kg,jains_fairness_mean,max_vehicle_tour_min,shift_violations_count
+PAPS 2.0,2340.02,1867.94,0,472.08,0.9738,349.28,0
+FCFS,2340.0,2255.0,0,85.0,0.8665,262.11,0
+Priority-first (HPF),2340.0,2200.0,0,140.0,0.8644,330.91,0
+Proportional,2340.01,1947.06,0,392.95,0.9984,370.87,0
