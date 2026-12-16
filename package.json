@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "e2e": "playwright test --trace off",
+    "export-data": "python scripts/export_frontend_data.py",
+    "check-data": "python scripts/export_frontend_data.py --check"
   },
   "dependencies": {
     "clsx": "^2.1.1",

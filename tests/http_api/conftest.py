@@ -4,7 +4,8 @@ import tempfile
 import pytest
 
 _DB = os.path.join(tempfile.mkdtemp(prefix="nn_api_test_"), "test.db")
-os.environ["DATABASE_URL"] = f"sqlite:///{_DB}"
+# TEST_DATABASE_URL (e.g. a CI PostgreSQL service) overrides the temporary SQLite file.
+os.environ["DATABASE_URL"] = os.environ.get("TEST_DATABASE_URL") or f"sqlite:///{_DB}"
 os.environ["JWT_SECRET"] = "test-secret-not-for-production-0123456789abcdef"
 os.environ["SEED_ON_START"] = "true"
 os.environ["DEMO_PASSWORD"] = "demo1234"
