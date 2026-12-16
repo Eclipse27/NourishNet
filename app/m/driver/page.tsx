@@ -8,13 +8,18 @@ import { api } from '@/lib/client';
 
 export default function DriverApp() {
   const { session, view, loading } = useRun();
-  const vehicleId = session.vehicle_id || 'VEH_04';
+  const isDriver = session.role === 'driver';
+  const [picked, setPicked] = useState<string | null>(null);
   const live = session.mode === 'live' && view?.kind === 'live';
   const [status, setStatus] = useState<Record<string, string>>({});
   const [active, setActive] = useState<{ code: string; action: 'pickup' | 'deliver' } | null>(null);
   const [msg, setMsg] = useState('');
 
-  const route = view?.run.routes.find((r) => r.vehicle_id === vehicleId) ?? view?.run.routes[0];
+  // A driver only ever sees their own van's route. Dispatchers/admins viewing this
+  // screen can pick any van in the run (recorded demo drivers default to V04).
+  const ownVan = session.vehicle_id || 'VEH_04';
+  const vehicleId = isDriver ? ownVan : (picked ?? view?.run.routes.find((r) => r.vehicle_id === ownVan)?.vehicle_id ?? view?.run.routes[0]?.vehicle_id ?? ownVan);
+  const route = view?.run.routes.find((r) => r.vehicle_id === vehicleId);
   const dbCode = useCallback((c: string) => (live && view ? `R${view.runId}-${c}` : c), [live, view]);
   const load = useCallback(() => {
     if (!live || !view) return;
@@ -24,7 +29,19 @@ export default function DriverApp() {
 
   const steps = useMemo(() => (route ? route.stops.flatMap((st) => st.actions.map((a) => ({ st, a }))) : []), [route]);
   if (loading || !view) return <Loading />;
-  if (!route) return (<><MobileHeader role="DRIVER" site={vehicleId} /><p className="p-4">No route for this vehicle in the current run.</p></>);
+  const vanPicker = !isDriver && view.run.routes.length > 0 ? (
+    <label className="field block px-4 pt-3"><span className="block font-mono text-[12px] text-muted mb-1.5">Viewing van (dispatcher)</span>
+      <select value={vehicleId} onChange={(e) => setPicked(e.target.value)} aria-label="Van">
+        {view.run.routes.map((r) => <option key={r.vehicle_id} value={r.vehicle_id}>{r.code}</option>)}
+      </select></label>
+  ) : null;
+  if (!route) return (
+    <>
+      <MobileHeader role="DRIVER" site={vehicleId.replace('VEH_', 'V')} />
+      {vanPicker}
+      <p className="p-4 text-[15px]">No route for your van in the current run{view.kind === 'live' ? ` (run #${view.runId})` : ''}. The dispatcher did not need this van, or nothing could be routed safely.</p>
+    </>
+  );
   const ship = (c: string) => view.run.shipments.find((s) => s.code === c);
   const done = (code: string, action: string) => {
     const s = status[dbCode(code)];
@@ -53,6 +70,7 @@ export default function DriverApp() {
   return (
     <>
       <MobileHeader role="DRIVER" site={`${route.code} · ${live ? 'LIVE ROUTE' : 'RECORDED ROUTE'}`} />
+      {vanPicker}
       <div className="p-4">
         <div className="flex justify-between mono text-[13px]"><span>Step {next ? steps.indexOf(next) + 1 : steps.length} of {steps.length}</span><span>load {load_kg.toFixed(1)} kg</span></div>
         {next && n ? (

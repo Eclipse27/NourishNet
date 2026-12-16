@@ -64,7 +64,7 @@ export default function Partners() {
         <div className="bg-white border border-rule p-4"><div className="kicker">FAIRNESS THIS CYCLE</div><div className="mono text-2xl mt-1">J {fmtJ(view.run.metrics.jains_fairness_index)}</div>
           <p className="text-[13px] text-ink2 mt-1">Allocation fairness relative to need. Delivery can differ: {worst.map((w) => `${w.code} received ${Math.round((w.delivered / w.demand_kg) * 100)}%`).join(', ')} of need, because the router held back {worst.reduce((a, w) => a + w.heldCount, 0)} of their drops.</p></div>
         <div className="bg-white border border-rule p-4"><div className="kicker">PROFILE CLUSTERS K = {MODELS.clustering.length}</div><p className="text-[13px] text-ink2 mt-1">From {MODELS.clustering.reduce((a, r) => a + r.total_centers, 0).toLocaleString()} UK food-bank profiles, silhouette {Number(MODELS.clustering[0].silhouette_score_metric).toFixed(2)}. Used to describe partner types, not to score them.</p></div>
-        <div className="bg-white border border-rule p-4"><div className="kicker">DEMO DATA</div><p className="text-[13px] text-ink2 mt-1">Names are generic labels for the 8 network sites. No real organisation is represented.</p></div>
+        <div className="bg-white border border-rule p-4"><div className="kicker">PILOT NETWORK</div><p className="text-[13px] text-ink2 mt-1">The 8 seeded NGO sites carry generic labels from the research study. New NGOs join through sign-up and dispatcher approval (Users).</p></div>
       </div>
       <LiveRegistry />
     </>

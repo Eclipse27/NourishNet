@@ -1,0 +1,20 @@
+# Only the Next.js app is deployed to Vercel. Research data, models and results stay out.
+# Patterns are anchored with "/" so app/(showcase)/results, app/(showcase)/data and
+# app/api (website routes) are NOT excluded.
+/archive
+/notebooks
+/experiments
+/paper
+/data
+/models
+/results
+/src
+/api
+/scripts
+/tests
+/e2e
+/docs
+*.db
+/.next
+/test-results
+/playwright-report

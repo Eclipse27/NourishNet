@@ -16,7 +16,8 @@ export default defineConfig({
     {
       command: `rm -f test-results/e2e.db && mkdir -p test-results && python -m uvicorn api.main:app --port ${API_PORT}`,
       url: `http://localhost:${API_PORT}/health`,
-      env: { DATABASE_URL: 'sqlite:///./test-results/e2e.db', JWT_SECRET: SECRET, CORS_ORIGINS: `http://localhost:${WEB_PORT}` },
+      env: { DATABASE_URL: 'sqlite:///./test-results/e2e.db', JWT_SECRET: SECRET, CORS_ORIGINS: `http://localhost:${WEB_PORT}`,
+        SEED_DEMO_ACCOUNTS: 'true', ADMIN_EMAIL: 'owner@example.org', ADMIN_PASSWORD: 'Owner-pass-2026' },
       reuseExistingServer: false,
       timeout: 120_000,
     },

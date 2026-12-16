@@ -24,6 +24,78 @@ class UserOut(BaseModel):
     donor_id: Optional[str] = None
     ngo_id: Optional[str] = None
     vehicle_id: Optional[str] = None
+    status: str = "active"
+    must_change_password: bool = False
+
+
+class UserAdminOut(UserOut):
+    phone: Optional[str] = None
+    is_active: bool = True
+    review_note: Optional[str] = None
+    created_at: datetime
+    last_login_at: Optional[datetime] = None
+    site_name: Optional[str] = None
+    site_zone: Optional[str] = None
+
+
+class SignupSite(BaseModel):
+    name: str = Field(min_length=2, max_length=120)
+    zone: str = Field(default="", max_length=100)
+    lat: float = Field(ge=-90, le=90)
+    lon: float = Field(ge=-180, le=180)
+    # donor kitchens
+    capacity_kg: float = Field(default=200.0, gt=0, le=100000)
+    # NGOs
+    storage_capacity_kg: float = Field(default=200.0, gt=0, le=100000)
+    daily_demand_kg: float = Field(default=60.0, ge=0, le=100000)
+    people_served: Optional[int] = Field(default=None, ge=0, le=1000000)
+    accepted_categories: List[str] = Field(default_factory=lambda: list(ALL_CATEGORIES))
+
+
+class RegisterRequest(BaseModel):
+    role: Literal["donor", "ngo"]
+    name: str = Field(min_length=2, max_length=120, description="Contact person")
+    email: str = Field(min_length=5, max_length=200, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+    password: str = Field(min_length=10, max_length=200)
+    phone: Optional[str] = Field(default=None, max_length=40)
+    site: SignupSite
+
+
+class RegisterOut(BaseModel):
+    status: str
+    message: str
+
+
+class ChangePasswordRequest(BaseModel):
+    current_password: str
+    new_password: str = Field(min_length=10, max_length=200)
+
+
+class StaffCreate(BaseModel):
+    email: str = Field(min_length=5, max_length=200, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+    name: str = Field(min_length=2, max_length=120)
+    role: Literal["admin", "dispatcher", "driver", "donor", "ngo"]
+    phone: Optional[str] = Field(default=None, max_length=40)
+    vehicle_id: Optional[str] = None
+    donor_id: Optional[str] = None
+    ngo_id: Optional[str] = None
+
+
+class UserUpdate(BaseModel):
+    name: Optional[str] = Field(default=None, min_length=2, max_length=120)
+    phone: Optional[str] = Field(default=None, max_length=40)
+    is_active: Optional[bool] = None
+    vehicle_id: Optional[str] = None
+
+
+class ReviewRequest(BaseModel):
+    note: Optional[str] = Field(default=None, max_length=500)
+
+
+class TempPasswordOut(BaseModel):
+    user: UserAdminOut
+    temporary_password: str
+    message: str = "Share this password with the user privately. It is shown only once; they must change it at first sign-in."
 
 
 class TokenOut(BaseModel):
@@ -200,6 +272,22 @@ class NGOOut(NGOBase):
     model_config = ConfigDict(from_attributes=True)
     id: str
     code: str
+
+
+class VehicleCreate(BaseModel):
+    id: str = Field(min_length=1, max_length=40, pattern=r"^[A-Za-z0-9_\-]+$")
+    code: Optional[str] = Field(default=None, max_length=20)
+    name: str = Field(min_length=1, max_length=100)
+    capacity_kg: float = Field(gt=0, le=20000)
+    max_shift_hours: float = Field(default=8.0, gt=0, le=24)
+    is_active: bool = True
+
+
+class VehicleUpdate(BaseModel):
+    name: Optional[str] = Field(default=None, min_length=1, max_length=100)
+    capacity_kg: Optional[float] = Field(default=None, gt=0, le=20000)
+    max_shift_hours: Optional[float] = Field(default=None, gt=0, le=24)
+    is_active: Optional[bool] = None
 
 
 class VehicleOut(BaseModel):

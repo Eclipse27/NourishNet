@@ -27,3 +27,5 @@ async function proxy(req: NextRequest, { params }: { params: { path: string[] } 
 
 export const GET = proxy, POST = proxy, PATCH = proxy, DELETE = proxy, PUT = proxy;
 export const dynamic = 'force-dynamic';
+// The API may need time on free hosting (cold start, pipeline runs on a small CPU).
+export const maxDuration = 60;

@@ -9,6 +9,9 @@ os.environ["DATABASE_URL"] = os.environ.get("TEST_DATABASE_URL") or f"sqlite:///
 os.environ["JWT_SECRET"] = "test-secret-not-for-production-0123456789abcdef"
 os.environ["SEED_ON_START"] = "true"
 os.environ["DEMO_PASSWORD"] = "demo1234"
+os.environ["SEED_DEMO_ACCOUNTS"] = "true"
+os.environ["ADMIN_EMAIL"] = "owner@example.org"
+os.environ["ADMIN_PASSWORD"] = "Owner-pass-2026"
 
 from fastapi.testclient import TestClient  # noqa: E402
 
@@ -38,3 +41,10 @@ def tokens(client):
         assert r.status_code == 200, r.text
         out[role] = {"Authorization": "Bearer " + r.json()["access_token"]}
     return out
+
+
+@pytest.fixture(autouse=True)
+def _reset_rate_limits():
+    from api import ratelimit
+    ratelimit.reset()
+    yield

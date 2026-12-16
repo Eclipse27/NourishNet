@@ -10,6 +10,18 @@ export async function middleware(req: NextRequest) {
     url.search = `?next=${encodeURIComponent(pathname + search)}`;
     return NextResponse.redirect(url);
   }
+  if (session.mustChangePassword && !pathname.startsWith('/account')) {
+    const url = req.nextUrl.clone();
+    url.pathname = '/account';
+    url.search = '?first=1';
+    return NextResponse.redirect(url);
+  }
+  if (session.mode === 'recorded' && pathname.startsWith('/account')) {
+    const url = req.nextUrl.clone();
+    url.pathname = '/signin';
+    url.search = '';
+    return NextResponse.redirect(url);
+  }
   if (!canAccess(session.role, pathname)) {
     const url = req.nextUrl.clone();
     url.pathname = homeFor(session.role);
@@ -19,4 +31,4 @@ export async function middleware(req: NextRequest) {
   return NextResponse.next();
 }
 
-export const config = { matcher: ['/app/:path*', '/m/:path*'] };
+export const config = { matcher: ['/app/:path*', '/m/:path*', '/account/:path*', '/account'] };

@@ -93,7 +93,7 @@ export default function Trace() {
               {serverCheck && <p className="cap mt-2">{serverCheck}</p>}
             </>
           ) : <p className="text-ink2">Select a shipment to see its chain of custody.</p>}
-          {session.mode === 'recorded' && <p className="cap mt-4">Read-only demo. Sign in to the live API to record real scans.</p>}
+          {session.mode === 'recorded' && <p className="cap mt-4">Research view: read-only. Sign in to record real scans.</p>}
         </section>
       </div>
     </>

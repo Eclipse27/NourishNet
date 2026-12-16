@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Callable, Optional
 
 import jwt
-from fastapi import Depends, HTTPException, status
+from fastapi import Depends, HTTPException, Request, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session
 
@@ -38,6 +38,20 @@ def verify_password(password: str, stored: str) -> bool:
         return False
 
 
+def password_problems(password: str, email: str = "") -> list:
+    """Return reasons a password is too weak (empty list = acceptable)."""
+    problems = []
+    if len(password) < 10:
+        problems.append("at least 10 characters")
+    if password.isdigit() or password.isalpha():
+        problems.append("a mix of letters and numbers or symbols")
+    if email and password.lower() == email.lower():
+        problems.append("must not be your email")
+    if password.lower() in {"password123", "demo1234", "nourishnet1", "qwerty12345", "1234567890a"}:
+        problems.append("not a common password")
+    return problems
+
+
 def create_token(user: User) -> str:
     now = datetime.now(timezone.utc)
     payload = {
@@ -48,6 +62,7 @@ def create_token(user: User) -> str:
         "donor_id": user.donor_id,
         "ngo_id": user.ngo_id,
         "vehicle_id": user.vehicle_id,
+        "mcp": bool(user.must_change_password),
         "iat": int(now.timestamp()),
         "exp": int((now + timedelta(minutes=settings.jwt_expire_minutes)).timestamp()),
     }
@@ -58,7 +73,11 @@ def decode_token(token: str) -> dict:
     return jwt.decode(token, settings.jwt_secret, algorithms=["HS256"])
 
 
+PASSWORD_CHANGE_ALLOWED = ("/auth/me", "/auth/change-password")
+
+
 def get_current_user(
+    request: Request,
     creds: Optional[HTTPAuthorizationCredentials] = Depends(bearer),
     db: Session = Depends(get_db),
 ) -> User:
@@ -71,8 +90,10 @@ def get_current_user(
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Invalid or expired token",
                             headers={"WWW-Authenticate": "Bearer"})
     user = db.get(User, int(payload["sub"]))
-    if user is None or not user.is_active:
+    if user is None or not user.is_active or user.status != "active":
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "User not found or inactive")
+    if user.must_change_password and request.url.path not in PASSWORD_CHANGE_ALLOWED:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "password_change_required")
     return user
 
 

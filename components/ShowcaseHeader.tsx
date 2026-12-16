@@ -22,7 +22,7 @@ export function ShowcaseHeader() {
           ))}
         </nav>
         <div className="flex-1 lg:hidden" />
-        <Link href="/signin" className="btn btn-ink hidden sm:inline-flex" style={{ minHeight: 38 }}>Live demo →</Link>
+        <Link href="/signin" className="btn btn-ink hidden sm:inline-flex" style={{ minHeight: 38 }}>Sign in →</Link>
         <button className="btn btn-line lg:hidden" aria-expanded={open} aria-controls="mnav" onClick={() => setOpen(!open)}>
           Menu
         </button>
@@ -33,7 +33,7 @@ export function ShowcaseHeader() {
             <Link key={href} href={href} className="py-3 border-b border-rule2 no-underline" onClick={() => setOpen(false)}
               aria-current={path === href ? 'page' : undefined}>{label}</Link>
           ))}
-          <Link href="/signin" className="py-3 no-underline font-semibold">Live demo →</Link>
+          <Link href="/signin" className="py-3 no-underline font-semibold">Sign in →</Link>
         </nav>
       )}
     </header>
@@ -47,7 +47,7 @@ export function ShowcaseFooter() {
         <div className="text-ink font-semibold">Dr. P. Balaji Srikaanth · S Rajat Pandey · Achintya Dwivedi</div>
         <div className="mt-1">BTech major project · SRM Institute of Science and Technology, Kattankulathur</div>
       </div>
-      <div className="mono text-[13px]">Python · scikit-learn · FastAPI · OSRM · Next.js</div>
+      <div className="flex flex-col items-end gap-1"><div className="mono text-[13px]">Python · scikit-learn · FastAPI · OSRM · Next.js</div><a href="/privacy" className="text-[13px] underline">Privacy</a></div>
     </footer>
   );
 }

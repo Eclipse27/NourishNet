@@ -10,6 +10,7 @@ export interface Session {
   donor_id?: string | null;
   ngo_id?: string | null;
   vehicle_id?: string | null;
+  mustChangePassword?: boolean;
 }
 
 export interface Lot {
