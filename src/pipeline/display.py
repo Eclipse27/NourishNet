@@ -39,13 +39,20 @@ CATEGORY_LABELS: Dict[str, str] = {
 
 
 def site_code(node_id: str) -> str:
-    """Short code (D01/N01/DEPOT) for a node id; falls back to the id itself."""
-    return SITE_DISPLAY.get(node_id, {}).get("code", node_id)
+    """Short code (D01/N01/DEPOT) for a node id; falls back to the id itself.
+
+    Lot ids of the form "DON_03#12" (one posted donation at site DON_03) map to
+    "D03#12".
+    """
+    base, _, suffix = node_id.partition("#")
+    code = SITE_DISPLAY.get(base, {}).get("code", base)
+    return f"{code}#{suffix}" if suffix else code
 
 
 def site_label(node_id: str) -> str:
     """Generic human label for a node id; falls back to the id itself."""
-    return SITE_DISPLAY.get(node_id, {}).get("label", node_id)
+    base = node_id.partition("#")[0]
+    return SITE_DISPLAY.get(base, {}).get("label", base)
 
 
 def vehicle_code(vehicle_id: str) -> str:
