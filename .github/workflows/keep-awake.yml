@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Ping /livez
         env:
-          API_URL: ${{ vars.API_URL }}
+          API_URL: ${{ vars.API_URL || 'https://nourishnet-api-ahsj.onrender.com' }}
         run: |
           if [ -z "$API_URL" ]; then echo "API_URL not set; nothing to ping"; exit 0; fi
           curl -fsS --max-time 120 --retry 2 "$API_URL/livez" && echo
