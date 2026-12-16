@@ -91,6 +91,23 @@ and 4/4 against `docker compose up` with PostgreSQL.
   edit. `docs/research_v2_findings.md` lists what a revision should address.
 * No refresh tokens, rate limiting or password reset; demo accounts only.
 
+## Production readiness (later on the same branch)
+
+| Change | Files |
+|---|---|
+| Accounts: self sign-up for kitchens and NGOs with dispatcher approval; admin-created staff with one-time temporary passwords; forced password change; reset and deactivate; password policy; login/sign-up rate limits; bootstrap admin from env | `api/routers/auth.py`, `api/routers/users.py`, `api/security.py`, `api/ratelimit.py`, `api/alembic/versions/5bbc943aa361_*` |
+| `APP_ENV=production`: no demo accounts, JWT_SECRET required (32+ chars); `/livez` without DB | `api/config.py`, `api/main.py`, `api/seed.py` |
+| Fleet management (add/edit vans) | `api/routers/sites.py`, `app/app/fleet` |
+| Web: real sign-in, `/signup` with map location picker, `/account`, `/app/users`, `/privacy`; demo wording removed; research results stay as a read-only view; server wake-up status | `app/signin`, `app/signup`, `app/account`, `app/app/users`, `app/privacy`, `lib/useServerStatus.tsx` |
+| Security headers incl. CSP, HSTS, frame-ancestors none, Permissions-Policy | `next.config.js` |
+| Free-tier production deployment (Vercel + Render + Neon) and keep-awake job | `docs/deployment.md`, `render.yaml`, `.github/workflows/keep-awake.yml` |
+| Bug fix: driver screen showed another van's route when the driver's van had none | `app/m/driver/page.tsx` |
+
+Verified: 69 Python tests, 6 Playwright e2e tests, and a full rescue cycle on the
+live deployment (sign-up and review, donor post, dispatcher run with all invariants
+passing, 16 driver scans, NGO receipt, 5-record custody chain verified in browser and
+server, no 5xx responses).
+
 ## What the owner must set
 
 * `JWT_SECRET` (API and web, same value, long random string) in every deployment.
