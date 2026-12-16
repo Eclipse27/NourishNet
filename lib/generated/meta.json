@@ -20,6 +20,14 @@
   "results/phase_d/csv/phase_d_comparability_summary.csv": "a103fd7c3e03df1cc89739adc1ba1a4b76ea261fdd1ce728edf20be12f013bd3",
   "results/phase_d/csv/phase_d_scenario_comparison.csv": "431dbac3473ee1536220140cc2e59a0d0cc8f01f1492481fe6d95fee73183724",
   "results/phase_d/csv/phase_d_summary_metrics.csv": "198841e196dacf000eabe3ce11e2f38fd78f7ccfb93e6e5749bc6dc9b9339e10",
-  "results/phase_d/final_audit/reconciled_benchmark_summary.csv": "91053bdc6403fecf03ae4ba533d0ca1320bc508e258850b81c3227efef8b7d93"
+  "results/phase_d/final_audit/reconciled_benchmark_summary.csv": "91053bdc6403fecf03ae4ba533d0ca1320bc508e258850b81c3227efef8b7d93",
+  "results/v2/allocator_router/allocator_router_matrix.csv": "96612d0a2710223cbfd4fb24fcaa5abfad3bbe6ab28e57ba961c097adbc15f64",
+  "results/v2/allocator_router/allocator_router_summary.csv": "cf8f2f9835499f6fe40b9740b6700bfd07b187eaac05867742fc3ed677e1cfbb",
+  "results/v2/min_drop/min_drop_diff.csv": "5ae838265d86fa67163d181ad431639238f38b9acc199db7655e85a0fb363920",
+  "results/v2/ortools/ortools_comparison.csv": "9a2dcb3a34d63948335bfb54c7f780d663de028dda954805d4f3e719a3e7ad7a",
+  "results/v2/scalability/scalability_runtime.csv": "8b2760e93366496f1f4497579dfa0f9096c4e884579893619e5f894c8f5e9cc3",
+  "results/v2/shift_enforced/shift_enforced_diff.csv": "63b8710e6e3d7506814ad35f4433875f672d27b53bf552c839e72231fde319b3",
+  "results/v2/stats/multiseed_summary.csv": "9c3d78d7079684f4d492afa266192122d1aa8cd41a6e738dd63bb17b406987b5",
+  "results/v2/stats/wilcoxon_tests.csv": "02878368adb5c1da7f5a2aa16c6782f05ba60697cc346dd393139e4e7b791ec0"
  }
 }

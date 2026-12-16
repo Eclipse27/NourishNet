@@ -1,0 +1,10 @@
+scenario_id,shipment_safe_delivered_kg_audited,shipment_safe_delivered_kg_flag,shipment_safe_delivered_kg_delta,unserved_allocated_kg_audited,unserved_allocated_kg_flag,unserved_allocated_kg_delta,allocated_kg_audited,allocated_kg_flag,allocated_kg_delta,jains_fairness_index_audited,jains_fairness_index_flag,jains_fairness_index_delta,route_distance_km_audited,route_distance_km_flag,route_distance_km_delta,max_vehicle_tour_min_audited,max_vehicle_tour_min_flag,max_vehicle_tour_min_delta,shift_violations_count_audited,shift_violations_count_flag,shift_violations_count_delta,total_shipments_count_audited,total_shipments_count_flag,total_shipments_count_delta
+SCENARIO_01_NORMAL_OPERATIONS,291.09,291.09,0.0,143.89,143.89,0.0,434.98,434.98,0.0,0.9974,0.9974,0.0,500.73,500.73,0.0,334.58,334.58,0.0,0,0,0.0,33,33,0.0
+SCENARIO_02_SEVERE_SCARCITY,85.01,85.01,0.0,0.0,0.0,0.0,85.01,85.01,0.0,0.8762,0.8762,0.0,161.91,161.91,0.0,321.16,321.16,0.0,0,0,0.0,12,12,0.0
+SCENARIO_03_ABUNDANT_SUPPLY,470.02,470.02,0.0,0.0,0.0,0.0,470.02,470.02,0.0,1.0,1.0,0.0,265.66,265.66,0.0,263.0,263.0,0.0,0,0,0.0,19,19,0.0
+SCENARIO_04_HIGH_PRIORITY_DEMAND,280.0,280.0,0.0,0.0,0.0,0.0,280.0,280.0,0.0,0.905,0.905,0.0,145.05,145.05,0.0,307.67,307.67,0.0,0,0,0.0,12,12,0.0
+SCENARIO_05_PERISHABLE_COOKED_MEALS,61.42,61.42,0.0,253.58,253.58,0.0,315.0,315.0,0.0,1.0,1.0,0.0,112.27,112.27,0.0,137.23,137.23,0.0,0,0,0.0,14,14,0.0
+SCENARIO_06_STORAGE_BOTTLENECK,120.0,120.0,0.0,0.0,0.0,0.0,120.0,120.0,0.0,0.9855,0.9855,0.0,109.59,109.59,0.0,312.87,312.87,0.0,0,0,0.0,7,7,0.0
+SCENARIO_07_VEHICLE_CAPACITY_LIMITS,145.39,145.39,0.0,74.61,74.61,0.0,220.0,220.0,0.0,1.0,1.0,0.0,140.52,140.52,0.0,349.28,349.28,0.0,0,0,0.0,9,9,0.0
+SCENARIO_08_GEOGRAPHIC_DISPERSION,210.0,210.0,0.0,0.0,0.0,0.0,210.0,210.0,0.0,1.0,1.0,0.0,69.39,69.39,0.0,262.08,262.08,0.0,0,0,0.0,6,6,0.0
+SCENARIO_09_ROAD_DISRUPTION,205.01,205.01,0.0,0.0,0.0,0.0,205.01,205.01,0.0,1.0,1.0,0.0,96.84,96.84,0.0,212.83,212.83,0.0,0,0,0.0,8,8,0.0

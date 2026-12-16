@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { PageHead, Sec } from '@/components/Fig';
 import { PHASE_D, PIPELINES, PIPELINE_LABEL, V2, fmt, fmtJ, summaryFor } from '@/lib/data';
 import { ScenarioBars } from './ScenarioBars';
+import { V2Section } from './V2Section';
 
 export const metadata: Metadata = { title: 'Results' };
 const REPO = 'https://github.com/Eclipse27/nourishnet/blob/main/';
@@ -66,6 +67,7 @@ export default function ResultsPage() {
           </div>
         </div>
       </section>
+      <V2Section />
     </>
   );
 }
