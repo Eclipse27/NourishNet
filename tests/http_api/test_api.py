@@ -120,7 +120,8 @@ def test_donor_and_ngo_crud(client, tokens):
     assert client.delete("/ngos/REC_T1", headers=h).status_code == 204
     assert client.post("/donors", json={"id": "X1", "name": "x", "lat": 1, "lon": 1},
                        headers=tokens["donor"]).status_code == 403
-    assert len(client.get("/vehicles", headers=h).json()) == 4
+    ids = {v["id"] for v in client.get("/vehicles", headers=h).json()}
+    assert {"VEH_01", "VEH_02", "VEH_03", "VEH_04"} <= ids
 
 
 def test_donor_posts_surplus_with_prediction(client, tokens):

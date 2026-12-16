@@ -27,6 +27,12 @@ class User(Base):
     ngo_id: Mapped[Optional[str]] = mapped_column(ForeignKey("ngos.id"), nullable=True)
     vehicle_id: Mapped[Optional[str]] = mapped_column(ForeignKey("vehicles.id"), nullable=True)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
+    # active | pending (self sign-up awaiting approval) | rejected
+    status: Mapped[str] = mapped_column(String(20), default="active", server_default="active", index=True)
+    must_change_password: Mapped[bool] = mapped_column(Boolean, default=False, server_default="0")
+    phone: Mapped[Optional[str]] = mapped_column(String(40), nullable=True)
+    review_note: Mapped[Optional[str]] = mapped_column(String(500), nullable=True)
+    last_login_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
 

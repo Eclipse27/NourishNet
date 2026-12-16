@@ -46,8 +46,22 @@ DEMO_USERS = [
 S1_DEMAND = {"REC_01": 75.0, "REC_02": 65.0, "REC_03": 110.0, "REC_04": 55.0, "REC_05": 90.0, "REC_07": 60.0}
 
 
-def seed(db: Session) -> dict:
-    created = {"donors": 0, "ngos": 0, "vehicles": 0, "users": 0, "donations": 0}
+def seed(db: Session, network: bool = None, demo_accounts: bool = None) -> dict:
+    """Idempotent. network: 17-site pilot network + 4 vans. demo_accounts: the five
+    demo logins and scenario-1 lots (off by default when APP_ENV=production).
+    Also creates the first administrator from ADMIN_EMAIL / ADMIN_PASSWORD."""
+    network = settings.seed_network if network is None else network
+    demo_accounts = settings.seed_demo_accounts if demo_accounts is None else demo_accounts
+    created = {"donors": 0, "ngos": 0, "vehicles": 0, "users": 0, "donations": 0, "admin": 0}
+    if settings.admin_email and settings.admin_password:
+        if db.query(User).filter(User.email == settings.admin_email).first() is None:
+            db.add(User(email=settings.admin_email, name=settings.admin_name, role="admin",
+                        password_hash=hash_password(settings.admin_password), status="active"))
+            created["admin"] = 1
+            db.flush()
+    if not network:
+        db.commit()
+        return created
     with open(NODES_CSV, newline="", encoding="utf-8") as fh:
         nodes = list(csv.DictReader(fh))
     for n in nodes:
@@ -68,6 +82,9 @@ def seed(db: Session) -> dict:
             db.add(Vehicle(id=vid, code=f"V{i:02d}", name=f"Van {i:02d}", capacity_kg=250.0, max_shift_hours=8.0))
             created["vehicles"] += 1
     db.flush()
+    if not demo_accounts:
+        db.commit()
+        return created
     for email, name, role, donor_id, ngo_id, vehicle_id, _ in DEMO_USERS:
         if db.query(User).filter(User.email == email).first() is None:
             db.add(User(email=email, name=name, role=role, password_hash=hash_password(settings.demo_password),

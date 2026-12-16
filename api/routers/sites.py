@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 from api.db import get_db
 from api.models import NGO, Donor, User, Vehicle
 from api.schemas import (DonorCreate, DonorOut, DonorUpdate, NGOCreate, NGOOut, NGOUpdate,
-                         VehicleOut)
+                         VehicleCreate, VehicleOut, VehicleUpdate)
 from api.security import get_current_user, require_roles
 
 router = APIRouter(tags=["sites"])
@@ -121,3 +121,24 @@ def delete_ngo(ngo_id: str, db: Session = Depends(get_db), _: User = Depends(req
 @router.get("/vehicles", response_model=List[VehicleOut])
 def list_vehicles(db: Session = Depends(get_db), _: User = Depends(get_current_user)):
     return db.query(Vehicle).order_by(Vehicle.id).all()
+
+
+@router.post("/vehicles", response_model=VehicleOut, status_code=201)
+def create_vehicle(body: VehicleCreate, db: Session = Depends(get_db), _: User = Depends(require_roles("dispatcher"))):
+    if db.get(Vehicle, body.id):
+        raise HTTPException(409, "Vehicle id already exists")
+    v = Vehicle(**body.model_dump(exclude={"code"}), code=body.code or body.id)
+    db.add(v)
+    db.commit()
+    return v
+
+
+@router.patch("/vehicles/{vehicle_id}", response_model=VehicleOut)
+def update_vehicle(vehicle_id: str, body: VehicleUpdate, db: Session = Depends(get_db),
+                   _: User = Depends(require_roles("dispatcher"))):
+    v = db.get(Vehicle, vehicle_id)
+    if v is None:
+        raise HTTPException(404, "Vehicle not found")
+    _apply(v, body)
+    db.commit()
+    return v
