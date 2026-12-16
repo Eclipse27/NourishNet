@@ -36,7 +36,8 @@ class PerishabilityAwareRoutingEngine:
         depot_node_id: str = "DEPOT_01",
         depot_name: str = "SRM Kattankulathur Central Logistics Depot",
         depot_lat: float = 12.8230,
-        depot_lon: float = 80.0442
+        depot_lon: float = 80.0442,
+        enforce_shift_limit: bool = False
     ):
         self.w_dist = weight_distance
         self.w_dur = weight_duration
@@ -53,6 +54,15 @@ class PerishabilityAwareRoutingEngine:
         self.depot_name = depot_name
         self.depot_lat = depot_lat
         self.depot_lon = depot_lon
+        # When True, an insertion is rejected if the resulting tour exceeds the
+        # vehicle's max_shift_hours. Default False keeps the audited behaviour, where
+        # the 480-min shift is only checked after routing (orchestrator Stage 4).
+        self.enforce_shift_limit = enforce_shift_limit
+
+    def _within_shift(self, total_duration_min: float, veh: Vehicle) -> bool:
+        if not self.enforce_shift_limit:
+            return True
+        return total_duration_min <= veh.max_shift_hours * 60.0 + 1e-9
 
     def calculate_urgency_index(self, req: ShipmentRequest) -> float:
         """
@@ -195,7 +205,7 @@ class PerishabilityAwareRoutingEngine:
                             candidate_stops, req_dict
                         )
 
-                        if is_feas and max_l <= veh.capacity_kg:
+                        if is_feas and max_l <= veh.capacity_kg and self._within_shift(tot_dur, veh):
                             # Compute insertion objective
                             risk_penalty = sum(
                                 max(0.0, self.high_risk_threshold_min - m)
@@ -243,7 +253,7 @@ class PerishabilityAwareRoutingEngine:
                     standalone_stops, req_dict
                 )
 
-                if is_feas and max_l <= veh.capacity_kg:
+                if is_feas and max_l <= veh.capacity_kg and self._within_shift(tot_dur, veh):
                     v_route = VehicleRoute(
                         vehicle_id=veh.vehicle_id,
                         stops=standalone_stops,
