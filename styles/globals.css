@@ -63,3 +63,13 @@ input[type="range"] { accent-color: var(--ink); width: 100%; height: 28px; }
 
 .leaflet-container { font-family: 'IBM Plex Sans', sans-serif; background: #EDEDE8; }
 .nn-pin { font: 600 10px 'IBM Plex Mono', monospace; display: flex; align-items: center; justify-content: center; color: #fff; border: 1.5px solid #111418; }
+
+/* Grid and flex children may shrink below their content width; wide tables and
+   code blocks scroll inside their own overflow-x-auto wrappers instead of
+   stretching the page at phone width. */
+.grid > *, main { min-width: 0; }
+/* Absolutely positioned descendants (e.g. .sr-only labels in table cells) must be
+   contained by their scroll container, or they widen the page. */
+.overflow-x-auto, .overflow-y-auto { position: relative; }
+/* Long file paths in captions must wrap at phone width. */
+.cap, p { overflow-wrap: anywhere; }

@@ -38,13 +38,13 @@ export default function ResultsPage() {
             <Sec>§ 06.2 Which part does the work? · allocator × PA-VRP</Sec>
             {ar ? (
               <>
-                <table className="tbl mt-4">
+                <div className="overflow-x-auto mt-4"><table className="tbl min-w-[420px]">
                   <thead><tr><th scope="col">Allocator + PA-VRP</th><th scope="col" className="r">Safe kg</th><th scope="col" className="r">Past margin</th><th scope="col" className="r">Mean Jain</th></tr></thead>
                   <tbody>{ar.map((r) => (
                     <tr key={r.allocator}><th scope="row" className={r.allocator === 'PAPS 2.0' ? '!font-semibold' : ''}>{r.allocator}</th>
                       <td className="mono r">{fmt(r.shipment_safe_delivered_kg)}</td><td className="mono r">{fmt(r.expired_delivered_kg)}</td><td className="mono r">{Number(r.jains_fairness_mean).toFixed(4)}</td></tr>
                   ))}</tbody>
-                </table>
+                </table></div>
                 <p className="text-[15px] leading-relaxed text-ink2 mt-4">Honest reading: the safety comes from the router. Any allocator paired with PA-VRP delivers nothing past margin. PAPS 2.0 trades some volume for spreading food across NGOs.</p>
                 <div className="cap">New experiment (this branch). Source: results/v2/allocator_router/allocator_router_summary.csv</div>
               </>

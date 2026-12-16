@@ -105,3 +105,4 @@ pnpm-debug.log*
 *.db-journal
 test-results/
 playwright-report/
+*.tsbuildinfo

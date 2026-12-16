@@ -41,13 +41,13 @@ export default function AllocationPage() {
         <div className="max-w-page mx-auto px-4 md:px-10 py-16 grid lg:grid-cols-2 gap-14">
           <div>
             <Sec>§ 04.2 Against simple rules · scarcity regime</Sec>
-            <table className="tbl mt-4">
+            <div className="overflow-x-auto mt-4"><table className="tbl min-w-[420px]">
               <thead><tr><th scope="col">Rule</th><th scope="col" className="r">Jain</th><th scope="col" className="r">Starved</th><th scope="col" className="r">Expiry risk</th></tr></thead>
               <tbody>{scarcity.map((r) => (
                 <tr key={r.algorithm}><th scope="row" className={String(r.algorithm).startsWith('PAPS') ? '!font-semibold' : ''}>{r.algorithm}</th>
                   <td className="mono r">{Number(r.jains_fairness_index).toFixed(3)}</td><td className="mono r">{r.starvation_rate_pct}%</td><td className="mono r">{r.expiry_risk_exposure_pct}%</td></tr>
               ))}</tbody>
-            </table>
+            </table></div>
             <p className="text-[15px] leading-relaxed text-ink2 mt-4">PAPS starves no one and lowers expiry risk compared with pure proportional sharing, at some cost in fairness score.</p>
             <div className="cap">Source: results/csv/paps_2_baseline_comparison.csv</div>
           </div>
