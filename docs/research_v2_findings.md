@@ -93,3 +93,30 @@ pipeline reproduces the committed audit exactly. FCFS + NN and Prop + NN rows ch
 between runs because `src/routing/baselines.py` iterates a Python `set` of request ids
 (order depends on `PYTHONHASHSEED`). Recommendation: sort before iterating and
 regenerate baseline rows into `results/v2/`; do not edit the audited files in place.
+
+**Update (release audit, 2026-12-17): done.** Ties in the nearest-neighbour router are
+now broken by request id, and 6 hash seeds give identical output. FCFS + NN and HPF + CW
+then match the committed audit exactly; Prop + NN differs (1,110.88 kg safe / 1,229.13 kg
+past margin vs committed 1,058.88 / 1,281.13). The deterministic rerun is in
+`results/v2/deterministic_baselines/` and the multi-seed statistics were rerun into
+`results/v2/stats_deterministic/` (all Wilcoxon outcomes unchanged; HPF + CW still
+p = 0.195). The committed audit files were not edited. Sections 1, 4 and 5 used only
+PA-VRP and are unaffected.
+
+## 7. Is the OR-Tools comparison like for like? (release audit)
+
+| Aspect | Same? | Detail |
+|---|---|---|
+| Input shipments | yes | the same PAPS 2.0 allocations for scenarios 1-9 |
+| Safety rule | yes | arrival + 15 min service + 60 min buffer <= shelf life, as a hard time window |
+| Vehicles and capacity | yes | the scenario's fleet and capacities; pickup before delivery on the same van |
+| Shift limit | no | OR-Tools enforces 480 min during search; PA-VRP checks it afterwards by default (no audited tour exceeds it) |
+| Objective | no | OR-Tools maximises kg served (drop penalty proportional to kg) then minimises distance; PA-VRP inserts by urgency at least added cost |
+| Time budget | no | OR-Tools 10 s per instance (90 s total); PA-VRP has no budget and took 1.33 s total |
+| Travel times | nearly | OR-Tools uses whole minutes in search; its plans were re-timed with exact durations (0 buffer violations) |
+| Determinism | no | guided local search under a wall-clock limit can return different plans on a different CPU |
+
+So the comparison is fair on inputs and on the safety rule, and deliberately unequal on
+compute and objective. It supports "PA-VRP is fast and safe but leaves food a stronger
+optimiser can still deliver safely"; it does not support a claim that either method is
+optimal. It was not rerun because the baseline fix does not touch PAPS or PA-VRP.

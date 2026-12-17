@@ -1,8 +1,18 @@
 # API reference
 
 Base URL: `http://localhost:8000` (local). Interactive OpenAPI docs: `/docs`, schema
-`/openapi.json`. All endpoints except `/health`, `/auth/login` and
-`/auth/demo-accounts` need `Authorization: Bearer <JWT>`. `admin` passes every role check.
+`/openapi.json`. All endpoints except `/livez`, `/health`, `/scenarios`, `/auth/login`,
+`/auth/register`, `/auth/config` and `/auth/demo-accounts` need
+`Authorization: Bearer <JWT>`. `admin` passes every role check. While a user's
+`must_change_password` flag is set, every endpoint except `/auth/me` and
+`/auth/change-password` answers 403 `password_change_required`.
+
+## Meta
+
+| Method | Path | Roles | Notes |
+|---|---|---|---|
+| GET | `/livez` | public | process is up; does not touch the database (used by the keep-awake ping) |
+| GET | `/health` | public | database reachable; reports `postgresql` or `sqlite` and uptime |
 
 ## Auth
 
@@ -10,7 +20,24 @@ Base URL: `http://localhost:8000` (local). Interactive OpenAPI docs: `/docs`, sc
 |---|---|---|---|
 | POST | `/auth/login` | public | `{email, password}` -> `{access_token, user}`; JWT HS256, claims `sub, role, donor_id, ngo_id, vehicle_id, exp` |
 | GET | `/auth/me` | any | current user |
-| GET | `/auth/demo-accounts` | public | seeded demo accounts (no passwords) |
+| POST | `/auth/register` | public | self sign-up for `donor` or `ngo` with a new site; account and site start **pending** until approved. Password rules: 10+ characters, not only letters or only digits, not the email, not a common password. 409 on duplicate email (case-insensitive). Limited to 5 per IP per hour. |
+| POST | `/auth/change-password` | any signed-in user | `{current_password, new_password}`; clears `must_change_password`; returns a fresh token |
+| GET | `/auth/config` | public | `{allow_self_signup, environment, demo_accounts}` |
+| GET | `/auth/demo-accounts` | public | seeded demo accounts (no passwords); empty in production |
+
+Login is rate limited (30 per IP and 10 per email per 15 minutes -> 429). Pending,
+rejected and disabled accounts get 403 with the reason.
+
+## Users (account management)
+
+| Method | Path | Roles | Notes |
+|---|---|---|---|
+| GET | `/users?status=&role=` | dispatcher, admin | list accounts, e.g. `status=pending` for sign-ups waiting for review |
+| POST | `/users/{id}/approve` | dispatcher, admin | activates the account and verifies its site; optional `{note}` |
+| POST | `/users/{id}/reject` | dispatcher, admin | the note is shown to the user at sign-in |
+| POST | `/users` | admin | create a staff account (any role); returns a one-time temporary password that must be changed at first sign-in |
+| PATCH | `/users/{id}` | admin | change name, phone, assigned van (`vehicle_id`), or disable/enable (`is_active`) |
+| POST | `/users/{id}/reset-password` | admin | new temporary password |
 
 ## Pipeline
 

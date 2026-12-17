@@ -1,7 +1,26 @@
 # User manual
 
-Open the site, choose **Live demo**, pick a role. Every demo account is generic: no
-real person or organisation is represented.
+## Signing in
+
+**Production site** (https://nourishnet-delta.vercel.app): sign in with an account an
+administrator created or approved. Review accounts (passwords are held privately by the
+project owner, not in this repository):
+
+| Role | Email | Lands on |
+|---|---|---|
+| Administrator | `admin@nourishnet.example` | `/app` |
+| Dispatcher | `dispatcher@nourishnet.example` | `/app` |
+| Donor kitchen (site D03) | `kitchen.d03@nourishnet.example` | `/m/donor` |
+| Partner NGO (site N03) | `ngo.n03@nourishnet.example` | `/m/ngo` |
+| Driver (van V04) | `driver.v04@nourishnet.example` | `/m/driver` |
+
+New donors and NGOs use **Sign up**; the account stays *pending* until an admin approves
+it under **Users**. Staff accounts are created by an admin with a temporary password
+that must be changed at first sign-in. Demo accounts are switched off in production.
+
+**Local development** (`APP_ENV` not `production`): the API also seeds demo accounts,
+and the sign-in page offers a role picker. Every demo account is generic: no real
+person or organisation is represented.
 
 | Role | Email | Lands on |
 |---|---|---|
@@ -11,7 +30,7 @@ real person or organisation is represented.
 | Driver (van V04) | `driver.v04@demo.nourishnet.local` | `/m/driver` |
 | Administrator | `admin@demo.nourishnet.local` | `/app` |
 
-**Recorded runs** (no sign-in, no API): read-only replays of the audited Phase D
+**Recorded runs** ("Open research view" on the sign-in page; no account, no API): read-only replays of the audited Phase D
 scenarios 1-9. A banner always says `RECORDED RUN`; scans and confirmations are
 simulated and nothing is stored.
 

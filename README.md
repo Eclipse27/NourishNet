@@ -31,8 +31,13 @@ uvicorn api.main:app --port 8000                 # SQLite dev DB, seeded demo da
 npm ci && NOURISHNET_API_URL=http://localhost:8000 npm run dev
 ```
 
-Sign in with a demo account (see `docs/user_manual.md`) or choose **Browse recorded
-runs** to explore the audited Phase D runs read-only without the API.
+Locally, sign in with a demo account (see `docs/user_manual.md`) or choose **Open
+research view** to explore the audited Phase D runs read-only without the API. The
+production site (https://nourishnet-delta.vercel.app) has demo accounts switched off.
+
+**Release status:** see `docs/FINAL_RELEASE_AUDIT.md` (verdict, verified features,
+open issues), `docs/FINAL_TEST_RESULTS.md`, `docs/KNOWN_LIMITATIONS.md`,
+`docs/FINAL_DEMO_SCRIPT.md` and `docs/SUBMISSION_CHECKLIST.md`.
 
 | What | Where |
 |---|---|
@@ -42,7 +47,7 @@ runs** to explore the audited Phase D runs read-only without the API.
 | Data shown in the web app, exported from audited CSVs | `lib/generated/` via `scripts/export_frontend_data.py` |
 | New experiments (allocator x router, multi-seed stats, scalability, OR-Tools, flags) | `results/v2/`, `docs/research_v2_findings.md` |
 | Tests | `tests/` (pytest: research + API), `e2e/` (Playwright) |
-| Docs | `docs/architecture.md`, `er_diagram.md`, `sequence_diagrams.md`, `use_cases.md`, `api_reference.md`, `setup_guide.md`, `testing_report.md`, `user_manual.md`, `limitations_and_future_work.md`, `CHANGES_claude_complete_project.md` |
+| Docs | `docs/FINAL_RELEASE_AUDIT.md`, `docs/KNOWN_LIMITATIONS.md`, `docs/architecture.md`, `er_diagram.md`, `sequence_diagrams.md`, `use_cases.md`, `api_reference.md`, `setup_guide.md`, `testing_report.md`, `user_manual.md`, `limitations_and_future_work.md`, `CHANGES_claude_complete_project.md` |
 
 Headline audited result (Phase D, 9 scenarios, `results/phase_d/csv/phase_d_summary_metrics.csv`):
 1,867.94 kg delivered with every stop clearing the 60-minute margin, 0 kg past margin,
@@ -101,10 +106,13 @@ NourishNet/
 ## 4. Verification
 
 ```bash
-pytest tests                                   # 59 tests: research, flags, API
+pytest                                         # 71 tests: research, flags, determinism, API
 python scripts/verify_audit_reproduces.py      # audit re-run without touching results/
 python scripts/export_frontend_data.py --check # web data matches audited CSVs
-npm run lint && npm run build && npx playwright test --trace off
+npm run lint && npm run build && npx playwright test --trace off   # 6 e2e tests
 ```
+
+Retraining the Stage 1 models or running the OR-Tools benchmark also needs
+`pip install -r requirements-research.txt` (adds xgboost and ortools).
 
 CI runs all of the above (`.github/workflows/ci.yml`). Details: `docs/testing_report.md`.
