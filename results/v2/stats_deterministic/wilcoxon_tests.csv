@@ -1,0 +1,16 @@
+baseline,metric,n_pairs,nonzero_pairs,median_diff_proposed_minus_baseline,mean_diff_proposed_minus_baseline,wilcoxon_statistic,p_value,significant_0_05
+Baseline 1 (FCFS + NN),shipment_safe_delivered_kg,180,132,0.005,24.8292,2179.0,5.045012174716297e-07,True
+Baseline 1 (FCFS + NN),expired_delivered_kg,180,58,0.0,-47.0216,0.0,3.5060510731588664e-11,True
+Baseline 1 (FCFS + NN),unserved_allocated_kg,180,61,0.0,22.3501,391.0,6.809399182499345e-05,True
+Baseline 1 (FCFS + NN),plan_level_safe_delivered_kg,180,135,0.015,112.2065,507.0,2.812449665621948e-19,True
+Baseline 1 (FCFS + NN),jains_fairness_index,180,94,0.0,0.1152,235.0,4.961914626459182e-14,True
+Baseline 2 (HPF + CW),shipment_safe_delivered_kg,180,139,0.0,1.9511,4248.5,0.19456942945076028,False
+Baseline 2 (HPF + CW),expired_delivered_kg,180,59,0.0,-24.0838,0.0,2.3900953516978203e-11,True
+Baseline 2 (HPF + CW),unserved_allocated_kg,180,61,0.0,22.2912,372.0,3.799890842134456e-05,True
+Baseline 2 (HPF + CW),plan_level_safe_delivered_kg,180,165,120.0,162.1918,180.0,1.9867608598208413e-27,True
+Baseline 2 (HPF + CW),jains_fairness_index,180,99,0.0,0.1172,322.0,5.703546116911045e-14,True
+Baseline 3 (Prop + NN),shipment_safe_delivered_kg,180,153,33.71,93.9541,1244.5,2.6056644615530708e-17,True
+Baseline 3 (Prop + NN),expired_delivered_kg,180,121,-40.655,-131.3,0.0,1.349820198541426e-21,True
+Baseline 3 (Prop + NN),unserved_allocated_kg,180,61,0.0,37.3611,0.0,1.1111647363502784e-11,True
+Baseline 3 (Prop + NN),plan_level_safe_delivered_kg,180,167,172.675,192.8172,12.5,4.5485766064249934e-29,True
+Baseline 3 (Prop + NN),jains_fairness_index,180,103,-0.0013,-0.0297,0.0,1.2464451557685126e-18,True

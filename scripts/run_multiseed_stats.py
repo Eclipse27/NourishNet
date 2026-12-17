@@ -63,9 +63,10 @@ def ci95(x: np.ndarray):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, default=20)
+    ap.add_argument("--out", default="stats", help="folder under results/v2 (default: stats)")
     args = ap.parse_args()
     df = run_all(args.seeds)
-    d = out_dir("stats")
+    d = out_dir(args.out)
     df.to_csv(f"{d}/multiseed_runs.csv", index=False)
 
     per_seed = df.groupby(["pipeline", "seed"]).agg(

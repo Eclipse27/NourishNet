@@ -91,7 +91,9 @@ def solve_nearest_neighbour_routing(
                 break
 
             # Nearest neighbour greedy choice: minimum travel duration
-            candidate_moves.sort(key=lambda m: (m[3], m[4]))
+            # Ties (e.g. several requests at the same donor) are broken by move type and
+            # request id so the result does not depend on Python's per-process set order.
+            candidate_moves.sort(key=lambda m: (m[3], m[4], m[0], m[1]))
             chosen_type, chosen_rid, target_node, t_min, d_km, s_name, s_lat, s_lon = candidate_moves[0]
 
             req = req_dict[chosen_rid]
@@ -174,7 +176,7 @@ def solve_nearest_neighbour_routing(
         validate_route_constraints(v_route, veh, req_dict, pe)
         routes.append(v_route)
 
-    for r_id in pending_pickups:
+    for r_id in sorted(pending_pickups):
         req_dict[r_id].infeasibility_reason = "NearestNeighbour: Insufficient vehicle fleet capacity."
 
     runtime = time.time() - t_start
