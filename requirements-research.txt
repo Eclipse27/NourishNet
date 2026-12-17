@@ -1,0 +1,7 @@
+# Extra packages needed only to RETRAIN the Stage 1 models and run the optional
+# OR-Tools benchmark. The API, the tests and the web data export do not need them.
+#   pip install -r requirements.txt -r requirements-research.txt
+# Checked on 2026-12-17: retraining with these reproduces results/csv/final_*_metrics.csv exactly.
+-r requirements.txt
+xgboost>=2.0          # src/models/*/train_*_models.py
+ortools>=9.10         # scripts/run_ortools_comparison.py (results/v2/ortools)
