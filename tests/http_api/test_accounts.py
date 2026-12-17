@@ -56,6 +56,29 @@ def test_signup_pending_then_approved(client, tokens):
     assert r.status_code == 200 and r.json()["user"]["ngo_id"] == ngo_id
 
 
+def test_donor_signup_approved_then_posts_donation(client, tokens):
+    """Workflow A: donor signs up -> waits -> admin approves -> signs in -> posts surplus."""
+    body = {"role": "donor", "name": "Meena", "email": "meena.kitchen@example.org",
+            "password": "donor-kitchen-2026", "site": {**SITE, "name": "Test hostel kitchen"}}
+    r = client.post("/auth/register", json=body)
+    assert r.status_code == 201 and r.json()["status"] == "pending"
+    assert _login(client, body["email"], body["password"]).status_code == 403
+    uid = next(u["id"] for u in client.get("/users?status=pending", headers=tokens["admin"]).json()
+               if u["email"] == body["email"])
+    assert client.post(f"/users/{uid}/approve", json={}, headers=tokens["admin"]).json()["status"] == "active"
+    r = _login(client, body["email"], body["password"])
+    assert r.status_code == 200 and r.json()["user"]["role"] == "donor"
+    tok, donor_id = _hdr(r.json()["access_token"]), r.json()["user"]["donor_id"]
+    r = client.post("/donations", json={"food_category": "Cooked_Meals", "quantity_kg": 18,
+                                        "prepared_hours_ago": 0.5, "ambient_temp_c": 30}, headers=tok)
+    assert r.status_code == 201, r.text
+    d = r.json()
+    assert d["donor_id"] == donor_id and d["status"] == "OPEN" and d["predicted_shelf_life_hours"] > 0
+    # the new donation is visible to the dispatcher but not editable by another donor
+    assert any(x["id"] == d["id"] for x in client.get("/donations", headers=tokens["dispatcher"]).json())
+    assert client.delete(f"/donations/{d['id']}", headers=tokens["donor"]).status_code in (403, 404)
+
+
 def test_signup_rejected(client, tokens):
     body = {"role": "donor", "name": "Ravi", "email": "spam@example.org", "password": "donor-2026-ok",
             "site": {**SITE, "name": "Unknown caterer"}}
