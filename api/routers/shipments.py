@@ -1,5 +1,6 @@
 """Shipments (created by pipeline runs), QR hand-off scans and the custody chain."""
 
+import hmac
 import io
 from typing import List, Optional
 
@@ -49,7 +50,7 @@ def _check_token(sh: Shipment, payload: Optional[str], token: Optional[str]) -> 
         if parts[1] != sh.code:
             raise HTTPException(409, f"Scanned code is for {parts[1]}, not {sh.code}")
         token = parts[2]
-    if not token or token.strip() != sh.qr_token:
+    if not token or not hmac.compare_digest(token.strip().encode(), sh.qr_token.encode()):
         raise HTTPException(403, "Hand-off code does not match this shipment")
 
 
