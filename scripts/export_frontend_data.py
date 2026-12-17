@@ -226,6 +226,20 @@ CHECK_COLUMNS = [
 ]
 
 
+def _generic_names(obj: Any, names: Dict[str, str]) -> Any:
+    """Replace research site names with their generic display labels in every string."""
+    if isinstance(obj, dict):
+        return {k: _generic_names(v, names) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_generic_names(v, names) for v in obj]
+    if isinstance(obj, str):
+        for raw, label in names.items():
+            if raw in obj:
+                obj = obj.replace(raw, label)
+        return obj
+    return obj
+
+
 def export_recorded_runs(phase_d: Dict[str, Any]) -> Dict[str, Any]:
     from src.pipeline.orchestrator import NourishNetIntegratedPipeline
     from src.pipeline.scenarios import get_scenario
@@ -234,6 +248,8 @@ def export_recorded_runs(phase_d: Dict[str, Any]) -> Dict[str, Any]:
     audited = {r["scenario_id"]: r for r in phase_d["scenario_comparison"]
                if str(r["pipeline"]).startswith("Proposed")}
     pipe = NourishNetIntegratedPipeline()
+    raw_names = {r["name"]: site_label(r["node_id"])
+                 for r in read_csv(os.path.join(ROOT, "data/processed/chennai_rescue_nodes_clean.csv"))}
     runs = {}
     for sid in range(1, 10):
         scen = get_scenario(sid)
@@ -248,6 +264,9 @@ def export_recorded_runs(phase_d: Dict[str, Any]) -> Dict[str, Any]:
         # Wall-clock runtime of this export is not an audited number; drop it.
         run["metrics"].pop("execution_time_seconds", None)
         run["metrics"].pop("stage_runtimes_seconds", None)
+        # Free-text explanations (e.g. PAPS rejection reasons) embed the research site
+        # names; the UI must only show generic labels.
+        run = _generic_names(run, raw_names)
         run["custody"] = build_recorded_custody(run)
         run["recorded"] = True
         run["scenario_number"] = sid
