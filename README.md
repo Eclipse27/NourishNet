@@ -1,5 +1,45 @@
 # NourishNet: Intelligent, Perishability-Aware & Fairness-Driven Food Rescue & Redistribution System
 
+<div align="center">
+
+**Rescue surplus food, predict who needs it, and deliver it before it spoils, fairly.**
+
+[![Live demo](https://img.shields.io/badge/Live-nourishnet--delta.vercel.app-000?logo=vercel&logoColor=white)](https://nourishnet-delta.vercel.app)
+[![CI](https://github.com/Eclipse27/nourishnet/actions/workflows/ci.yml/badge.svg)](https://github.com/Eclipse27/nourishnet/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14-000?logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Docker-4169E1?logo=postgresql&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-71%20pytest%20%2B%206%20e2e-brightgreen)
+
+<img src="docs/screenshots/07-app-overview-live-run.png" width="820" alt="NourishNet dispatcher app: live run overview">
+
+| 0 kg | 1,867.9 kg | 0.974 | 9 |
+|:---:|:---:|:---:|:---:|
+| delivered past the freshness margin | food delivered | mean Jain fairness | audited scenarios |
+
+</div>
+
+### Screens
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/08-app-allocation-matrix.png" alt="Allocation matrix"><br><sub><b>Allocation matrix</b>: PAPS 2.0 scores every donor-NGO pair</sub></td>
+<td width="50%"><img src="docs/screenshots/09-app-routes.png" alt="Routes"><br><sub><b>Routes</b>: multi-vehicle routing under perishability time windows</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/10-app-traceability.png" alt="Traceability"><br><sub><b>Traceability</b>: QR hand-offs and the custody chain</sub></td>
+<td><img src="docs/screenshots/03-results.png" alt="Results"><br><sub><b>Results</b>: audited numbers, straight from the result CSVs</sub></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="docs/screenshots/13-mobile-donor.png" width="24%" alt="Donor mobile screen">
+  <img src="docs/screenshots/14-mobile-ngo.png" width="24%" alt="NGO mobile screen">
+  <img src="docs/screenshots/12-mobile-driver.png" width="24%" alt="Driver mobile screen">
+  <br><sub>Donor, NGO and driver mobile screens</sub>
+</p>
+
+
 **Institution:** SRM Institute of Science and Technology  
 **Project Type:** BTech CSE Major Project  
 **Research Horizon:** November 2026  
@@ -116,3 +156,13 @@ Retraining the Stage 1 models or running the OR-Tools benchmark also needs
 `pip install -r requirements-research.txt` (adds xgboost and ortools).
 
 CI runs all of the above (`.github/workflows/ci.yml`). Details: `docs/testing_report.md`.
+
+---
+
+<div align="center">
+
+Built by **Rajat Pandey** and **Achintya Dwivedi**, guided by **Dr. P. Balaji Srikaanth** · SRM Institute of Science and Technology
+
+[Case study](https://portfolio-xi-liart-19.vercel.app/projects/nourishnet) · [Portfolio](https://portfolio-xi-liart-19.vercel.app)
+
+</div>
