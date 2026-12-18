@@ -15,11 +15,13 @@ permissions: {}
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 6
     steps:
       - name: Ping /livez
         env:
           API_URL: ${{ vars.API_URL || 'https://nourishnet-api-ahsj.onrender.com' }}
         run: |
           if [ -z "$API_URL" ]; then echo "API_URL not set; nothing to ping"; exit 0; fi
-          curl -fsS --max-time 120 --retry 2 "$API_URL/livez" && echo
+          # A sleeping Render service answers 502 for up to a minute while it wakes,
+          # so keep retrying instead of failing on the first error.
+          curl -fsS --max-time 120 --retry 6 --retry-delay 15 --retry-all-errors "$API_URL/livez" && echo
