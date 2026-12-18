@@ -163,6 +163,6 @@ CI runs all of the above (`.github/workflows/ci.yml`). Details: `docs/testing_re
 
 Built by **Rajat Pandey** and **Achintya Dwivedi**, guided by **Dr. P. Balaji Srikaanth** · SRM Institute of Science and Technology
 
-[Case study](https://portfolio-xi-liart-19.vercel.app/projects/nourishnet) · [Portfolio](https://portfolio-xi-liart-19.vercel.app)
+[Case study](https://rajatpandey27.vercel.app/projects/nourishnet) · [Portfolio](https://rajatpandey27.vercel.app)
 
 </div>
