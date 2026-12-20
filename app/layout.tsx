@@ -4,7 +4,10 @@ import '@/styles/globals.css';
 export const metadata: Metadata = {
   title: { default: 'NourishNet', template: '%s · NourishNet' },
   description: 'Perishability-aware, fairness-driven food rescue: shelf-life prediction, PAPS 2.0 allocation and PA-VRP routing.',
-  icons: { icon: '/favicon.ico' },
+  icons: { icon: [
+    { url: '/favicon.ico?v=2', sizes: '16x16 24x24 32x32 48x48 64x64' },
+    { url: '/favicon.svg', type: 'image/svg+xml', sizes: 'any' },
+  ] },
 };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
